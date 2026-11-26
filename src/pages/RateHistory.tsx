@@ -1,8 +1,13 @@
 import React from 'react'
+
 import { NavLink } from 'react-router-dom'
+
 import Navbar from '../components/layout/Navbar'
+
 import Footer from '../components/layout/Footer'
+
 import { RATES } from '../data/rates'
+
 
 // F2 — public rate-history log.
 //
@@ -10,10 +15,20 @@ import { RATES } from '../data/rates'
 // rates were actually re-checked or confirmed, and whether any rate
 // changed. Checks where nothing changed are logged too ("checked, no
 // change"), because the check itself is the evidence of maintenance.
-// No entries exist yet — the six rates below are the rates as published,
-// and the first real check has not happened. NEVER backdate an entry and
-// NEVER invent a past check or a past rate value: the log starts from the
-// first real check.
+// The first real check happened on 24 Nov 2026 (no change). NEVER backdate
+// an entry and NEVER invent a past check or a past rate value: the log
+// starts from the first real check.
+
+// The check log: one entry per real rate check, newest first.
+const checks = [
+    {
+        date: '24 Nov 2026',
+        result: 'Checked — no change',
+        detail: 'All six published rates were re-checked against current market listings and none of them moved, so the published rates are unchanged: Newspaper Rs 80/kg, Plastic Rs 40/kg, Iron Rs 110/kg, Electronics Rs 200/kg, Copper Rs 1800/kg, Cardboard Rs 30/kg.',
+    },
+]
+
+
 const RateHistory: React.FC = () => {
     return (
         <div className="bg-white font-sans text-slate-800 antialiased">
@@ -30,6 +45,7 @@ const RateHistory: React.FC = () => {
                 <p className="mt-3 text-slate-600">
                     These are the six rates currently published on this site, and the starting point of this log:
                 </p>
+
                 <div className="mt-6 overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
                     <table className="w-full min-w-[420px] text-left">
                         <thead className="bg-slate-50">
@@ -50,12 +66,15 @@ const RateHistory: React.FC = () => {
                 </div>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Check log</h2>
-                <p className="mt-3 text-slate-600">
-                    No rate checks have been recorded yet. The first real check — the date the six rates are next
-                    confirmed against the market — will be logged here with its real date, and any change will be
-                    shown next to the old rate. Until then, the rates above are the rates as published, and they are
-                    indicative: always confirm the rate and the weight with your buyer before you sell.
-                </p>
+                <div className="mt-6 space-y-6">
+                    {checks.map((check) => (
+                        <article key={check.date} className="rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
+                            <p className="text-sm font-semibold text-brand-green">{check.date}</p>
+                            <h3 className="mt-2 text-xl font-bold text-brand-dark">{check.result}</h3>
+                            <p className="mt-2 text-slate-600">{check.detail}</p>
+                        </article>
+                    ))}
+                </div>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">How a check works</h2>
                 <p className="mt-3 text-slate-600">
@@ -81,5 +100,6 @@ const RateHistory: React.FC = () => {
         </div>
     )
 }
+
 
 export default RateHistory

@@ -1,12 +1,22 @@
 import React from 'react'
+
 import { NavLink } from 'react-router-dom'
+
 import Navbar from '../components/layout/Navbar'
+
 import Footer from '../components/layout/Footer'
+
 
 // Dated updates feed (F3). One post per real change — a rate re-check, a
 // new tool or guide, or a page improvement. NEVER backdate a post: each
 // entry is written on the day the work actually happened.
+
 const posts = [
+    {
+        date: '24 Nov 2026',
+        title: 'Weekly rate check: no change',
+        body: 'The first weekly rate check is done. All six published rates were re-checked against current market listings on 24 Nov 2026 — newspaper, plastic, iron, electronics, copper and cardboard — and none of them moved, so the published rates are unchanged. The check is logged with its date on the rate history page, and the next check is on Tuesday 1 Dec 2026.',
+    },
     {
         date: '17 Nov 2026',
         title: 'Scrap-value calculator is live',
@@ -18,6 +28,7 @@ const posts = [
         body: 'Several improvements went live today. The About page now names Muhammad Nauman as the person who runs RaddiGo, with a short note on how the rates are checked. A new rate-history page records every rate check with its real date. The guides now explain grade and condition — for example clean versus mixed copper, and dry versus wet paper — and link to real references. The footer was cleaned up. The six published rates are unchanged.',
     },
 ]
+
 
 const Updates: React.FC = () => {
     return (
@@ -64,5 +75,6 @@ const Updates: React.FC = () => {
         </div>
     )
 }
+
 
 export default Updates
