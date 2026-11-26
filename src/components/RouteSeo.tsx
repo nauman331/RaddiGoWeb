@@ -13,7 +13,7 @@ export const ROUTE_SEO: Record<string, { title: string; description: string }> =
     '/': {
         title: 'RaddiGo – Lahore Scrap Rates & Recycling Guide | Newspaper, Plastic, Iron & Copper Prices',
         description:
-            'RaddiGo is an informational site for Lahore scrap sellers: per-kg scrap rates for newspapers, books, cardboard, plastic, iron, copper and electronics, plus sorting and recycling guides.',
+            'Lahore scrap rates today: Newspaper Rs 80/kg, Plastic Rs 40/kg, Iron Rs 110/kg, Copper Rs 1800/kg, Electronics Rs 200/kg, Cardboard Rs 30/kg — plus sorting guides and a scrap-value calculator. Informational site, no booking.',
     },
     '/how-it-works': {
         title: 'How Scrap Selling Works | RaddiGo',
@@ -21,9 +21,9 @@ export const ROUTE_SEO: Record<string, { title: string; description: string }> =
             'How selling scrap generally works: check the rate, sort and weigh honestly, compare offers, then sell. An informational guide — no booking, no app.',
     },
     '/live-rates': {
-        title: 'Live Scrap Rates in Lahore | RaddiGo',
+        title: 'Scrap Rates in Lahore Today – Per Kg Prices | RaddiGo',
         description:
-            'Per-kg scrap rates for newspapers, plastic, iron, copper, cardboard and electronics in Lahore. Rates are indicative and change with the market.',
+            'Per-kg scrap rates in Lahore today: Newspaper Rs 80/kg, Copper Rs 1800/kg, Iron Rs 110/kg, Plastic Rs 40/kg, Electronics Rs 200/kg, Cardboard Rs 30/kg. Last checked 24 Nov 2026. Rates are indicative — confirm with your buyer.',
     },
     '/safety': {
         title: 'Scrap Handling Safety Tips | RaddiGo',
@@ -41,9 +41,9 @@ export const ROUTE_SEO: Record<string, { title: string; description: string }> =
             'RaddiGo is an informational site for Lahore scrap sellers: per-kg rates and recycling guides. It does not offer pickup booking.',
     },
     '/lahore-pickup': {
-        title: 'Lahore Scrap Rates | RaddiGo',
+        title: 'Lahore Raddi Rates Today – Scrap Prices Per Kg | RaddiGo',
         description:
-            'Lahore scrap rates and materials: newspapers, plastic, metal and electronics per kg, plus sorting tips.',
+            'Lahore raddi rates today: newspaper, plastic, iron, copper, cardboard and electronics per kg, plus sorting tips. Informational rates guide — no booking.',
     },
     '/business-pickup': {
         title: 'Business Scrap Rates | RaddiGo',
@@ -58,7 +58,7 @@ export const ROUTE_SEO: Record<string, { title: string; description: string }> =
     '/pricing': {
         title: 'Scrap Pricing Explained | RaddiGo',
         description:
-            'How scrap pricing works: per-kg rates, what affects the rate, and a worked example. Rates are indicative and change with the market.',
+            'How scrap pricing works in Lahore: per-kg rates for newspaper, plastic, iron, copper, cardboard and electronics, what affects the rate, and a worked example. Rates are indicative.',
     },
     '/coverage': {
         title: 'Coverage: Lahore Focus | RaddiGo',
@@ -124,6 +124,21 @@ export const ROUTE_SEO: Record<string, { title: string; description: string }> =
         title: 'Rate History | RaddiGo',
         description:
             'A public log of every RaddiGo rate check: the date of each check and whether any rate changed.',
+    },
+    '/copper-rate-lahore': {
+        title: 'Copper (Tamba) Scrap Rate in Lahore Today | RaddiGo',
+        description:
+            'Copper scrap rate in Lahore: Rs 1800/kg for household copper. Clean wire, mixed copper and per-maund prices explained, plus how to get a fair offer.',
+    },
+    '/iron-rate-lahore': {
+        title: 'Iron (Loha) Scrap Rate in Lahore Today | RaddiGo',
+        description:
+            'Iron scrap rate in Lahore: Rs 110/kg. HMS grades, rebar and structural iron, per-maund prices, and how condition affects the offer.',
+    },
+    '/newspaper-rate-lahore': {
+        title: 'Newspaper (Akhbar) Raddi Rate in Lahore Today | RaddiGo',
+        description:
+            'Old newspaper raddi rate in Lahore: Rs 80/kg for clean, dry, bundled paper. Per-maund price, grade differences, and sorting tips.',
     },
 }
 

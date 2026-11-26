@@ -47,6 +47,17 @@ const LiveRates: React.FC = () => {
                     </table>
                 </div>
 
+                <h2 className="mt-10 text-2xl font-bold text-brand-dark">Rates by material</h2>
+                <p className="mt-3 text-slate-600">
+                    Each material has its own rate and its own guide. See the per-material pages for grades,
+                    per-maund prices and preparation tips.
+                </p>
+                <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-600">
+                    <li><NavLink to="/copper-rate-lahore" className="font-semibold text-brand-green underline">Copper (tamba) — Rs 1800/kg</NavLink></li>
+                    <li><NavLink to="/iron-rate-lahore" className="font-semibold text-brand-green underline">Iron (loha) — Rs 110/kg</NavLink></li>
+                    <li><NavLink to="/newspaper-rate-lahore" className="font-semibold text-brand-green underline">Newspaper (akhbar) — Rs 80/kg</NavLink></li>
+                </ul>
+
                 <div className="mt-10 rounded-2xl border border-amber-200 bg-amber-50 p-6">
                     <h2 className="text-xl font-bold text-brand-dark">Important: rates are indicative</h2>
                     <p className="mt-2 text-slate-700">

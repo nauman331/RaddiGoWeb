@@ -26,6 +26,9 @@ const MaterialsRecyclingExplained = lazy(() => import('./pages/MaterialsRecyclin
 const Calculator = lazy(() => import('./pages/Calculator'))
 const Updates = lazy(() => import('./pages/Updates'))
 const RateHistory = lazy(() => import('./pages/RateHistory'))
+const CopperRate = lazy(() => import('./pages/CopperRate'))
+const IronRate = lazy(() => import('./pages/IronRate'))
+const NewspaperRate = lazy(() => import('./pages/NewspaperRate'))
 
 const App: React.FC = () => {
   return (
@@ -55,6 +58,9 @@ const App: React.FC = () => {
         <Route path='/calculator' element={<Calculator />} />
         <Route path='/updates' element={<Updates />} />
         <Route path='/rate-history' element={<RateHistory />} />
+        <Route path='/copper-rate-lahore' element={<CopperRate />} />
+        <Route path='/iron-rate-lahore' element={<IronRate />} />
+        <Route path='/newspaper-rate-lahore' element={<NewspaperRate />} />
       </Routes>
     </Suspense>
   )
