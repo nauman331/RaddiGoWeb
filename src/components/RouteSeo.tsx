@@ -140,6 +140,26 @@ export const ROUTE_SEO: Record<string, { title: string; description: string }> =
         description:
             'Old newspaper raddi rate in Lahore: Rs 80/kg for clean, dry, bundled paper. Per-maund price, grade differences, and sorting tips.',
     },
+    '/plastic-rate-lahore': {
+        title: 'Plastic Scrap Rate in Lahore Today | RaddiGo',
+        description:
+            'Plastic scrap rate in Lahore: Rs 40/kg for mixed household plastic. PET, HDPE and PP grades, per-maund prices, and sorting tips.',
+    },
+    '/cardboard-rate-lahore': {
+        title: 'Cardboard (Gatta) Rate in Lahore Today | RaddiGo',
+        description:
+            'Cardboard (gatta) rate in Lahore: Rs 30/kg. Corrugated vs mixed board, per-maund prices, and how to keep boxes dry for a better offer.',
+    },
+    '/electronics-rate-lahore': {
+        title: 'Electronics & E-Waste Scrap Rate in Lahore | RaddiGo',
+        description:
+            'Electronics scrap rate in Lahore: Rs 200/kg. What affects the value of old phones, laptops and circuit boards, plus safe battery handling.',
+    },
+    '/raddi-wala-near-me': {
+        title: 'Raddi Wala Near Me in Lahore – Find a Kabari | RaddiGo',
+        description:
+            'How to find a raddi wala (kabari) near you in Lahore: mandi areas, what to ask, how rates and weighing work. An informational guide — no booking.',
+    },
 }
 
 function upsertMeta(attr: 'name' | 'property', key: string, content: string) {

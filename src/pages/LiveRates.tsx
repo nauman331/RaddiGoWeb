@@ -56,6 +56,9 @@ const LiveRates: React.FC = () => {
                     <li><NavLink to="/copper-rate-lahore" className="font-semibold text-brand-green underline">Copper (tamba) — Rs 1800/kg</NavLink></li>
                     <li><NavLink to="/iron-rate-lahore" className="font-semibold text-brand-green underline">Iron (loha) — Rs 110/kg</NavLink></li>
                     <li><NavLink to="/newspaper-rate-lahore" className="font-semibold text-brand-green underline">Newspaper (akhbar) — Rs 80/kg</NavLink></li>
+                    <li><NavLink to="/plastic-rate-lahore" className="font-semibold text-brand-green underline">Plastic — Rs 40/kg</NavLink></li>
+                    <li><NavLink to="/cardboard-rate-lahore" className="font-semibold text-brand-green underline">Cardboard (gatta) — Rs 30/kg</NavLink></li>
+                    <li><NavLink to="/electronics-rate-lahore" className="font-semibold text-brand-green underline">Electronics — Rs 200/kg</NavLink></li>
                 </ul>
 
                 <div className="mt-10 rounded-2xl border border-amber-200 bg-amber-50 p-6">

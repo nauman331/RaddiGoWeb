@@ -29,6 +29,10 @@ const RateHistory = lazy(() => import('./pages/RateHistory'))
 const CopperRate = lazy(() => import('./pages/CopperRate'))
 const IronRate = lazy(() => import('./pages/IronRate'))
 const NewspaperRate = lazy(() => import('./pages/NewspaperRate'))
+const PlasticRate = lazy(() => import('./pages/PlasticRate'))
+const CardboardRate = lazy(() => import('./pages/CardboardRate'))
+const ElectronicsRate = lazy(() => import('./pages/ElectronicsRate'))
+const RaddiWalaNearMe = lazy(() => import('./pages/RaddiWalaNearMe'))
 
 const App: React.FC = () => {
   return (
@@ -61,6 +65,10 @@ const App: React.FC = () => {
         <Route path='/copper-rate-lahore' element={<CopperRate />} />
         <Route path='/iron-rate-lahore' element={<IronRate />} />
         <Route path='/newspaper-rate-lahore' element={<NewspaperRate />} />
+        <Route path='/plastic-rate-lahore' element={<PlasticRate />} />
+        <Route path='/cardboard-rate-lahore' element={<CardboardRate />} />
+        <Route path='/electronics-rate-lahore' element={<ElectronicsRate />} />
+        <Route path='/raddi-wala-near-me' element={<RaddiWalaNearMe />} />
       </Routes>
     </Suspense>
   )
