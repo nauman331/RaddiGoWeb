@@ -3,6 +3,7 @@ import Navbar from '../components/layout/Navbar'
 import Footer from '../components/layout/Footer'
 import { NavLink } from 'react-router-dom'
 import RateCheckedStamp from '../components/RateCheckedStamp'
+import SellScrapCta from '../components/SellScrapCta'
 
 const RaddiWalaNearMe: React.FC = () => {
     return (
@@ -11,7 +12,7 @@ const RaddiWalaNearMe: React.FC = () => {
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Raddi wala near me in Lahore – find a kabari</h1>
                 <p className="mt-4 text-lg text-slate-600">The short answer: your nearest kabari is usually the one your neighbours already use. Ask around your street first. A mohalla kabari who passes through the area, or one a neighbour recommends, is the fastest way to sell a household pile of scrap in Lahore.</p>
-                <p className="mt-3 text-lg text-slate-600">This guide shows how to find one, what to ask before you sell, how the weighing should work, and when a second offer is worth your time. This is an informational guide only: RaddiGo does not book pickups, does not list phone numbers, and does not recommend specific buyers.</p>
+                <p className="mt-3 text-lg text-slate-600">This guide shows how to find one, what to ask before you sell, how the weighing should work, and when a second offer is worth your time. RaddiGo itself does not book pickups: if you use the WhatsApp button on this site, we connect you with a verified dealer in your area, and the dealer handles the pickup, weighing and payment.</p>
                 <RateCheckedStamp />
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Start with your own street</h2>
@@ -84,9 +85,10 @@ const RaddiWalaNearMe: React.FC = () => {
                     own city may pay a different rate, so confirm it locally before you sell.
                 </p>
                 <p className="mt-3 text-slate-600">
-                    <strong>Does RaddiGo send a kabari to my home?</strong> No. RaddiGo is an informational site. It
-                    publishes rates and guides, and does not book pickups or arrange collections.
+                    <strong>Does RaddiGo send a kabari to my home?</strong> No — RaddiGo itself does not send a collector. If you use the WhatsApp button on this site, we connect you with a verified dealer in your area, and the dealer arranges the pickup, weighing and payment.
                 </p>
+
+                <SellScrapCta />
 
                 <div className="mt-10 flex flex-wrap gap-4">
                     <NavLink

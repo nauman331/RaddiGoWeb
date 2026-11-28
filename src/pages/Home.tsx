@@ -12,6 +12,7 @@ import CoverageSection from '../components/CoverageSection'
 import CreatorSection from '../components/CreatorSection'
 import FAQSection from '../components/FAQSection'
 import CalculatorWidget from '../components/CalculatorWidget'
+import SellScrapCta from '../components/SellScrapCta'
 
 // Note: this site is informational (rates + guides) and does not offer
 // pickup booking, so pickup testimonials and booking forms are not used
@@ -49,6 +50,7 @@ const Home: React.FC = () => {
                 <CreatorSection />
                 <FAQSection />
                 <Cta />
+                <SellScrapCta />
             </main>
             <Footer />
         </div>

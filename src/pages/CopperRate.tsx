@@ -3,6 +3,7 @@ import Navbar from '../components/layout/Navbar'
 import Footer from '../components/layout/Footer'
 import { NavLink } from 'react-router-dom'
 import RateCheckedStamp from '../components/RateCheckedStamp'
+import SellScrapCta from '../components/SellScrapCta'
 
 const CopperRate: React.FC = () => {
     return (
@@ -113,6 +114,8 @@ const CopperRate: React.FC = () => {
                     Watch the buyer&apos;s scale when it is weighed. Ask for the weight and the rate to be stated
                     before you agree.
                 </p>
+
+                <SellScrapCta material="Copper" />
 
                 <div className="mt-10 flex flex-wrap gap-4">
                     <NavLink

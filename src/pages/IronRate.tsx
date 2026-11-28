@@ -3,6 +3,7 @@ import Navbar from '../components/layout/Navbar'
 import Footer from '../components/layout/Footer'
 import { NavLink } from 'react-router-dom'
 import RateCheckedStamp from '../components/RateCheckedStamp'
+import SellScrapCta from '../components/SellScrapCta'
 
 const IronRate: React.FC = () => {
     return (
@@ -110,6 +111,8 @@ const IronRate: React.FC = () => {
                     by buyers. Stainless steel is different. It does not rust like ordinary iron, so keep it apart
                     and ask which rate applies.
                 </p>
+
+                <SellScrapCta material="Iron" />
 
                 <div className="mt-10 flex flex-wrap gap-4">
                     <NavLink
