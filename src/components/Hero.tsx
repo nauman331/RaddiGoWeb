@@ -8,6 +8,7 @@ const rates = [
     { label: 'Iron', value: 'Rs. 110/kg' },
     { label: 'Electronics', value: 'Rs. 200/kg' },
     { label: 'Copper', value: 'Rs. 1800/kg' },
+    { label: 'Cardboard', value: 'Rs. 30/kg' },
 ]
 
 const Hero: React.FC = () => {
@@ -25,13 +26,18 @@ const Hero: React.FC = () => {
                             <span className="text-brand-green">clearly shown.</span>
                         </h1>
                         <p className="max-w-2xl text-lg text-slate-600">
-                            RaddiGo is an informational site for scrap sellers in Lahore. Check the per-kg rates for
-                            newspapers, plastic, metal, and electronics, learn how to sort your scrap, and compare offers
-                            before you sell.
+                            Newspaper Rs. 80/kg. Plastic Rs. 40/kg. Iron Rs. 110/kg. Electronics Rs. 200/kg. Copper
+                            Rs. 1800/kg. Cardboard Rs. 30/kg. Those are the rates listed on this site for Lahore,
+                            last checked on 24 Nov 2026.
+                        </p>
+                        <p className="max-w-2xl text-lg text-slate-600">
+                            RaddiGo is an informational site. It does not buy scrap and it does not book pickups. It
+                            exists so you can check the rate, sort your scrap, and talk to a buyer knowing what your
+                            material is worth.
                         </p>
 
                         <ul className="flex flex-wrap items-center gap-3 text-sm text-slate-600">
-                            {['Transparent rates', 'Sorting guides', 'Lahore focus'].map((item) => (
+                            {['Rates checked 24 Nov 2026', 'Sorting guides', 'Lahore focus'].map((item) => (
                                 <li
                                     key={item}
                                     className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-2 shadow-sm"
@@ -56,8 +62,8 @@ const Hero: React.FC = () => {
                             </NavLink>
                         </div>
                         <p className="text-sm text-slate-500">
-                            Rates shown here are indicative and change with the market — always confirm the rate with your
-                            buyer before selling.
+                            Rates shown here are indicative and change with the market. Always confirm the rate with
+                            your buyer before selling.
                         </p>
                     </div>
 

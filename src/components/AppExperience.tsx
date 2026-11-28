@@ -14,27 +14,31 @@ const AppExperience: React.FC = () => {
         <section className="bg-brand-light px-6 py-20" aria-labelledby="app-experience-heading">
             <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2">
                 <div>
-                    <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-green">How to read a rate</p>
+                    <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-green">Do the maths yourself</p>
                     <h2 id="app-experience-heading" className="mt-3 text-3xl font-heading font-bold text-brand-dark">
-                        Work out what your scrap is worth, in three steps
+                        One small pile, worked out line by line
                     </h2>
                     <p className="mt-4 text-lg text-slate-600">
-                        Multiply the weight of each material by its per-kg rate, add the materials together, and compare
-                        that figure with the offers you receive. Sorted, dry, clean material is usually valued more
-                        easily than mixed, wet material.
+                        Take a normal household pile. Ten kilos of old newspapers, five kilos of plastic bottles, and
+                        four kilos of iron from a broken stand. Each material gets its own line, its own rate, and its
+                        own total.
+                    </p>
+                    <p className="mt-4 text-lg text-slate-600">
+                        That is the whole method. No buyer needs to explain it to you, and no buyer can change the
+                        arithmetic once the weights are written down.
                     </p>
                     <ul className="mt-8 space-y-3 text-slate-700">
                         <li className="flex items-start gap-3">
                             <span className="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-brand-green" aria-hidden="true" />
-                            <span>Weigh each material separately where you can.</span>
+                            <span>Weigh each material on its own, and write the weight down.</span>
                         </li>
                         <li className="flex items-start gap-3">
                             <span className="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-brand-green" aria-hidden="true" />
-                            <span>Apply the per-kg rate for that material.</span>
+                            <span>Multiply the weight by that material’s per-kg rate.</span>
                         </li>
                         <li className="flex items-start gap-3">
                             <span className="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-brand-green" aria-hidden="true" />
-                            <span>Compare the total with at least one other offer before selling.</span>
+                            <span>Add the lines together. That total is your starting point for the sale.</span>
                         </li>
                     </ul>
                     <div className="mt-8">

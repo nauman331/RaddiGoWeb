@@ -2,9 +2,9 @@ import React from 'react'
 import { NavLink } from 'react-router-dom'
 
 const opportunities = [
-    'Readers can use the rates and sorting guides to understand what their scrap is worth before selling.',
-    'Students and local groups can use the recycling guides to learn how paper, plastic, and metal are sorted and reused.',
-    'Shops and offices can use the bulk-sorting guidance to keep recyclable material separate from general waste.',
+    'Households: check the rate before the buyer knocks, so the pile of old newspapers and bottles in the corner has a number on it.',
+    'Students and local groups: use the sorting guides to see how paper, plastic, and metal are separated and reused, step by step.',
+    'Shops and offices: use the bulk-sorting guidance to keep cardboard and paper apart from general waste, and to keep a simple record of what was sold.',
 ]
 
 const CreatorSection: React.FC = () => {
@@ -12,13 +12,18 @@ const CreatorSection: React.FC = () => {
         <section className="bg-slate-900 px-6 py-20 text-white" aria-labelledby="creator-heading">
             <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[0.9fr_1.1fr]">
                 <div>
-                    <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-green">For readers and recyclers</p>
+                    <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-green">Who reads this site</p>
                     <h2 id="creator-heading" className="mt-3 text-3xl font-heading font-bold">
-                        Built for people who want to recycle with their eyes open
+                        Three kinds of readers, one use: know the rate first
                     </h2>
                     <p className="mt-4 text-lg text-slate-400">
-                        This site does not run a pickup service. It exists so scrap sellers, students, and local businesses
-                        can read clear rates, learn sorting, and make better decisions when they sell.
+                        This site does not run a pickup service. It is a reference. A household checks it before
+                        selling. A student reads it to learn how recycling works. A shopkeeper checks it before a
+                        buyer quotes a price for a month of cardboard.
+                    </p>
+                    <p className="mt-4 text-lg text-slate-400">
+                        The advice is the same for all three: sort the material, weigh it separately, and work out
+                        the total yourself.
                     </p>
                     <NavLink
                         to="/contact"

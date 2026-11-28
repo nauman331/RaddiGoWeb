@@ -6,11 +6,11 @@ import Footer from '../components/layout/Footer'
 const steps = [
     {
         title: '1. Check the rates',
-        text: 'Start on the live rates page. Find the per-kg rate for each material you have — newspapers, plastic, iron, copper, electronics, or cardboard.',
+        text: 'Start on the live rates page. Find the per-kg rate for each material you have: newspapers Rs. 80/kg, plastic Rs. 40/kg, iron Rs. 110/kg, copper Rs. 1800/kg, electronics Rs. 200/kg, or cardboard Rs. 30/kg. Write them down. You will use them in every step that follows.',
     },
     {
         title: '2. Read the sorting guide',
-        text: 'The recycling guide explains how to sort each material at home: keep paper dry, group plastic by type, and keep metal and electronics apart.',
+        text: 'The recycling guide explains how to sort each material at home: keep paper dry, group plastic by type, and keep metal and electronics apart. Ten minutes of reading now saves you money at the scale later.',
     },
     {
         title: '3. Compare offers, then sell',
@@ -25,8 +25,10 @@ const GetStarted: React.FC = () => {
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Get started with RaddiGo</h1>
                 <p className="mt-4 text-lg text-slate-600">
-                    RaddiGo is an informational site: it publishes Lahore scrap rates and recycling guides. It does not
-                    run a pickup service, a partner programme, or payments. Here is how to use the site.
+                    Never sold scrap before? You need three things: the rate, a sorted pile, and your own total worked
+                    out before any buyer sees the pile. That is the whole job. RaddiGo is an informational site. It
+                    publishes Lahore scrap rates and recycling guides. It does not run a pickup service, a partner
+                    programme, or payments. Here is how to use the site, in order, as a first-timer.
                 </p>
 
                 <div className="mt-10 space-y-6">
@@ -42,20 +44,47 @@ const GetStarted: React.FC = () => {
                     <h2 className="text-xl font-bold text-brand-dark">What this site does not do</h2>
                     <p className="mt-2 text-slate-600">
                         This site does not take bookings, arrange pickups, hire collectors, or handle payments. If you
-                        see a page or link that suggests otherwise, it is outdated — please tell us by email so we can
+                        see a page or link that suggests otherwise, it is outdated. Please tell us by email so we can
                         fix it.
                     </p>
                 </div>
 
-                <h2 className="mt-10 text-2xl font-bold text-brand-dark">A first-time seller's checklist</h2>
+                <h2 className="mt-10 text-2xl font-bold text-brand-dark">Your first sale, as a checklist</h2>
                 <p className="mt-3 text-slate-600">
-                    If you have never sold scrap before, a short checklist helps. First, gather everything in one
-                    place and see what you have — paper, cardboard, plastic, metal, electronics. Second, sort it:
-                    keep paper dry, group plastic by type, and keep metal and electronics apart. Third, weigh each
-                    material on its own, or ask for separate weights. Fourth, check the rate for each material on the
-                    live rates page and work out your total. Fifth, compare more than one offer, confirm the rate and
-                    the weight, and only then agree. Nothing here needs booking or payment — this site only gives you
-                    the information to sell with confidence.
+                    Tick these off in order and nothing important gets missed.
+                </p>
+                <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-600">
+                    <li><strong>Gather.</strong> Put everything in one place and see what you have: paper, cardboard, plastic, metal, electronics.</li>
+                    <li><strong>Sort.</strong> Keep paper dry, group plastic by type, keep copper apart from iron, and keep metal and electronics apart from everything else.</li>
+                    <li><strong>Weigh.</strong> Weigh each material on its own, or ask for separate weights. Even a bathroom scale gives a useful rough figure.</li>
+                    <li><strong>Work out your total.</strong> Check the rate for each material on the live rates page and multiply weight by rate, material by material.</li>
+                    <li><strong>Compare.</strong> Get more than one offer where you can, confirm the rate and the weight, and only then agree.</li>
+                    <li><strong>Write it down.</strong> Date, material, weight, rate, total. Your next sale starts from this note, not from memory.</li>
+                </ul>
+                <p className="mt-3 text-slate-600">
+                    Nothing here needs booking or payment. This site only gives you the information to sell with
+                    confidence. The checklist is the whole method, and it works the same way on your tenth sale as on
+                    your first.
+                </p>
+
+                <h2 className="mt-10 text-2xl font-bold text-brand-dark">Mistakes first-timers make</h2>
+                <p className="mt-3 text-slate-600">
+                    Three mistakes show up again and again, and all three are easy to avoid once you know them.
+                    The first is selling a mixed pile. One bag with paper, plastic, and a few iron pieces in it gets
+                    priced at the lowest rate in the bag, not the average. Sort first, even roughly. Paper in one
+                    bag and everything else in another already helps.
+                </p>
+                <p className="mt-3 text-slate-600">
+                    The second is accepting the first offer without a number of your own. If you have not worked out
+                    your total before the buyer arrives, you have nothing to compare the offer against. Five minutes
+                    with the rates page and a bathroom scale fixes that completely. The third is selling wet paper.
+                    A bundle that got rained on looks heavier, so it feels like it should be worth more, but wet
+                    paper is damaged paper. Buyers discount it heavily or refuse it. Keep paper under cover, always.
+                </p>
+                <p className="mt-3 text-slate-600">
+                    None of these mistakes is expensive the first time. But they repeat. A seller who makes the same
+                    mistake on every sale loses a little on every sale, and over a year that adds up to real money.
+                    The checklist above exists so you only make each mistake once, if at all.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Which page to use for what</h2>
@@ -65,7 +94,7 @@ const GetStarted: React.FC = () => {
                     page explains how totals are worked out and why offers vary. The safety page covers gloves,
                     lifting, batteries, and storage. The coverage page explains which cities the rates are written
                     for. And the contact page is where you can report a mistake or ask a question. You do not need to
-                    read everything at once — start with the rates, then open the guide that matches what you are
+                    read everything at once. Start with the rates, then open the guide that matches what you are
                     holding.
                 </p>
 
@@ -74,15 +103,15 @@ const GetStarted: React.FC = () => {
                     A small notebook makes selling simpler over time. Each time you sell, write down the date, the
                     material, the weight, the per-kg rate, and the total. After a few sales you will see patterns:
                     which material you collect most, what it usually earns, and whether an offer is better or worse
-                    than usual. Records also help when you compare buyers — instead of relying on memory, you can
-                    point to what you were paid last time. There is no app or account needed for this; a notebook or a
+                    than usual. Records also help when you compare buyers. Instead of relying on memory, you can
+                    point to what you were paid last time. There is no app or account needed for this. A notebook or a
                     notes page on your phone is enough.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Frequently asked questions</h2>
                 <p className="mt-3 text-slate-600">
                     <strong>Do I need to book anything to use this site?</strong> No. This site does not take
-                    bookings, arrange pickups, or handle payments — it only publishes rates and guides.
+                    bookings, arrange pickups, or handle payments. It only publishes rates and guides.
                 </p>
                 <p className="mt-3 text-slate-600">
                     <strong>How much is my scrap worth?</strong> It depends on the material, the weight, and the

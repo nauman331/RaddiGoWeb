@@ -5,7 +5,7 @@ import React from 'react'
 // no support claims, no payment claims.
 const stats = [
     { value: '6', label: 'materials with listed per-kg rates' },
-    { value: 'Lahore', label: 'city focus of the rates on this site' },
+    { value: 'Lahore', label: 'the one city these rates are checked for' },
     { value: 'Rs./kg', label: 'how every rate on this site is shown' },
     { value: 'Free', label: 'rates and guides on this site — no sign-up needed' },
 ]
@@ -17,11 +17,15 @@ const StatsSection: React.FC = () => {
                 <div>
                     <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-green">What this site is</p>
                     <h2 id="stats-heading" className="mt-3 text-3xl font-heading font-bold text-brand-dark">
-                        A practical guide to scrap rates in Lahore
+                        A small site that does one job: Lahore scrap rates
                     </h2>
                     <p className="mt-4 text-lg text-slate-600">
-                        RaddiGo publishes scrap rates and sorting guides so families, shops, and small businesses can
-                        understand what their scrap is worth before they sell it to any buyer.
+                        RaddiGo lists six per-kg rates and explains how to sort and weigh scrap before you sell it.
+                        That is the whole job. It does not buy scrap, arrange pickups, or take payments.
+                    </p>
+                    <p className="mt-4 text-lg text-slate-600">
+                        The rates are a public guide, not a promise. A buyer may offer more or less, depending on
+                        the material, its condition, and the market on the day.
                     </p>
                 </div>
                 <dl className="grid gap-4 sm:grid-cols-2">

@@ -6,51 +6,51 @@ import { NavLink } from 'react-router-dom'
 const faqs = [
     {
         question: 'RaddiGo kya hai?',
-        answer: 'RaddiGo ek maloomati website hai jo Lahore ke liye scrap ke per-kg rates aur recycling ki rehnumai shaya karti hai. Yeh website pickup booking nahi leti aur payment nahi karti.',
+        answer: 'RaddiGo is an information website. It publishes per-kg scrap rates for Lahore and guides on recycling. It does not take pickup bookings and it does not handle payments.',
     },
     {
         question: 'Is site par kon se materials ke rates hain?',
-        answer: 'Akhbar Rs. 80/kg, Plastic Rs. 40/kg, Loha Rs. 110/kg, Electronics Rs. 200/kg, Tamba Rs. 1800/kg, aur Cardboard Rs. 30/kg. Tamam rates live rates page par maujood hain.',
+        answer: 'Newspaper Rs. 80/kg, plastic Rs. 40/kg, iron Rs. 110/kg, electronics Rs. 200/kg, copper Rs. 1800/kg, and cardboard Rs. 30/kg. All six rates are on the live rates page.',
     },
     {
         question: 'Kya yeh rates pakki qeemat hain?',
-        answer: 'Nahi. Yeh rates indicative hain aur market, material ki halat, aur miqdar ke sath badalte hain. Bechne se pehle buyer se rate, wazan aur material ki type zaroor confirm karein.',
+        answer: 'No. These rates are indicative. They change with the market, the condition of the material, and the quantity. Before you sell, confirm the rate, the weight, and the type of material with your buyer.',
     },
     {
         question: 'Raddi bechne se pehle kya karna chahiye?',
-        answer: 'Pehle rate dekhein, phir material ko sort karein — kagaz sookha, plastic alag, loha alag, electronics alag — aur phir ek se zyada buyers se rate compare karke faisla karein.',
+        answer: 'First check the rate. Then sort your material: dry paper on its own, plastic on its own, iron on its own, electronics on their own. Then ask more than one buyer and compare before you decide.',
     },
     {
         question: 'Kagaz aur cardboard ko kaise sort karein?',
-        answer: 'Kagaz aur cardboard ko sookha aur saaf rakhein, dabbe chapte karke dein, aur geele ya khane se gande kagaz ko alag rakhein. Geela kagaz ki qeemat kam hoti hai.',
+        answer: 'Keep paper and cardboard dry and clean. Flatten boxes before you hand them over. Keep wet paper, or paper stained with food, separate. Wet paper is worth less.',
     },
     {
         question: 'Plastic ko kaise sort karein?',
-        answer: 'Plastic ke containers ko dho kar saaf karein, type ke hisab se alag karein jahan mumkin ho, aur caps hata dein. Saaf aur sookhi plastic ki qeemat behtar hoti hai.',
+        answer: 'Rinse plastic containers and let them dry. Separate them by type where you can, and take the caps off. Clean, dry plastic gets a better price.',
     },
     {
         question: 'Loha aur tamba mein kya farq hai rate ke lihaz se?',
-        answer: 'Tamba lohe se bohat zyada qeemti hai — is site par tamba Rs. 1800/kg aur loha Rs. 110/kg shaya hai. Is liye in dono ko kabhi mila kar na dein; alag alag wazan karwayein.',
+        answer: 'Copper is worth far more than iron. On this site copper is Rs. 1800/kg and iron is Rs. 110/kg. A maund of copper is Rs. 72,000 and a maund of iron is Rs. 4,400. Never hand them over mixed. Weigh each one separately.',
     },
     {
         question: 'Electronics aur battery ka kya karna chahiye?',
-        answer: 'Electronics aur battery ko aam scrap se bilkul alag rakhein. Battery ko na todein, na dabayein, na jalayein, aur device khud kholne ki koshish na karein.',
+        answer: 'Keep electronics and batteries completely separate from other scrap. Do not break a battery open, crush it, or burn it. Do not open a device yourself.',
     },
     {
         question: 'Kya RaddiGo Lahore ke ilawa bhi rates deta hai?',
-        answer: 'Is site ke rates Lahore par markooz hain. Islamabad, Rawalpindi aur Karachi ke liye abhi alag city rates shaya nahi hue — coverage page par yeh saaf likha hai.',
+        answer: 'The rates on this site are for Lahore. No separate city rates have been published for Islamabad, Rawalpindi, or Karachi yet. The coverage page says this plainly.',
     },
     {
         question: 'Do buyers ek hi scrap ke liye mukhtalif rate kyun dete hain?',
-        answer: 'Kyunki rate material, uski halat, wazan, miqdar aur us din ki market par munhasir hota hai. Saaf, sookha aur sorted material aam tor par behtar offer lata hai.',
+        answer: 'Because the rate depends on the material, its condition, the weight, the quantity, and the market on that day. Clean, dry, sorted material usually gets a better offer.',
     },
     {
         question: 'Payment kaise hoti hai?',
-        answer: 'Payment aap aur buyer ke darmiyan tay hoti hai — yeh website payment nahi karti aur na hi uski zimmedar hai. Bechne se pehle payment ki shartein (kab aur kis tareeqe se) pehle se tay kar lein.',
+        answer: 'Payment is agreed between you and the buyer. This website does not pay anyone and is not part of the deal. Agree the terms — when and how you will be paid — before you sell.',
     },
     {
         question: 'Koi ghalti ya sawal ho to kahan rabta karein?',
-        answer: 'Humein email karein: hello@raddigo.pk. Rate ki ghalti, purani booking wali maloomat, ya guide ke mashware ke liye humein likhna behtar hai.',
+        answer: 'Email us: hello@raddigo.pk. Write about a wrong rate, old booking information on a page, or a guide you would like us to write.',
     },
 ]
 
@@ -75,8 +75,8 @@ const FAQPage: React.FC = () => {
                 />
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Aksar pooche jane wale sawalat</h1>
                 <p className="mt-4 text-lg text-slate-600">
-                    Rates, materials, sorting, Lahore coverage aur payment ke bare mein aam sawalat ke jawab. Yeh website
-                    ek maloomati site hai — booking ya pickup ki service nahi deti.
+                    Straight answers to the questions people ask most — about rates, materials, sorting, Lahore
+                    coverage, and payment. RaddiGo is an information site. It is not a booking or pickup service.
                 </p>
 
                 <div className="mt-10 space-y-6">

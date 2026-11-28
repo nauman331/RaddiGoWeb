@@ -6,12 +6,12 @@ import RateCheckedStamp from '../components/RateCheckedStamp'
 import LastUpdated from '../components/LastUpdated'
 
 const materials = [
-    { name: 'Kagaz aur akhbar', rate: 'Rs. 80/kg', tip: 'Sookha rakhein, bandh kar dein, aur geele kagaz ko alag rakhein.' },
-    { name: 'Cardboard', rate: 'Rs. 30/kg', tip: 'Dabbe chapte karke dein; geela cardboard ki qeemat kam hoti hai.' },
-    { name: 'Plastic', rate: 'Rs. 40/kg', tip: 'Type ke hisab se alag karein aur saaf rakhein.' },
-    { name: 'Loha', rate: 'Rs. 110/kg', tip: 'Dusre waste se alag rakhein aur wazan alag karwayein.' },
-    { name: 'Tamba', rate: 'Rs. 1800/kg', tip: 'Rate aur wazan dono achhi tarah confirm karein.' },
-    { name: 'Electronics', rate: 'Rs. 200/kg', tip: 'Battery aur tooti cheezein alag rakhein; khud kholne ki koshish na karein.' },
+    { name: 'Kagaz aur akhbar', rate: 'Rs. 80/kg', tip: 'Sookha rakhein, bandh kar dein, aur geele kagaz ko hamesha alag rakhein. Geela kagaz aadhi qeemat bhi nahi deta.' },
+    { name: 'Cardboard', rate: 'Rs. 30/kg', tip: 'Dabbe chapte karke dein. Geela cardboard ki qeemat kam hoti hai, is liye usay sookha rakhein.' },
+    { name: 'Plastic', rate: 'Rs. 40/kg', tip: 'Botalen alag, patli thelian alag. Saaf plastic ki qeemat mili-juli gandi plastic se behtar milti hai.' },
+    { name: 'Loha', rate: 'Rs. 110/kg', tip: 'Tamba se alag rakhein. Lohe mein mila hua tamba aap ka nuqsan hai, buyer ka faida.' },
+    { name: 'Tamba', rate: 'Rs. 1800/kg', tip: 'Yeh sab se qeemti material hai. Rate aur wazan dono achhi tarah confirm karein, aur wazan apni aankhon se dekhein.' },
+    { name: 'Electronics', rate: 'Rs. 200/kg', tip: 'Battery aur tooti cheezein alag rakhein. Khud kholne ki koshish na karein.' },
 ]
 
 const SellScrap: React.FC = () => {
@@ -21,9 +21,11 @@ const SellScrap: React.FC = () => {
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Ghar se raddi bechne ki rehnumai</h1>
                 <p className="mt-4 text-lg text-slate-600">
-                    Ghar ki raddi — purane akhbar, dabbe, plastic, loha aur purane electronics — bechne se pehle rate
-                    aur sorting jaan lena faida mand hai. Is page par materials, rates aur sorting ki bunyadi rehnumai
-                    hai. Yeh website booking ya pickup nahi karti; yeh maloomat sirf aap ki madad ke liye hai.
+                    Ghar ki raddi bechne ka asal usool aik hi hai: rate pehle maloom karein, phir sort karein, phir
+                    apna hisab khud karein, aur phir buyer se baat karein. Jo seller apna hisab pehle se jaanta hai,
+                    usay kam rate par bechna mushkil hota hai. Is page par materials, rates aur aik poora playbook
+                    hai, taake aap pehli dafa bhi bech rahe hon to aap ko pata ho ke kya karna hai. Yeh website
+                    booking ya pickup nahi karti; yeh maloomat sirf aap ki madad ke liye hai.
                 </p>
                 <RateCheckedStamp />
 
@@ -40,9 +42,23 @@ const SellScrap: React.FC = () => {
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Bechne se pehle 3 kaam</h2>
                 <ol className="mt-3 list-decimal space-y-2 pl-6 text-slate-600">
                     <li>Rate dekhein — live rates page par har material ka per-kg rate maujood hai.</li>
-                    <li>Sort karein — kagaz sookha, plastic alag, loha alag, electronics alag.</li>
+                    <li>Sort karein — kagaz sookha, plastic alag, loha alag, tamba alag, electronics alag.</li>
                     <li>Compare karein — ek se zyada buyers se rate poochein, wazan confirm karein, phir faisla karein.</li>
                 </ol>
+
+                <h2 className="mt-10 text-2xl font-bold text-brand-dark">Seller ka playbook: offer kaise parakhein</h2>
+                <p className="mt-3 text-slate-600">
+                    Achi offer ki pehchan teen cheezon se hoti hai. Pehli, har material ka alag rate bataya gaya ho,
+                    aik mila-jula rate nahi. Dusri, har material ka wazan alag alag tola gaya ho, aur wazan aap ne
+                    khud dekha ho. Teesri, kul raqam ka hisab saaf ho, jo aap ke apne hisab se milta ho. Agar in
+                    teeno mein se koi aik cheez missing ho to ruk jayein aur pooch lein. Jaldi mein faisla karna
+                    aksar nuqsan deta hai.
+                </p>
+                <p className="mt-3 text-slate-600">
+                    Aur aik baat yaad rakhein: buyer ka pehla rate aakhri rate nahi hota. Agar aap ke paas sorted,
+                    sookha aur saaf material hai to aap ki position mazboot hai. Dusre buyer ka rate poochna aap ka
+                    haq hai, aur aik acha buyer is baat se naraz nahi hota.
+                </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Ghar mein raddi jama karne ki aadat</h2>
                 <p className="mt-3 text-slate-600">
@@ -72,7 +88,8 @@ const SellScrap: React.FC = () => {
                 <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-600">
                     <li><strong>Har material ka alag rate kya hai?</strong> Mixed raddi ka aik rate na lein — kagaz, plastic, loha, tamba aur electronics ka rate alag alag poochein.</li>
                     <li><strong>Wazan kaise hoga?</strong> Har material ka wazan alag alag tolwayein, aur tarazu par wazan khud dekh lein.</li>
-                    <li><strong>Condition par kya farq parega?</strong> Agar kagaz geela ho, loha zang-aluuda ho ya tamba mixed ho to rate mein kya farq hoga — pehle se pooch lein.</li>
+                    <li><strong>Katt ya katoti to nahi?</strong> Agar kagaz geela ho, loha zang-aluuda ho ya tamba mixed ho to rate mein kya farq hoga — pehle se pooch lein, baad mein nahi.</li>
+                    <li><strong>Condition par kya farq parega?</strong> Geela ya mila-jula material hamesha kam qeemat par jata hai, is liye sort kar ke le jayein.</li>
                     <li><strong>Kul raqam ka hisab kya hai?</strong> Har material ka wazan aur rate likh kar kul raqam khud hisab karein, aur buyer ke hisab se mila kar dekhein. Apna hisab pehle se tayyar rakhne ke liye{' '}
                         <NavLink to="/calculator" className="font-semibold text-brand-dark hover:text-brand-green">
                             calculator
@@ -87,6 +104,7 @@ const SellScrap: React.FC = () => {
                 <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-600">
                     <li><strong>Geela kagaz ya cardboard dena:</strong> geeli cheezon ki qeemat kam hoti hai, is liye kagaz ko hamesha sookha rakhein.</li>
                     <li><strong>Sab kuch ek hi dher mein mila dena:</strong> mixed raddi ki qeemat alag alag material se kam hoti hai.</li>
+                    <li><strong>Tamba ko lohe mein mila dena:</strong> yeh sab se mehngi ghalti hai. Tamba Rs. 1800/kg hai aur loha Rs. 110/kg — aik chhota sa tukra bhi farq dalta hai.</li>
                     <li><strong>Pehli offer par foran maan lena:</strong> do ya teen buyers se rate poochne mein koi harj nahi.</li>
                     <li><strong>Wazan check kiye baghair bech dena:</strong> rate aur wazan dono mila kar kul raqam banti hai, is liye dono confirm karna zaroori hai.</li>
                 </ul>

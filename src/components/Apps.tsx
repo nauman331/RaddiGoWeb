@@ -13,20 +13,20 @@ const rates = [
 
 const points = [
     {
-        title: 'See rates before you sell',
-        description: 'Per-kg rates for every material listed here, so you are not guessing when a buyer makes an offer.',
+        title: 'Copper pays for itself in small amounts',
+        description: 'At Rs. 1800/kg, even 2 kg of copper wire is worth Rs. 3,600. Keep it apart and weigh it on its own.',
     },
     {
-        title: 'Sort for better value',
-        description: 'Dry paper, plastic grouped by type, and metal kept apart are easier to weigh and easier to value.',
+        title: 'Paper only pays when it is dry',
+        description: 'Wet newspaper weighs more but is worth less. Dry it, tie it in a bundle, and it keeps its Rs. 80/kg value.',
     },
     {
-        title: 'Know what affects price',
-        description: 'Material, quality, quantity, and market demand all move the rate. The live rates page explains each factor.',
+        title: 'Mixed piles get mixed prices',
+        description: 'A buyer offered one rate for a mixed pile is usually offering the lowest one. Sort first, then ask.',
     },
     {
-        title: 'Compare materials at a glance',
-        description: 'Copper and electronics sit far above paper and cardboard per kg — the table below shows the full picture.',
+        title: 'Watch the weighing, not just the rate',
+        description: 'The total is rate times weight. Stand by the scale, watch it read zero first, and note the weight yourself.',
     },
 ]
 
@@ -38,11 +38,12 @@ const Apps: React.FC = () => {
                     <div>
                         <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-green">Rates at a glance</p>
                         <h2 id="apps-heading" className="mt-3 text-3xl font-heading font-bold text-brand-dark lg:text-4xl">
-                            Know what your scrap is worth before you sell it
+                            Four things sellers learn too late
                         </h2>
                         <p className="mt-4 max-w-xl text-lg text-slate-600">
-                            No guessing, no vague verbal quotes. Use the rates on this site as a starting point, sort your
-                            scrap, and compare offers before you agree to a sale.
+                            Most people lose money on scrap in the same four ways. None of them is about the rate on
+                            the page. They are about wet paper, mixed piles, copper thrown in with iron, and a weighing
+                            nobody watched.
                         </p>
 
                         <ul className="mt-8 grid gap-5 sm:grid-cols-2">
@@ -92,8 +93,8 @@ const Apps: React.FC = () => {
                             ))}
                         </dl>
                         <p className="mt-6 text-sm text-slate-300">
-                            These rates are indicative and change with the market. Confirm the rate, the weight, and the
-                            material type with your buyer before selling.
+                            These rates are indicative and change with the market. Confirm the rate, the weight, and
+                            the material type with your buyer before selling.
                         </p>
                         <RateCheckedStamp className="mt-4 text-sm text-slate-300" />
                     </div>

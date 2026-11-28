@@ -62,7 +62,7 @@ const CalculatorWidget: React.FC = () => {
                     <p className="text-sm text-slate-500">
                         {totalKg > 0
                             ? `${totalKg.toLocaleString('en-US')} kg in total, worked out from the rates on this site.`
-                            : 'Enter the weight of each material above to see its value.'}
+                            : 'Type the weight of each material above. Weigh each one separately for a fair figure.'}
                     </p>
                 </div>
                 <NavLink
@@ -74,10 +74,10 @@ const CalculatorWidget: React.FC = () => {
             </div>
 
             <p className="border-t border-slate-100 px-6 py-4 text-sm text-slate-500">
-                Indicative only. These totals are worked out from the per-kg rates published on this site — they are
-                not a promise of what any buyer will pay. A buyer may offer more or less depending on the material's
-                condition, the quantity, and the market on the day. Always confirm the rate and the weight with your
-                buyer before you sell.
+                Indicative only. The total comes from the per-kg rates published on this site — it is not a promise
+                of what any buyer will pay. Wet paper, damp cardboard, and mixed material are usually valued lower
+                than clean, dry, separated material. Always confirm the rate and the weight with your buyer before
+                you sell.
             </p>
         </div>
     )

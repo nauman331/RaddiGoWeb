@@ -5,16 +5,16 @@ import Footer from '../components/layout/Footer'
 
 const steps = [
     {
-        title: '1. Check the rate first',
-        text: 'Look up the per-kg rate for your material on the live rates page, so you know roughly what it is worth before you talk to any buyer.',
+        title: '1. Morning: check the rate, look at the pile',
+        text: 'It starts with a pile. Old newspapers from the last few months, a few plastic bottles, an iron stand that finally gave up. Before anyone is called, look up the per-kg rate for each material on the live rates page. Newspaper Rs. 80/kg, plastic Rs. 40/kg, iron Rs. 110/kg, copper Rs. 1800/kg, cardboard Rs. 30/kg, electronics Rs. 200/kg. Write the numbers down. That piece of paper is the whole plan.',
     },
     {
-        title: '2. Sort and weigh honestly',
-        text: 'Keep paper dry, separate plastic by type, and keep metal apart from other waste. Scrap is usually weighed, and clean, separated material is easier to value fairly.',
+        title: '2. Midday: sort it, weigh it, do the maths',
+        text: 'Paper in one pile, kept dry. Plastic in another, bottles squeezed flat. Iron apart from copper, always, because one kilogram of copper is worth more than sixteen of iron. Electronics and batteries set aside on their own. Then weigh each pile separately, even on a bathroom scale, and work out the total: weight times rate, material by material. Now you know what the pile is worth before any buyer sees it.',
     },
     {
-        title: '3. Compare offers, then sell',
-        text: 'Rates change with the market, quality, and quantity. Compare more than one offer, confirm the rate and the weight, and only then agree to sell.',
+        title: '3. Afternoon: two offers, one decision',
+        text: 'Talk to a buyer, or take the pile to a mandi area such as Misri Shah, Badami Bagh or Bund Road, where several buyers trade in one place. Ask for the rate and the weight of each material separately. Watch the scale. Compare the total with your own number. If it is close, it is probably fair. If it is far off, ask why, and get a second offer before you agree. Then the pile is gone, the money is in hand, and the house is a little emptier.',
     },
 ]
 
@@ -25,9 +25,11 @@ const HowItWorks: React.FC = () => {
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">How selling scrap works</h1>
                 <p className="mt-4 text-lg text-slate-600">
-                    This page explains the general process of selling scrap in Lahore. RaddiGo does not offer pickup
-                    booking or payments — this site publishes rates and guides so you can sell with a clear picture of
-                    what your scrap is worth.
+                    Selling scrap in Lahore is a one-day job, and it follows the same path every time: check the
+                    rate, sort the pile, weigh it, compare offers, then sell. This page walks through one sale from
+                    morning to afternoon, so you can see each step before you do it yourself. RaddiGo does not offer
+                    pickup booking or payments. This site publishes rates and guides so you can sell with a clear
+                    picture of what your scrap is worth.
                 </p>
 
                 <div className="mt-10 space-y-6">
@@ -49,23 +51,24 @@ const HowItWorks: React.FC = () => {
                     </ul>
                 </div>
 
-                <h2 className="mt-10 text-2xl font-bold text-brand-dark">Sorting at home, step by step</h2>
+                <h2 className="mt-10 text-2xl font-bold text-brand-dark">The sorting hour, in five moves</h2>
                 <p className="mt-3 text-slate-600">
                     Sorting is easier if you do it in small steps. First, put everything in one place and look at what
-                    you have. Second, make a pile for paper and cardboard, and keep it dry — wet paper loses value
+                    you have. Second, make a pile for paper and cardboard, and keep it dry. Wet paper loses value
                     quickly. Third, make a pile for plastic, and group it by type where you can. Fourth, put metal in
-                    its own pile, away from everything else. Fifth, set electronics and batteries aside on their own,
-                    and never open them. Once each pile is separate, weigh them one at a time. A sorted load is
-                    simpler for a buyer to value, and you can see exactly what each material is worth.
+                    its own pile, away from everything else, with copper kept apart from iron. Fifth, set electronics
+                    and batteries aside on their own, and never open them. Once each pile is separate, weigh them one
+                    at a time. A sorted load is simpler for a buyer to value, and you can see exactly what each
+                    material is worth.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">What to do with tricky items</h2>
                 <p className="mt-3 text-slate-600">
                     Some items need extra care. Batteries should be kept apart from general scrap and never punctured,
-                    crushed, or burned — a damaged battery can leak or catch fire. Broken screens and sharp metal
+                    crushed, or burned. A damaged battery can leak or catch fire. Broken screens and sharp metal
                     should be handled with gloves and kept in a sturdy container. Wet paper and damp cardboard are hard
-                    to reuse, so keep them out of the dry piles. Mixed items — like a box with metal parts still
-                    attached — should be separated where you can, because a mixed item is usually valued lower than its
+                    to reuse, so keep them out of the dry piles. Mixed items, like a box with metal parts still
+                    attached, should be separated where you can, because a mixed item is usually valued lower than its
                     parts would be on their own. If you are unsure about an item, set it aside and ask a local
                     recycling point.
                 </p>
@@ -75,7 +78,7 @@ const HowItWorks: React.FC = () => {
                     Two offers can only be compared if they are for the same thing. Make sure both buyers are pricing
                     the same materials, in the same condition, at the same weights. Ask each one for the per-kg rate
                     for every material separately, and work out the total yourself. If one offer is much lower, ask
-                    why — the answer is often the condition of the material or the way it was weighed. A fair
+                    why. The answer is often the condition of the material or the way it was weighed. A fair
                     comparison takes a few minutes, and it is the simplest way to know whether an offer is reasonable.
                 </p>
 
@@ -86,7 +89,7 @@ const HowItWorks: React.FC = () => {
                 </p>
                 <p className="mt-3 text-slate-600">
                     <strong>What if my scrap is mixed?</strong> Mixed scrap is usually valued lower than separated
-                    material. Sort what you can — even separating paper from metal helps.
+                    material. Sort what you can. Even separating paper from metal helps.
                 </p>
                 <p className="mt-3 text-slate-600">
                     <strong>Do I need to clean everything?</strong> You do not need to wash scrap, but dry and

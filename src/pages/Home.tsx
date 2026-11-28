@@ -30,12 +30,12 @@ const Home: React.FC = () => {
                     <div className="mx-auto max-w-4xl">
                         <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-green">Calculator</p>
                         <h2 id="calculator-heading" className="mt-3 text-3xl font-heading font-bold text-brand-dark">
-                            Work out what your scrap is worth
+                            Type the weights. See the number before the buyer does.
                         </h2>
                         <p className="mt-3 text-lg text-slate-600">
-                            Enter the weight of each material and see the estimated value, worked out from the
-                            per-kg rates on this site. Indicative only — confirm the rate and weight with your
-                            buyer before you sell.
+                            Put in the kilos for each material and the calculator adds it up from the per-kg rates on
+                            this site. Write the total down before the buyer arrives, so you are comparing their offer
+                            with your own figure, not taking their word for it.
                         </p>
                         <div className="mt-8">
                             <CalculatorWidget />

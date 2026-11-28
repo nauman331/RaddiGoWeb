@@ -36,14 +36,14 @@ const RateHistory: React.FC = () => {
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Rate history</h1>
                 <p className="mt-4 text-lg text-slate-600">
-                    A public log of every rate check on this site. Each entry records the date the six rates were
-                    actually re-checked or confirmed, and whether any rate changed. A check where nothing changed is
-                    still logged, because the check itself is what keeps the rates honest.
+                    This is a public log of every rate check on this site. Each entry records the date the six rates
+                    were actually re-checked or confirmed, and whether any rate changed. A check that finds no change
+                    is still logged. The check itself is the proof that the rates are looked after.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Rates as published</h2>
                 <p className="mt-3 text-slate-600">
-                    These are the six rates currently published on this site, and the starting point of this log:
+                    These are the six rates published on this site right now, and the starting point of this log:
                 </p>
 
                 <div className="mt-6 overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
@@ -78,9 +78,9 @@ const RateHistory: React.FC = () => {
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">How a check works</h2>
                 <p className="mt-3 text-slate-600">
-                    On a check, each of the six rates is confirmed one by one. If a rate has moved, the new rate is
-                    published on the live rates page, the old rate is kept in this log next to the new one, and the
-                    change is noted on the updates page. If nothing has moved, the log records "checked, no change"
+                    At a check, each of the six rates is confirmed one by one. If a rate has moved, the new rate is
+                    published on the live rates page, the old rate stays in this log next to the new one, and the
+                    change is noted on the updates page. If nothing has moved, the log records “checked, no change”
                     with the date. The date on an entry is always the date the check actually happened.
                 </p>
 

@@ -11,12 +11,13 @@ const NewspaperRate: React.FC = () => {
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Newspaper (akhbar) raddi rate in Lahore today</h1>
                 <p className="mt-4 text-lg text-slate-600">
-                    Old newspaper — akhbar raddi — is the scrap almost every Lahore home produces, and its rate is one
-                    of the most searched in the city: &ldquo;paper raddi rate today&rdquo; and &ldquo;old newspaper rate
-                    per kg near me&rdquo;. The published household rate is <strong>Rs 80 per kg</strong> for clean,
-                    dry, bundled newspaper. This page explains what counts as newspaper, why dry paper pays more, and
-                    how to bundle it so you are offered a fair price. Rates are indicative: always confirm the rate
-                    and the weight with your buyer before selling.
+                    Old newspaper is the scrap almost every Lahore home produces. A daily paper, a few magazines,
+                    old notebooks. The household rate is <strong>Rs 80 per kg</strong> for clean, dry, bundled
+                    newspaper. One maund (40 kg) comes to Rs 3,200. People search for this rate more than almost
+                    any other: &ldquo;paper raddi rate today&rdquo; and &ldquo;old newspaper rate per kg near
+                    me&rdquo;. This page explains what counts as newspaper, why dry paper pays more, and how to
+                    bundle it. Rates are indicative: always confirm the rate and the weight with your buyer before
+                    selling.
                 </p>
                 <RateCheckedStamp />
 
@@ -34,7 +35,7 @@ const NewspaperRate: React.FC = () => {
                             <tr className="border-t border-slate-100">
                                 <td className="px-5 py-4 font-semibold text-brand-dark">Old newspaper (clean, dry, bundled)</td>
                                 <td className="px-5 py-4 font-semibold text-brand-green">Rs 80/kg</td>
-                                <td className="px-5 py-4 text-slate-600">The rate a home seller is typically offered for clean, dry newsprint.</td>
+                                <td className="px-5 py-4 text-slate-600">What a home seller is usually offered for clean, dry newsprint.</td>
                             </tr>
                             <tr className="border-t border-slate-100">
                                 <td className="px-5 py-4 font-semibold text-brand-dark">Old newspaper, per maund</td>
@@ -45,56 +46,63 @@ const NewspaperRate: React.FC = () => {
                     </table>
                 </div>
                 <p className="mt-3 text-slate-600">
-                    Clean, sorted old newspaper — the grade dealers call ONP — trades in the mandi at roughly
-                    Rs 70–90 per kg. The published household rate of Rs 80 sits inside that range, which is a good
-                    sign: a home seller who keeps newspaper clean, dry and bundled is already close to the market
-                    rate. Wet, mixed or dirty paper trades lower, which is why condition matters more for paper than
-                    for almost any other scrap.
+                    Clean, sorted old newspaper, the grade dealers call ONP, trades in the mandi at roughly
+                    Rs 70–90 per kg. The household rate of Rs 80 sits inside that range. That is a good sign. A
+                    home seller who keeps newspaper clean, dry and bundled is already close to the market rate.
+                    Wet, mixed or dirty paper trades lower. Condition matters more for paper than for almost any
+                    other scrap.
                 </p>
 
-                <h2 className="mt-10 text-2xl font-bold text-brand-dark">What counts as newspaper</h2>
-                <p className="mt-3 text-slate-600">
-                    Plain newsprint is the standard: daily newspapers, old and new, with nothing else mixed in. Old
-                    books, notebooks and office paper are usually valued with paper too, but ask your buyer — some
-                    buyers grade books separately, and hard covers and spiral bindings are not paper. Glossy magazines
-                    and coated paper are valued differently from plain newsprint, so keep them in their own pile and
-                    ask which rate applies.
-                </p>
-                <p className="mt-3 text-slate-600">
-                    Cardboard is a different material with its own rate — Rs 30 per kg — so never mix it into the
-                    newspaper pile. A bundle that is half cardboard will be valued at the lower rate, or the buyer
-                    will sort it and pay for the paper only. The same goes for plastic covers, polythene bags and
-                    food-stained paper: take them out before you bundle.
-                </p>
-
-                <h2 className="mt-10 text-2xl font-bold text-brand-dark">Dry paper pays more than wet paper</h2>
+                <h2 className="mt-10 text-2xl font-bold text-brand-dark">Dry paper pays. Wet paper does not.</h2>
                 <p className="mt-3 text-slate-600">
                     This is the single most important thing about selling paper. Wet paper weighs more, but it is
-                    valued lower — water adds weight that is not paper, and damp fibres are harder to recycle. Never
-                    sprinkle water on paper to add weight: buyers check, and a wet bundle can be refused outright.
-                    Store newspapers indoors, away from rain and leaks, and keep them off a damp floor.
+                    valued lower. Water adds weight that is not paper, and damp fibres are harder to recycle.
                 </p>
                 <p className="mt-3 text-slate-600">
-                    Damp bundles can also go mouldy, and mouldy paper is difficult to handle and may be turned away.
-                    If a bundle has been rained on, spread the sheets out to dry before you bundle them again — or
-                    accept that the wet part will be valued lower and keep it separate from the dry part.
+                    Never sprinkle water on paper to add weight. Buyers check, and a wet bundle can be refused
+                    outright. Store newspapers indoors, away from rain and leaks. Keep them off a damp floor.
                 </p>
-
-                <h2 className="mt-10 text-2xl font-bold text-brand-dark">How to bundle newspaper</h2>
                 <p className="mt-3 text-slate-600">
-                    Tie newspapers into flat, even bundles with string — flat bundles stack neatly, are easy to weigh
-                    and easy to load. Keep the bundles a size you can lift comfortably. Remove plastic sleeves,
-                    covers and any non-paper items before tying; a few staples are normal and usually fine. Keep
-                    different paper types apart: newspaper in one pile, books in another, glossy magazines in a third.
-                    A sorted pile takes a few minutes longer to prepare and is worth more than a mixed sack.
+                    Damp bundles can also go mouldy. Mouldy paper is difficult to handle and may be turned away.
+                    If a bundle has been rained on, spread the sheets out to dry before you bundle them again. Or
+                    accept that the wet part will be valued lower, and keep it separate from the dry part.
                 </p>
 
-                <h2 className="mt-10 text-2xl font-bold text-brand-dark">Worked example</h2>
+                <h2 className="mt-10 text-2xl font-bold text-brand-dark">What counts as newspaper, and what does not</h2>
                 <p className="mt-3 text-slate-600">
-                    Working out a total is simple. Twenty-five kilograms of old newspaper at Rs 80 per kg comes to
-                    Rs 2,000. Ten kilograms comes to Rs 800. One maund (40 kg) comes to Rs 3,200. These are examples
-                    worked out from the published rate. A buyer may adjust the offer for the condition of the paper or
-                    the size of the load, so work out your own total first and compare it with the offer you are given.
+                    Plain newsprint is the standard. Daily newspapers, old and new, with nothing else mixed in.
+                    Old books, notebooks and office paper are usually valued with paper too, but ask your buyer.
+                    Some buyers grade books separately, and hard covers and spiral bindings are not paper.
+                </p>
+                <p className="mt-3 text-slate-600">
+                    Glossy magazines and coated paper are valued differently from plain newsprint. Keep them in
+                    their own pile and ask which rate applies.
+                </p>
+                <p className="mt-3 text-slate-600">
+                    Cardboard is a different material with its own rate, Rs 30 per kg. Never mix it into the
+                    newspaper pile. A bundle that is half cardboard will be valued at the lower rate, or the buyer
+                    will sort it and pay for the paper only. The same goes for plastic covers, polythene bags and
+                    food-stained paper. Take them out before you bundle.
+                </p>
+
+                <h2 className="mt-10 text-2xl font-bold text-brand-dark">How to tie a bundle a buyer likes</h2>
+                <p className="mt-3 text-slate-600">
+                    Tie newspapers into flat, even bundles with string. Flat bundles stack neatly, are easy to
+                    weigh and easy to load. Keep the bundles a size you can lift comfortably.
+                </p>
+                <p className="mt-3 text-slate-600">
+                    Remove plastic sleeves, covers and any non-paper items before tying. A few staples are normal
+                    and usually fine. Keep different paper types apart: newspaper in one pile, books in another,
+                    glossy magazines in a third. A sorted pile takes a few minutes longer to prepare and is worth
+                    more than a mixed sack.
+                </p>
+
+                <h2 className="mt-10 text-2xl font-bold text-brand-dark">A month of papers, worked out</h2>
+                <p className="mt-3 text-slate-600">
+                    Twenty-five kilograms of old newspaper at Rs 80 per kg comes to Rs 2,000. Ten kilograms comes
+                    to Rs 800. One maund (40 kg) comes to Rs 3,200. These are examples worked out from the
+                    published rate. A buyer may adjust the offer for the condition of the paper or the size of the
+                    load. Work out your own total first and compare it with the offer you are given.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Frequently asked questions</h2>
@@ -110,7 +118,7 @@ const NewspaperRate: React.FC = () => {
                 </p>
                 <p className="mt-3 text-slate-600">
                     <strong>Do old books count as newspaper?</strong> Usually they are valued with paper, but ask
-                    your buyer first — some buyers grade books separately, and hard covers and spiral bindings are not
+                    your buyer first. Some buyers grade books separately, and hard covers and spiral bindings are not
                     paper.
                 </p>
                 <p className="mt-3 text-slate-600">

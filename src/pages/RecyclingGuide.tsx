@@ -7,28 +7,28 @@ import LastUpdated from '../components/LastUpdated'
 
 const sections = [
     {
-        title: 'Paper and cardboard',
-        body: 'Keep newspapers, books, and cardboard dry and clean. Wet or food-stained paper is hard to recycle and is usually valued lower. Flatten boxes, tie newspapers into bundles, and keep glossy or laminated paper apart from plain paper where you can. Paper fibres shorten each time they are recycled, which is why clean, dry paper is worth more than mixed, wet paper.',
+        title: 'Your newspaper after the sale',
+        body: 'Once you sell it, your newspaper goes to a sorting yard and then to a paper mill, where it is pulped with water, cleaned of ink, and pressed into new sheets. Dry, clean bundles pulp well. Wet or food-stained paper does not: it loses fibre strength, can grow mould, and is often refused or valued much lower. That is why the first thing a buyer checks is whether your paper is dry. Flatten cardboard boxes, tie newspapers into bundles, and keep glossy or laminated paper apart from plain paper where you can. Newspaper is listed at Rs. 80/kg and cardboard at Rs. 30/kg on this site, so keep the two in separate bundles even though both are paper.',
     },
     {
-        title: 'Plastic, by type',
-        body: 'Plastic is not one material — bottles, containers, bags, and hard plastics are made from different types and are recycled differently. Rinse containers, remove caps and labels where you can, and group similar plastics together. Clear, clean bottles are usually the easiest to recycle; thin films and bags tangle in sorting machines and are often handled separately. Keep plastic dry and out of the sun where possible.',
+        title: 'Your plastic bottle after the sale',
+        body: 'Plastic is not one material. Bottles, containers, bags, and hard plastics are made from different types and are recycled differently, so the first job after the sale is sorting by type. Then comes washing, shredding into flakes, melting, and forming pellets for new products. Clear, clean bottles are the easiest to recycle. Thin films and bags tangle in sorting machines and are often handled separately. Rinse containers, remove caps and labels where you can, and group similar plastics together. Plastic is listed at Rs. 40/kg on this site as a general guide, and clean single-type plastic is easier for a buyer to value than a bag of mixed, dirty plastic.',
     },
     {
-        title: 'Metal: iron, steel, and copper',
-        body: 'Metal is one of the most recyclable materials — it can be melted and reused many times without losing quality. Keep iron and steel apart from copper, because copper is worth far more per kg and mixing them drags the value down. Remove non-metal parts where you can, such as plastic handles or rubber seals, and keep metal dry to slow rust. Handle sharp edges with gloves, and keep heavy pieces low so they cannot fall.',
+        title: 'Your iron and copper after the sale',
+        body: 'Metal is one of the most recyclable materials. It can be melted and reused many times without losing quality, and mills buy it every day as a raw material, not as waste. Your iron goes to a furnace and comes back as new steel. Your copper wire is melted down into copper as good as new. Keep iron and steel apart from copper, because copper is worth far more per kg and mixing them drags the value down. Iron is listed at Rs. 110/kg and copper at Rs. 1800/kg on this site. Remove non-metal parts where you can, such as plastic handles or rubber seals, and keep metal dry to slow rust. Handle sharp edges with gloves, and keep heavy pieces low so they cannot fall.',
     },
     {
-        title: 'Electronics and batteries',
-        body: 'Old phones, chargers, cables, and appliances contain metals that can be recovered, but also parts that need careful handling. Keep electronics apart from general scrap, and keep batteries completely separate — never puncture, crush, or burn them, and never open a device yourself. Broken screens and swollen batteries should be handled with extra care and kept away from children and heat.',
+        title: 'Your old phone after the sale',
+        body: 'Old phones, chargers, cables, and appliances contain metals that can be recovered, but also parts that need careful handling. They are taken apart, not melted whole, and the metals inside are separated out. That is why electronics are listed at Rs. 200/kg on this site as a general guide rather than at a metal rate: the value is in the small amounts of several metals, and recovering them takes careful dismantling. Keep electronics apart from general scrap, and keep batteries completely separate. Never puncture, crush, or burn a battery, and never open a device yourself. Broken screens and swollen batteries should be handled with extra care and kept away from children and heat.',
     },
     {
-        title: 'Sorting at home, step by step',
-        body: 'Start with four containers or bags: paper and cardboard, plastic, metal, and electronics. Rinse food containers, let paper dry fully before bundling, and flatten boxes to save space. Weigh each group separately if you can — mixed scrap is almost always valued lower than separated scrap, because the buyer has to do the sorting. When you sell, ask for the rate and weight of each material separately, and work out the total yourself before agreeing.',
+        title: 'Why the chain only works if you sort first',
+        body: 'Every step after the sale works better with clean, separated input. Mixed waste costs more to sort, more of it is rejected, and more of it ends up discarded instead of reused. Sorting at home is the first step of the chain, and it is the step nobody else can do for you. Start with four containers or bags: paper and cardboard, plastic, metal, and electronics. Rinse food containers, let paper dry fully before bundling, and flatten boxes to save space. Weigh each group separately if you can. Mixed scrap is almost always valued lower than separated scrap, because the buyer has to do the sorting.',
     },
     {
-        title: 'Why sorting matters',
-        body: 'Recycling works best when material arrives clean and separated. Mixed waste costs more to sort, more of it is rejected, and more of it ends up discarded. A household that sorts at home helps recyclers recover more material, and usually gets a fairer offer — because the buyer can see exactly what is being sold, instead of guessing at a mixed pile.',
+        title: 'What a good sale looks like from the buyer’s side',
+        body: 'A buyer who opens your bags wants to see four clean groups, each one easy to weigh and easy to pass on. When that is what they find, the conversation is short: rate per material, weight per material, total, done. When they find one mixed pile, the conversation is longer and the offer is lower, because the buyer is now paying for sorting work as well as material. When you sell, ask for the rate and weight of each material separately, and work out the total yourself before agreeing. A household that sorts at home helps recyclers recover more material, and usually gets a fairer offer, because the buyer can see exactly what is being sold instead of guessing at a mixed pile.',
     },
 ]
 
@@ -44,9 +44,10 @@ const RecyclingGuide: React.FC = () => {
                 />
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Recycling guide: how to sort scrap at home</h1>
                 <p className="mt-4 text-lg text-slate-600">
-                    Sorting scrap at home is the single most useful thing a seller can do. Clean, separated material is
-                    easier to weigh, easier to value, and easier to recycle. This guide covers paper, plastic, metal, and
-                    electronics — the materials listed on the live rates page.
+                    Sorting scrap at home is the single most useful thing a seller can do. But it helps to know why.
+                    This guide follows each material after you sell it, from your home to the mill, the furnace, or
+                    the dismantling bench, so you can see exactly what your sorting is for. Clean, separated
+                    material is easier to weigh, easier to value, and easier to recycle.
                 </p>
 
                 <div className="mt-10 space-y-8">

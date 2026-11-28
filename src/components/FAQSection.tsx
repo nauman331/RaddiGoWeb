@@ -5,32 +5,32 @@ const faqs = [
     {
         question: 'What kinds of scrap does this site cover?',
         answer:
-            'Newspapers, books, cardboard, plastic, iron, copper, and electronics. The live rates page lists the per-kg rate shown for each material on this site.',
+            'Newspapers, books, cardboard, plastic, iron, copper, and electronics. The live rates page lists the per-kg rate shown for each material: newspaper Rs. 80/kg, plastic Rs. 40/kg, iron Rs. 110/kg, electronics Rs. 200/kg, copper Rs. 1800/kg, and cardboard Rs. 30/kg.',
     },
     {
         question: 'Are the rates on this site guaranteed prices?',
         answer:
-            'No. The rates are indicative and change with the market, material quality, and quantity. Always confirm the rate, the weight, and the material type with your buyer before selling.',
+            'No. The rates are a guide, and they were last checked on 24 Nov 2026. A buyer may offer more or less depending on the material’s condition, the quantity, and the market on the day. Always confirm the rate, the weight, and the material type with your buyer before selling.',
     },
     {
         question: 'How should I sort scrap before selling it?',
         answer:
-            'Keep paper and cardboard dry and clean, group plastic by type where you can, keep metal separate from other waste, and keep batteries and electronics apart from general scrap. The recycling guide explains each step.',
+            'Start with the simplest split: paper and cardboard in one pile, plastic in another, metal in a third. Keep paper dry. Tie newspapers in a bundle and flatten cardboard boxes. Keep batteries and broken screens away from general scrap, and never mix copper in with iron — copper is worth Rs. 1800/kg and iron is worth Rs. 110/kg, so mixing them costs you money.',
     },
     {
         question: 'Does RaddiGo offer pickup booking on this site?',
         answer:
-            'No. This site is informational: it publishes rates and recycling guides for Lahore scrap sellers. It does not take bookings, arrange pickups, or handle payments.',
+            'No. This site is informational: it publishes rates and recycling guides for Lahore scrap sellers. It does not take bookings, arrange pickups, or handle payments. You sell to a buyer of your own choice, using the rates here as your guide.',
     },
     {
         question: 'Is this site only about Lahore?',
         answer:
-            'The rates on this site focus on Lahore. Other cities are listed on the coverage page, but no separate city rates for them are published yet.',
+            'Yes, the rates on this site focus on Lahore. Other cities are listed on the coverage page, but no separate city rates for them are published yet. If you are outside Lahore, use these rates only as a rough guide and confirm the rate with a buyer in your own city.',
     },
     {
         question: 'Why do two buyers offer different rates for the same scrap?',
         answer:
-            'Because the rate depends on the material, its condition, its weight, and market demand on the day. Clean, dry, sorted material is usually easier to value than mixed or wet material.',
+            'Because the offer depends on more than the material. Wet paper is worth less than dry paper. A small mixed pile is worth less per kilo than a large sorted load. And rates move with the market, so the same material can be priced differently from one week to the next. Ask the buyer which rate applies to your material in its actual condition, and compare with a second buyer before you decide.',
     },
 ]
 
@@ -57,8 +57,11 @@ const FAQSection: React.FC = () => {
                 <div className="mx-auto max-w-3xl text-center">
                     <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-green">FAQ</p>
                     <h2 id="faq-heading" className="mt-3 text-3xl font-heading font-bold text-brand-dark">
-                        Everything you need to know about scrap rates
+                        The six questions every seller asks first
                     </h2>
+                    <p className="mt-3 text-lg text-slate-600">
+                        Short answers, no hedging. If your question is not here, the guides linked below go further.
+                    </p>
                 </div>
 
                 <div className="mt-10 space-y-4">

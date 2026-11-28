@@ -13,6 +13,11 @@ import Footer from '../components/layout/Footer'
 
 const posts = [
     {
+        date: '26 Nov 2026',
+        title: '7 new rate pages are live',
+        body: "Seven new pages went live on 26 Nov 2026: a rate guide for each material — copper (tamba), iron (loha), newspaper (akhbar), plastic, cardboard and electronics — plus a 'raddi wala near me' guide for finding a kabari in Lahore and comparing offers. Each material page explains its grade, its per-maund value and how to sort and weigh it, using only the six published rates, last checked 24 Nov 2026: newspaper Rs. 80/kg, plastic Rs. 40/kg, iron Rs. 110/kg, electronics Rs. 200/kg, copper Rs. 1800/kg, cardboard Rs. 30/kg. All seven pages have been submitted to Google for indexing. No rates changed.",
+    },
+    {
         date: '24 Nov 2026',
         title: 'Weekly rate check: no change',
         body: 'The first weekly rate check is done. All six published rates were re-checked against current market listings on 24 Nov 2026 — newspaper, plastic, iron, electronics, copper and cardboard — and none of them moved, so the published rates are unchanged. The check is logged with its date on the rate history page, and the next check is on Tuesday 1 Dec 2026.',
@@ -20,12 +25,12 @@ const posts = [
     {
         date: '17 Nov 2026',
         title: 'Scrap-value calculator is live',
-        body: 'A new calculator is now on the site: enter the weight of each material and it works out the estimated value from the per-kg rates published here, per material and combined. It is on its own page (/calculator) and on the home page. The totals are indicative only — they are worked out from the published rates, and the rate and weight should always be confirmed with the buyer before selling. The calculator uses exactly the six published rates and nothing else.',
+        body: 'There is a new calculator on the site. Enter the weight of each material and it works out the estimated value from the per-kg rates published here, for each material and all together. It has its own page (/calculator) and it is on the home page too. The totals are indicative only. They are worked out from the published rates, and the rate and the weight should always be confirmed with the buyer before selling. The calculator uses exactly the six published rates and nothing else.',
     },
     {
         date: '17 Nov 2026',
         title: 'Site improvements: authorship, rate history, and clearer guides',
-        body: 'Several improvements went live today. The About page now names Muhammad Nauman as the person who runs RaddiGo, with a short note on how the rates are checked. A new rate-history page records every rate check with its real date. The guides now explain grade and condition — for example clean versus mixed copper, and dry versus wet paper — and link to real references. The footer was cleaned up. The six published rates are unchanged.',
+        body: 'Several improvements went live today. The About page now names Muhammad Nauman as the person who runs RaddiGo, and says in short how the rates are checked. A new rate-history page records every rate check with its real date. The guides now explain grade and condition — clean versus mixed copper, for example, and dry versus wet paper — and link to real references. The footer was cleaned up. The six published rates are unchanged.',
     },
 ]
 
@@ -37,8 +42,8 @@ const Updates: React.FC = () => {
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Updates</h1>
                 <p className="mt-4 text-lg text-slate-600">
-                    What changed on RaddiGo, and when. Each post below is dated on the day the work actually
-                    happened — new tools, rate checks, and guide updates, in order.
+                    What changed on RaddiGo, and when. Every post below is dated on the day the work actually
+                    happened — a rate check, a new tool, or a better guide. Newest first.
                 </p>
 
                 <div className="mt-10 space-y-8">

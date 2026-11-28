@@ -10,64 +10,63 @@ const Terms: React.FC = () => {
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Terms of Service</h1>
                 <p className="mt-4 text-slate-600">
-                    Is website ko istemal karke aap in sharaait se ittefaq karte hain. Agar aap in se ittefaq nahi
-                    karte, to barah-e-karam is site ka istemal na karein.
+                    By using this website, you agree to these terms. If you do not agree, please do not use the site.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">1. Yeh site kya hai</h2>
                 <p className="mt-3 text-slate-600">
-                    RaddiGo ek maloomati website hai jo Lahore ke liye scrap ke rates aur recycling ki rehnumai shaya
-                    karti hai. Yeh site pickup booking, collector service, ya payment ki service nahi deti. Is site par
-                    maujood maloomat sirf rehnumai ke liye hai, na ke kisi khareedari ya farokht ka wada.
+                    RaddiGo is an information website. It publishes scrap rates and recycling guidance for Lahore. It
+                    does not offer pickup booking, a collector service, or payments. The information here is guidance
+                    only — not a promise to buy or sell.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">2. Rates indicative hain</h2>
                 <p className="mt-3 text-slate-600">
-                    Is site par shaya kiye gaye rates indicative hain aur market, material ki halat, wazan aur miqdar ke
-                    sath badal sakte hain. Koi bhi buyer is site ke rate par bechne ya khareedne ka paband nahi hai.
-                    Bechne se pehle rate, wazan aur material ki type apne buyer se confirm karna aap ki zimmedari hai.
+                    The rates published here are indicative. They can change with the market, the condition of the
+                    material, the weight, and the quantity. No buyer is bound to buy or sell at the rate shown here.
+                    Before you sell, confirming the rate, the weight, and the type of material with your buyer is
+                    your responsibility.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">3. Koi transaction humari zimmedari nahi</h2>
                 <p className="mt-3 text-slate-600">
-                    Aap aur kisi buyer ke darmiyan koi bhi muamla — rate, wazan, payment, ya material ki delivery — sirf
-                    aap dono ke darmiyan hai. RaddiGo us muamle ka hissa nahi hai aur us se paida hone wale kisi nuqsan,
-                    ikhtilaf ya payment ke masle ki zimmedar nahi hai.
+                    Any deal between you and a buyer — the rate, the weight, the payment, or the delivery of the
+                    material — is between the two of you only. RaddiGo is not part of that deal and is not
+                    responsible for any loss, dispute, or payment problem that comes from it.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">4. Maloomat ka istemal</h2>
                 <p className="mt-3 text-slate-600">
-                    Is site ki maloomat ko zaati, ghair-tijarati istemal ke liye parha aur share kiya ja sakta hai,
-                    bashart-e-ke usay ghalat tareeqe se pesh na kiya jaye aur RaddiGo ko source ke tor par zahir kiya
-                    jaye. Is site ke naam, logo ya maloomat ko kisi dhoke, ghalat dawe, ya kisi aur service ke tor par
-                    pesh karne ki ijazat nahi hai.
+                    The information on this site may be read and shared for personal, non-commercial use, as long as
+                    it is not presented falsely and RaddiGo is named as the source. The name, logo, or information of
+                    this site may not be used for any deception, false claim, or to present another service as ours.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">5. Durustgi ki koshish, guarantee nahi</h2>
                 <p className="mt-3 text-slate-600">
-                    Hum rates aur guides ko durust aur up-to-date rakhne ki koshish karte hain, lekin hum is baat ki
-                    guarantee nahi dete ke har maloomat har waqt mukammal ya ghalti se pak hogi. Agar aap ko koi ghalti
-                    nazar aaye, to humein email karke batayein taake hum usay theek kar sakein.
+                    We try to keep the rates and guides correct and up to date, but we do not guarantee that every
+                    piece of information will be complete or free of mistakes at all times. If you spot a mistake,
+                    email us so we can correct it.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">6. Teesre fareeq ke links aur ishteharat</h2>
                 <p className="mt-3 text-slate-600">
-                    Is site par teesre fareeq ke links ya ishteharat (masalan Google ke ishteharat) maujood ho sakte
-                    hain. Un sites ki apni privacy policies aur sharaait hoti hain, jin ki zimmedari RaddiGo ki nahi
-                    hai. Is bare mein tafseel ke liye humari Privacy Policy aur Cookie Policy dekhein.
+                    This site may carry links or ads from third parties, such as Google ads. Those sites have their
+                    own privacy policies and terms, and RaddiGo is not responsible for them. See our Privacy Policy
+                    and Cookie Policy for more detail.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">7. Zimmedari ki had</h2>
                 <p className="mt-3 text-slate-600">
-                    Is site ki maloomat par amal karke kiye gaye kisi faisle, farokht, ya handling se paida hone wale
-                    kisi nuqsan ki zimmedari RaddiGo ki nahi hogi, siwaye us surat ke jahan qanoon is had ko rokta ho.
-                    Safety tips aam rehnumai hain, na ke kisi khaas kaam ke liye professional safety mashwara.
+                    RaddiGo is not responsible for any loss from a decision, sale, or handling step taken on the basis
+                    of the information on this site, except where the law does not allow that limit. Safety tips are
+                    general guidance, not professional safety advice for any particular job.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">8. Sharaait mein tabdeeli</h2>
                 <p className="mt-3 text-slate-600">
-                    Hum in sharaait ko waqtan fawqtan update kar sakte hain. Nayi sharaait is page par shaya hone ke baad
-                    se laagu hongi. Site ka musalsal istemal nayi sharaait ki qubooliyat samjha jayega.
+                    We may update these terms from time to time. The new terms apply from the day they are published
+                    on this page. Continued use of the site means you accept the new terms.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">9. Rabta</h2>

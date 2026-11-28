@@ -10,23 +10,23 @@ import digitalscale from '../assets/digitalscale.jpeg'
 // used once on the home page, in the Hero, and not repeated here.
 const steps = [
     {
-        title: 'Check the rate first',
+        title: 'Ask the rate before the weighing',
         description:
-            'Look up the per-kg rate for your material on the live rates page, so you know roughly what your scrap is worth before you talk to any buyer.',
+            'When the buyer arrives, ask the per-kg rate for each material first, while the scrap is still in your hands. A rate agreed after the weighing is harder to question.',
         img: rikshaw,
         alt: 'Rickshaw loaded with scrap materials',
     },
     {
-        title: 'Sort and weigh honestly',
+        title: 'Weigh each material on its own',
         description:
-            'Keep paper dry, separate plastic by type where you can, and keep metal apart from other waste. Scrap is usually weighed, so clean, sorted material is easier to value fairly.',
+            'Paper, plastic, iron, and copper go on the scale separately. Check the scale reads zero before the first item, and write each weight down as it is weighed.',
         img: digitalscale,
         alt: 'Digital weighing scale used for scrap',
     },
     {
-        title: 'Compare offers, then sell',
+        title: 'Do the maths, then decide',
         description:
-            'Rates change with the market and with quality and quantity. Compare more than one offer, confirm the rate and the weight, and only then agree to sell.',
+            'Multiply each weight by its rate and add the totals. If the buyer’s figure is lower, ask why before you agree. A second offer costs a phone call and can change the result.',
         img: van,
         alt: 'Van used to carry sorted scrap',
     },
@@ -39,11 +39,11 @@ const Process: React.FC = () => {
                 <div className="mx-auto mb-14 max-w-3xl text-center">
                     <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-green">How it works</p>
                     <h2 id="process-heading" className="mt-3 text-3xl font-heading font-bold text-brand-dark">
-                        A cleaner way to sell scrap in Lahore
+                        The day you sell: rate, scale, maths
                     </h2>
                     <p className="mt-3 text-lg text-slate-600">
-                        From homes and offices to shops and warehouses, selling scrap goes better when you know the rate,
-                        sort your material, and compare offers first.
+                        Selling scrap takes about ten minutes. Most of that time is weighing. The part that decides
+                        whether you got a fair deal happens before the scale: knowing the rate and watching the weight.
                     </p>
                 </div>
 

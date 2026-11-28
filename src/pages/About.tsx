@@ -11,44 +11,44 @@ const About: React.FC = () => {
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">RaddiGo ki kahani</h1>
                 <p className="mt-4 text-lg text-slate-600">
-                    RaddiGo ki shuruaat ek simple masle se hui: Lahore mein raddi bechne wale ko aksar yeh nahi pata
-                    hota ke uski cheez ki asli qeemat kya hai. Rate zabani bataya jata hai, wazan ka andaza nahi hota,
-                    aur bechne wala bina maloomat ke faisla kar leta hai.
+                    RaddiGo started with a simple problem. In Lahore, a person selling raddi often has no idea what
+                    it is really worth. The buyer names a rate. The weight is guessed. And the seller agrees, because
+                    there is nothing to check against. This site exists so that the seller has something to check.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">RaddiGo kaun chalata hai</h2>
                 <p className="mt-3 text-slate-600">
-                    Is site ko Muhammad Nauman chalate hain. Muhammad Nauman, a Lahore-based full-stack developer,
-                    runs RaddiGo. Wo raddi bechne walon ke liye saaf rates aur rehnumai shaya karte hain. Rabta sirf
-                    email se hai: hello@raddigo.pk. Site par koi jhooti team, jhooti degree ya jhoota dawa nahi hai —
-                    jo kuch likha hai, wo sirf maloomat aur rehnumai hai.
+                    This site is run by Muhammad Nauman, a full-stack developer based in Lahore. He writes the rates
+                    and guides here. There is no team behind the site, no office, and no phone line. The only way to
+                    reach us is email: hello@raddigo.pk. Nothing on this site pretends to be more than it is — it is
+                    information and guidance, not a service.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Hum kya karte hain</h2>
                 <p className="mt-3 text-slate-600">
-                    RaddiGo ek maloomati website hai. Hum Lahore ke liye scrap ke per-kg rates shaya karte hain — akhbar,
-                    plastic, loha, tamba, electronics aur cardboard — aur sath mein sorting aur recycling ki rehnumai
-                    dete hain. Humara maqsad yeh hai ke bechne wale ko rate, wazan aur material ki samajh ho, taake wo
-                    behtar faisla kar sake.
+                    RaddiGo is an information website. We publish per-kg scrap rates for Lahore — newspaper, plastic,
+                    iron, copper, electronics and cardboard — and guides on sorting and recycling. The aim is simple:
+                    when you know the rate, the weight and the material, you can make a better decision before you
+                    sell.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Hum kya nahi karte</h2>
                 <p className="mt-3 text-slate-600">
-                    Yeh website pickup booking nahi leti, collector nahi bhejti, aur payment nahi karti. Agar aap ko kisi
-                    page par booking ya pickup ka zikr mile, to wo purani maloomat hai — humein email karke batayein
-                    taake hum usay theek kar sakein.
+                    This website does not take pickup bookings, does not send a collector, and does not pay anyone. If
+                    you see a page here that mentions booking or pickup, that is old information. Email us about it
+                    and we will fix it.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Humari rehnumai ke usool</h2>
                 <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-600">
-                    <li>Rates saaf aur per-kg dikhaye jayein, chhupi hui shartein nahi.</li>
-                    <li>Sorting ki rehnumai aam aadmi ki zuban mein ho, mushkil lafzon mein nahi.</li>
-                    <li>Koi jhooti tadaad, jhoota dawa ya na-mukammal wada shaya nahi kiya jaye.</li>
-                    <li>Rates indicative hain aur market ke sath badalte hain — yeh baat har page par saaf likhi jaye.</li>
+                    <li>Rates are shown clearly, per kg, with no hidden conditions.</li>
+                    <li>Sorting guidance is written in plain words anyone can follow.</li>
+                    <li>No made-up figures, no false claims, no half promises.</li>
+                    <li>Rates are indicative and move with the market — that is stated on every page.</li>
                 </ul>
 
                 <p className="mt-10 text-slate-600">
-                    Koi sawal, rate ki ghalti, ya mashwara ho to humein email karein:{' '}
+                    Questions, a rate that looks wrong, or a suggestion? Write to us:{' '}
                     <a href="mailto:hello@raddigo.pk" className="font-semibold text-brand-dark hover:text-brand-green">
                         hello@raddigo.pk
                     </a>
@@ -56,65 +56,60 @@ const About: React.FC = () => {
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">RaddiGo kis ke liye hai</h2>
                 <p className="mt-3 text-slate-600">
-                    RaddiGo un sab ke liye hai jo raddi bechte hain — ghar wale jo purane akhbar aur dabbe jama karte
-                    hain, dukandar jin ke paas cardboard aur kagaz roz nikalta hai, aur offices jahan kagaz aur purane
-                    electronics jama hote hain. Aksar bechne wale ko yeh nahi pata hota ke us ki cheez ki asli qeemat
-                    kya hai, aur wo bina maloomat ke faisla kar leta hai. Is site ka maqsad yeh hai ke har bechne
-                    wale ko rate, wazan aur material ki samajh ho — chaahe us ke paas aik kilo ho ya bara dher.
-                    Maloomat saaf ho to faisla behtar hota hai.
+                    For everyone who sells scrap in Lahore. Families who save old newspapers and boxes. Shopkeepers
+                    who end each day with cardboard and paper. Offices where old paper and electronics pile up. Most
+                    sellers have never been told what their material is worth. They decide without information. This
+                    site is for them — whether they have one kilo or a whole heap. Clear information makes for a
+                    better decision.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Maloomat kaise tayaar ki jati hai</h2>
                 <p className="mt-3 text-slate-600">
-                    Is site par rates aur rehnumai aam samajh aur market ki bunyad par likhi jati hai — koi dealer,
-                    market ya kharidar ka naam is mein shamil nahi, aur rates kisi aik buyer ki offer nahi hain.
-                    Rates per-kg aur saaf dikhaye jate hain, aur har page par yeh likha hota hai ke rates indicative
-                    hain aur market ke sath badalte hain.
+                    The rates and guidance on this site are written from general market understanding. No dealer,
+                    market or buyer is named, and the rates are not one buyer's offer. Rates are shown per kg,
+                    clearly, and every page says they are indicative and move with the market.
                 </p>
                 <p className="mt-3 text-slate-600">
-                    Rates ko waqt par dobara check karne ka nizaam ab shuru kiya gaya hai: har check ki tareekh aur
-                    natija — rate badla ya nahi — rate history page par aam tor par darj kiya jata hai. Pehli asal
-                    check abhi darj nahi hui; jab hogi to us ki tareekh wahin likhi jayegi. Jab tak pehli check darj
-                    nahi hoti, is site par shaya rates wohi hain jo pehle se shaya thay. Sorting ki rehnumai aam aadmi
-                    ki zuban mein likhi jati hai, mushkil lafzon mein nahi. Hum koi jhooti tadaad, jhoota dawa ya
-                    na-mukammal wada shaya nahi karte — jo maloomat di jati hai, wo sirf rehnumai ke liye hai, aur
-                    bechne se pehle buyer se confirm karna hamesha zaroori hai.
+                    Rates are now re-checked on a schedule. Each check — its date and its result, changed or not — is
+                    recorded on the rate history page. The first check happened on 24 Nov 2026 and found no change.
+                    The next check is on Tuesday 1 Dec 2026. Until a check changes a rate, the published rates stay
+                    as they are. Sorting guidance is written in plain words, not technical terms. We publish no false
+                    figures, no false claims and no half promises. What you read here is guidance only. Always
+                    confirm the rate and the weight with your buyer before you sell.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Recycling kyun zaroori hai</h2>
                 <p className="mt-3 text-slate-600">
-                    Raddi bechna sirf paison ka mamla nahi — is se recycling bhi hoti hai. Kagaz, cardboard, plastic
-                    aur loha dobara istemal ho sakta hai, aur jab yeh cheezein dobara istemal hoti hain to kachra kam
-                    hota hai aur naye material ki zaroorat bhi kam ho jati hai. Ghar mein sort ki hui raddi ko dobara
-                    istemal ke qabil banana asaan hota hai, jab ke mila hua ya geela waste aksar zaya ho jata hai. Is
-                    liye sort karna, sookha rakhna aur alag alag bechna sirf behtar qeemat ke liye nahi, balki saaf
-                    mahol ke liye bhi faida mand hai.
+                    Selling raddi is not only about money. It is also recycling. Paper, cardboard, plastic and iron
+                    can all be used again. When they are reused, there is less waste and less need for new material.
+                    Clean, dry, sorted raddi is easy to recycle. Mixed or wet waste often ends up thrown away. So
+                    sorting, keeping things dry and selling each material separately is good for your price — and for
+                    the city around you.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Aam sawalat</h2>
                 <p className="mt-3 text-slate-600">
-                    <strong>Kya yeh site free hai?</strong> Haan, is site par rates aur guides parhna free hai — koi
-                    booking ya payment nahi.
+                    <strong>Kya yeh site free hai?</strong> Yes. Reading the rates and guides here is free. There is
+                    no booking and no payment.
                 </p>
                 <p className="mt-3 text-slate-600">
-                    <strong>Rate roz badalta hai?</strong> Rate market ke sath badalta hai, is liye bechne se pehle
-                    live rates page dobara dekh lein.
+                    <strong>Rate roz badalta hai?</strong> Rates move with the market. Check the live rates page again
+                    before you sell.
                 </p>
                 <p className="mt-3 text-slate-600">
-                    <strong>Kya yeh site pickup karti hai?</strong> Nahi, yeh website pickup booking nahi leti aur
-                    collector nahi bhejti — yeh sirf maloomat deti hai.
+                    <strong>Kya yeh site pickup karti hai?</strong> No. This website does not take pickup bookings or
+                    send a collector. It only gives information.
                 </p>
                 <p className="mt-3 text-slate-600">
-                    <strong>Koi sawal ya rate ki ghalti ho to kya karein?</strong> Humein email karein — hello@raddigo.pk
-                    — taake hum usay theek kar sakein.
+                    <strong>Koi sawal ya rate ki ghalti ho to kya karein?</strong> Email us — hello@raddigo.pk — and
+                    we will correct it.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Rate ki ghalti ki report kaise karein</h2>
                 <p className="mt-3 text-slate-600">
-                    Agar aap ko kisi page par rate ki ghalti ya purani maloomat mile to humein email karke batayein —
-                    hello@raddigo.pk. Email mein page ka naam, ghalat rate aur sahi rate likh dein, taake hum usay
-                    jald theek kar sakein. Aap ki report se site sab ke liye behtar hoti hai, aur ghalat maloomat
-                    waqt par theek ho jati hai.
+                    If you find a wrong rate or old information on any page, email us at hello@raddigo.pk. Tell us the
+                    page name, the wrong rate and the rate you think is right, and we will fix it quickly. Your
+                    report makes the site better for everyone, and wrong information gets corrected in time.
                 </p>
 
                 <LastUpdated />

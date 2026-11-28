@@ -10,82 +10,78 @@ const Privacy: React.FC = () => {
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Privacy Policy</h1>
                 <p className="mt-4 text-slate-600">
-                    Yeh policy batati hai ke RaddiGo website par aap ka data kaise jama hota hai, kis maqsad ke liye
-                    istemal hota hai, aur aap ke paas kya ikhtiyarat hain. Is site par koi account, booking ya pickup
-                    service nahi hai, is liye hum aap ka pickup history ya account data jama nahi karte.
+                    This policy explains what data this website collects, why it is collected, and what choices you
+                    have. There is no account, booking, or pickup service on this site, so we do not collect pickup
+                    history or account data.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">1. Hum kya data jama karte hain</h2>
                 <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-600">
                     <li>
-                        <strong>Analytics data:</strong> Is site par Google Analytics istemal hota hai, jo aam tor par
-                        ye maloomat jama karta hai: konsa page dekha gaya, kitni der ke liye, kis device ya browser se,
-                        aur kis sheher ya mulk se visit aayi. Yeh data shakhs ki shanakht ke liye nahi, balki site ko
-                        behtar banane ke liye istemal hota hai.
+                        <strong>Analytics data:</strong> This site uses Google Analytics. It usually records which
+                        page was viewed, for how long, from which device or browser, and from which city or country
+                        the visit came. This data is used to improve the site, not to identify you.
                     </li>
                     <li>
-                        <strong>Email agar aap humein likhein:</strong> Agar aap humein email karte hain, to aap ka email
-                        address aur message humare paas hoga, sirf aap ke sawal ka jawab dene ke liye. Hum aap ka email
-                        kisi ko bechte ya kisi marketing list mein shaamil nahi karte.
+                        <strong>Email agar aap humein likhein:</strong> If you email us, we will have your email
+                        address and your message, only to answer your question. We do not sell your email address and
+                        we do not add it to any marketing list.
                     </li>
                     <li>
-                        <strong>Cookies:</strong> Is site par cookies istemal hoti hain — apni cookies, analytics
-                        cookies, aur ishteharat se mutaliq cookies. Tafseel ke liye humari Cookie Policy dekhein.
+                        <strong>Cookies:</strong> This site uses cookies — its own cookies, analytics cookies, and
+                        advertising cookies. See our Cookie Policy for detail.
                     </li>
                 </ul>
                 <p className="mt-3 text-slate-600">
-                    Hum aap ka naam, phone number, pata, payment maloomat, ya pickup history nahi mangte aur nahi jama
-                    karte, kyunki is site par aisi koi service maujood nahi hai.
+                    We do not ask for, and do not collect, your name, phone number, address, payment details, or
+                    pickup history — because no such service exists on this site.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">2. Google aur ishteharat se mutaliq disclosure</h2>
                 <p className="mt-3 text-slate-600">
-                    Is site par Google ke ishteharat dikhaye ja sakte hain. Google, ek third-party vendor ke tor par,
-                    ishteharat dikhane ke liye cookies istemal karta hai, jin mein DoubleClick cookie shaamil hai.
-                    DoubleClick cookie Google aur uske partners ko is site aur internet par doosri sites par aap ke
-                    pehle visits ki bunyad par ishteharat dikhane mein madad karti hai.
+                    Google may show ads on this site. Google, as a third-party vendor, uses cookies to show ads,
+                    including the DoubleClick cookie. The DoubleClick cookie helps Google and its partners show you
+                    ads based on your earlier visits to this site and to other sites on the internet.
                 </p>
                 <p className="mt-3 text-slate-600">
-                    Aap DoubleClick cookie ke zariye personalised ishteharat ko Google Ads Settings mein ja kar band kar
-                    sakte hain. Aap teesre fareeq ke vendors ki cookies ke zariye personalised ishteharat ko
-                    www.aboutads.info ke zariye bhi band kar sakte hain. Google ki apni ishteharat aur privacy policies
-                    Google ki website par maujood hain.
+                    You can turn off personalised ads through the DoubleClick cookie in Google Ads Settings. You can
+                    also turn off personalised ads from third-party vendors through www.aboutads.info. Google's own
+                    advertising and privacy policies are on Google's website.
                 </p>
                 <p className="mt-3 text-slate-600">
-                    Is site ka Google AdSense publisher ID pub-9666180146292972 hai, jo ads.txt file mein shaya hai.
+                    This site's Google AdSense publisher ID is pub-9666180146292972, published in the ads.txt file.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">3. Teesre fareeq</h2>
                 <p className="mt-3 text-slate-600">
-                    Analytics aur ishteharat ke ilawa, hum aap ka data kisi teesre fareeq ko nahi bechte, nahi kiraye par
-                    dete, aur na hi marketing ke liye share karte hain. Teesre fareeq ki services (masalan Google
-                    Analytics aur Google ke ishteharat) ki apni privacy policies hoti hain, jo unki websites par maujood hain.
+                    Apart from analytics and advertising, we do not sell, rent, or share your data with any third
+                    party for marketing. Third-party services, such as Google Analytics and Google advertising, have
+                    their own privacy policies, which are on their websites.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">4. Data kitni der rakha jata hai</h2>
                 <p className="mt-3 text-slate-600">
-                    Analytics data sirf utni der rakha jata hai jitni der site ke istemal ko samajhne ke liye zaroori
-                    ho, aur uske baad aggregate ya delete kar diya jata hai. Email ke zariye aane wale messages sirf
-                    jawab dene aur record ke liye munasib muddat tak rakhe jate hain, phir delete kar diye jate hain.
+                    Analytics data is kept only as long as needed to understand how the site is used, and then it is
+                    combined into totals or deleted. Messages sent by email are kept for a reasonable time to answer
+                    them and keep a record, then deleted.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">5. Aap ke ikhtiyarat</h2>
                 <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-600">
-                    <li>Aap apne browser ki settings se cookies ko band ya delete kar sakte hain, lekin kuch hisson ka kaam mutasir ho sakta hai.</li>
-                    <li>Aap Google Ads Settings se personalised ishteharat band kar sakte hain.</li>
-                    <li>Agar aap ne humein email ki hai aur chahte hain ke hum woh message delete kar dein, to humein email karke batayein.</li>
+                    <li>You can block or delete cookies in your browser settings, but some parts of the site may not work as well.</li>
+                    <li>You can turn off personalised ads in Google Ads Settings.</li>
+                    <li>If you emailed us and want that message deleted, email us and say so.</li>
                 </ul>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">6. Bachon ki privacy</h2>
                 <p className="mt-3 text-slate-600">
-                    Yeh site bachon ke liye nahi banayi gayi hai aur hum jaan boojh kar 13 saal se kam umar ke bachon ka
-                    data jama nahi karte.
+                    This site is not made for children, and we do not knowingly collect data from children under 13.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">7. Policy mein tabdeeli</h2>
                 <p className="mt-3 text-slate-600">
-                    Hum is policy ko waqtan fawqtan update kar sakte hain. Nayi policy is page par shaya hone ke baad se
-                    laagu hogi.
+                    We may update this policy from time to time. The new policy applies from the day it is published
+                    on this page.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">8. Rabta</h2>

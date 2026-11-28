@@ -15,12 +15,16 @@ const CoverageSection: React.FC = () => {
                 <div className="mx-auto max-w-3xl text-center">
                     <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-green">City coverage</p>
                     <h2 id="coverage-heading" className="mt-3 text-3xl font-heading font-bold text-brand-dark">
-                        Lahore rates first — other cities, honestly labelled
+                        Lahore only, for now. The rest are labelled, not guessed.
                     </h2>
                     <p className="mt-4 text-lg text-slate-600">
-                        This site currently publishes rates with a Lahore focus. Other cities are listed here so readers
-                        are not misled: no separate city rates for them are published yet, and this site does not offer
-                        pickup in any city.
+                        Every rate on this site was checked for Lahore. If you are in Islamabad, Rawalpindi, or
+                        Karachi, do not use the Lahore figure as your price. Rates change from city to city, and this
+                        site would rather say so than publish a number it has not checked.
+                    </p>
+                    <p className="mt-4 text-lg text-slate-600">
+                        The Lahore rates can still help as a rough guide elsewhere. But confirm the rate with a buyer
+                        in your own city before you sell. This site does not offer pickup in any city.
                     </p>
                 </div>
 
