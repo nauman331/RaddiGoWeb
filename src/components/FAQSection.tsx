@@ -15,7 +15,7 @@ const faqs = [
     {
         question: 'How should I sort scrap before selling it?',
         answer:
-            'Start with the simplest split: paper and cardboard in one pile, plastic in another, metal in a third. Keep paper dry. Tie newspapers in a bundle and flatten cardboard boxes. Keep batteries and broken screens away from general scrap, and never mix copper in with iron — copper is worth Rs. 1800/kg and iron is worth Rs. 110/kg, so mixing them costs you money.',
+            'Start with the simplest split: paper and cardboard in one pile, plastic in another, metal in a third. Keep paper dry. Tie newspapers in a bundle and flatten cardboard boxes.\n\nKeep batteries and broken screens away from general scrap, and never mix copper in with iron — copper is worth Rs. 1800/kg and iron is worth Rs. 110/kg, so mixing them costs you money.',
     },
     {
         question: 'Does RaddiGo offer pickup booking on this site?',
@@ -30,7 +30,7 @@ const faqs = [
     {
         question: 'Why do two buyers offer different rates for the same scrap?',
         answer:
-            'Because the offer depends on more than the material. Wet paper is worth less than dry paper. A small mixed pile is worth less per kilo than a large sorted load. And rates move with the market, so the same material can be priced differently from one week to the next. Ask the buyer which rate applies to your material in its actual condition, and compare with a second buyer before you decide.',
+            'Because the offer depends on more than the material. Wet paper is worth less than dry paper. A small mixed pile is worth less per kilo than a large sorted load. And rates move with the market, so the same material can be priced differently from one week to the next.\n\nAsk the buyer which rate applies to your material in its actual condition, and compare with a second buyer before you decide.',
     },
 ]
 
@@ -102,7 +102,11 @@ const FAQSection: React.FC = () => {
                                         isOpen ? 'grid-rows-[1fr] pb-5 opacity-100' : 'grid-rows-[0fr] opacity-0'
                                     }`}
                                 >
-                                    <p className="min-h-0 text-slate-600">{faq.answer}</p>
+                                    <div className="min-h-0 space-y-3">
+                                        {faq.answer.split('\n\n').map((para, j) => (
+                                            <p key={j} className="text-slate-600">{para}</p>
+                                        ))}
+                                    </div>
                                 </div>
                             </div>
                         )

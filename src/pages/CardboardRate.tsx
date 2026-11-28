@@ -10,13 +10,8 @@ const CardboardRate: React.FC = () => {
             <Navbar />
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Cardboard (gatta) rate in Lahore today</h1>
-                <p className="mt-4 text-lg text-slate-600">
-                    Cardboard arrives with every delivery and every new appliance, and it piles up fast. The
-                    household rate is <strong>Rs 30 per kg</strong>. One maund (40 kg) comes to Rs 1,200. This
-                    page explains the difference between corrugated cardboard and thin mixed board, why flattening
-                    and drying matter, and how to prepare boxes so you are offered a fair price. Rates are
-                    indicative: always confirm the rate and the weight with your buyer before selling.
-                </p>
+                <p className="mt-4 text-lg text-slate-600">Cardboard arrives with every delivery and every new appliance, and it piles up fast. The household rate is <strong>Rs 30 per kg</strong>. One maund (40 kg) comes to Rs 1,200.</p>
+                <p className="mt-3 text-lg text-slate-600">This page explains the difference between corrugated cardboard and thin mixed board, why flattening and drying matter, and how to prepare boxes so you are offered a fair price. The rate is a guide, not a promise — confirm the rate and the weight with your buyer before selling.</p>
                 <RateCheckedStamp />
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Cardboard rate in Lahore</h2>
@@ -43,13 +38,8 @@ const CardboardRate: React.FC = () => {
                         </tbody>
                     </table>
                 </div>
-                <p className="mt-3 text-slate-600">
-                    Corrugated cardboard, the grade dealers call OCC, trades in the mandi at roughly Rs 42–52 per
-                    kg in bulk. The household rate of Rs 30 per kg is what a home seller is usually offered for
-                    clean, dry cardboard in small quantities. The buyer pays for collection, transport and sorting,
-                    then sells onward in bulk. Keeping boxes clean, dry and flattened is the closest a home seller
-                    can get to the better grades.
-                </p>
+                <p className="mt-3 text-slate-600">Corrugated cardboard, the grade dealers call OCC, trades in bulk at a higher price than a home seller is offered. The household rate of Rs 30 per kg is what a home seller is usually offered for clean, dry cardboard in small quantities.</p>
+                <p className="mt-3 text-slate-600">The buyer pays for collection, transport and sorting, then sells onward in bulk. Keeping boxes clean, dry and flattened is the closest a home seller can get to the better grades.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Corrugated or thin board? Check the edge</h2>
                 <p className="mt-3 text-slate-600">
@@ -77,12 +67,8 @@ const CardboardRate: React.FC = () => {
                     Tape can usually stay on. Remove plastic wrapping, foam inserts and any non-cardboard packing
                     before you flatten.
                 </p>
-                <p className="mt-3 text-slate-600">
-                    Keep cardboard dry above all else. Wet cardboard is heavy but valued lower, because water adds
-                    weight that is not board, and damp board is harder to recycle. A stack left in the rain can
-                    also go mouldy and may be refused. Store boxes indoors or under cover, off a damp floor. If a
-                    box has been rained on, let it dry fully, or keep the wet part separate from the dry part.
-                </p>
+                <p className="mt-3 text-slate-600">Keep cardboard dry above all else. Wet cardboard is heavy but valued lower, because water adds weight that is not board, and damp board is harder to recycle.</p>
+                <p className="mt-3 text-slate-600">A stack left in the rain can also go mouldy and may be refused. Store boxes indoors or under cover, off a damp floor. If a box has been rained on, let it dry fully, or keep the wet part separate from the dry part.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Where the pile comes from</h2>
                 <p className="mt-3 text-slate-600">
@@ -99,9 +85,9 @@ const CardboardRate: React.FC = () => {
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">A stack of boxes, worked out</h2>
                 <p className="mt-3 text-slate-600">
                     Forty kilograms of cardboard at Rs 30 per kg comes to Rs 1,200. Ten kilograms, a stack of
-                    delivery boxes, comes to Rs 300. One maund (40 kg) comes to Rs 1,200. These are examples worked
-                    out from the published rate. A buyer may adjust the offer for the condition of the board or the
-                    size of the load. Work out your own total first and compare it with the offer you are given.
+                    delivery boxes, comes to Rs 300. These are examples worked out from the published rate. A buyer may
+                    adjust the offer for the condition of the board or the size of the load. Calculate your own total
+                    first and hold the offer up against it.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Frequently asked questions</h2>

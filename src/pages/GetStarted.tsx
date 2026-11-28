@@ -24,12 +24,8 @@ const GetStarted: React.FC = () => {
             <Navbar />
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Get started with RaddiGo</h1>
-                <p className="mt-4 text-lg text-slate-600">
-                    Never sold scrap before? You need three things: the rate, a sorted pile, and your own total worked
-                    out before any buyer sees the pile. That is the whole job. RaddiGo is an informational site. It
-                    publishes Lahore scrap rates and recycling guides. It does not run a pickup service, a partner
-                    programme, or payments. Here is how to use the site, in order, as a first-timer.
-                </p>
+                <p className="mt-4 text-lg text-slate-600">Never sold scrap before? You need three things: the rate, a sorted pile, and your own total worked out before any buyer sees the pile. That is the whole job. RaddiGo is an informational site.</p>
+                <p className="mt-3 text-lg text-slate-600">It publishes Lahore scrap rates and recycling guides. It does not run a pickup service, a partner programme, or payments. Here is how to use the site, in order, as a first-timer.</p>
 
                 <div className="mt-10 space-y-6">
                     {steps.map((step) => (
@@ -74,13 +70,8 @@ const GetStarted: React.FC = () => {
                     priced at the lowest rate in the bag, not the average. Sort first, even roughly. Paper in one
                     bag and everything else in another already helps.
                 </p>
-                <p className="mt-3 text-slate-600">
-                    The second is accepting the first offer without a number of your own. If you have not worked out
-                    your total before the buyer arrives, you have nothing to compare the offer against. Five minutes
-                    with the rates page and a bathroom scale fixes that completely. The third is selling wet paper.
-                    A bundle that got rained on looks heavier, so it feels like it should be worth more, but wet
-                    paper is damaged paper. Buyers discount it heavily or refuse it. Keep paper under cover, always.
-                </p>
+                <p className="mt-3 text-slate-600">The second is accepting the first offer without a number of your own. If you have not worked out your total before the buyer arrives, you have nothing to compare the offer against. Five minutes with the rates page and a bathroom scale fixes that completely.</p>
+                <p className="mt-3 text-slate-600">The third is selling wet paper. A bundle that got rained on looks heavier, so it feels like it should be worth more, but wet paper is damaged paper. Buyers discount it heavily or refuse it. Keep paper under cover, always.</p>
                 <p className="mt-3 text-slate-600">
                     None of these mistakes is expensive the first time. But they repeat. A seller who makes the same
                     mistake on every sale loses a little on every sale, and over a year that adds up to real money.
@@ -88,25 +79,12 @@ const GetStarted: React.FC = () => {
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Which page to use for what</h2>
-                <p className="mt-3 text-slate-600">
-                    This site has a page for each question you might have. The live rates page shows the per-kg rate
-                    for each material. The recycling guide explains how to sort each material at home. The pricing
-                    page explains how totals are worked out and why offers vary. The safety page covers gloves,
-                    lifting, batteries, and storage. The coverage page explains which cities the rates are written
-                    for. And the contact page is where you can report a mistake or ask a question. You do not need to
-                    read everything at once. Start with the rates, then open the guide that matches what you are
-                    holding.
-                </p>
+                <p className="mt-3 text-slate-600">This site has a page for each question you might have. The live rates page shows the per-kg rate for each material. The recycling guide explains how to sort each material at home. The pricing page explains how totals are worked out and why offers vary. The safety page covers gloves, lifting, batteries, and storage.</p>
+                <p className="mt-3 text-slate-600">The coverage page explains which cities the rates are written for. And the contact page is where you can report a mistake or ask a question. You do not need to read everything at once. Start with the rates, then open the guide that matches what you are holding.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Keeping simple records</h2>
-                <p className="mt-3 text-slate-600">
-                    A small notebook makes selling simpler over time. Each time you sell, write down the date, the
-                    material, the weight, the per-kg rate, and the total. After a few sales you will see patterns:
-                    which material you collect most, what it usually earns, and whether an offer is better or worse
-                    than usual. Records also help when you compare buyers. Instead of relying on memory, you can
-                    point to what you were paid last time. There is no app or account needed for this. A notebook or a
-                    notes page on your phone is enough.
-                </p>
+                <p className="mt-3 text-slate-600">A small notebook makes selling simpler over time. Each time you sell, write down the date, the material, the weight, the per-kg rate, and the total. After a few sales you will see patterns: which material you collect most, what it usually earns, and whether an offer is better or worse than usual.</p>
+                <p className="mt-3 text-slate-600">Records also help when you compare buyers. Instead of relying on memory, you can point to what you were paid last time. There is no app or account needed for this. A notebook or a notes page on your phone is enough.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Frequently asked questions</h2>
                 <p className="mt-3 text-slate-600">
@@ -119,8 +97,8 @@ const GetStarted: React.FC = () => {
                     to get a rough total.
                 </p>
                 <p className="mt-3 text-slate-600">
-                    <strong>What if a buyer offers less than the rate here?</strong> Ask which rate applies to your
-                    material in its actual condition. Wet, mixed, or small quantities are usually valued lower.
+                    <strong>What if a buyer offers less than the rate here?</strong> Ask the buyer which rate applies to material in the condition yours is actually in. Wet, mixed,
+                    or small quantities are usually valued lower.
                     Compare another offer before you decide.
                 </p>
                 <p className="mt-3 text-slate-600">

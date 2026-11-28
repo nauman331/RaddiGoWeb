@@ -11,8 +11,8 @@ const Contact: React.FC = () => {
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Contact us</h1>
                 <p className="mt-4 text-lg text-slate-600">
                     Have a question about a rate, a guide, or something on this site? Email us. We read every
-                    message. Email is the only way to reach us. There is no phone line, and there is no office to
-                    visit.
+                    message. This site is run by Muhammad Nauman in Lahore, and email is the only way to reach us.
+                    There is no phone line, and there is no office to visit.
                 </p>
 
                 <div className="mt-10 rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm">

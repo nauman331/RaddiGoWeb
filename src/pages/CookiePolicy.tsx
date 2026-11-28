@@ -9,6 +9,7 @@ const CookiePolicy: React.FC = () => {
             <Navbar />
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Cookie Policy</h1>
+                <p className="mt-2 text-sm text-slate-500">Last updated: 26 Nov 2026</p>
                 <p className="mt-4 text-slate-600">
                     This policy explains what cookies are, which cookies this site uses, and how you can control
                     them. Read it together with our Privacy Policy.
@@ -24,15 +25,15 @@ const CookiePolicy: React.FC = () => {
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Cookies this site uses</h2>
                 <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-600">
                     <li>
-                        <strong>Strictly necessary cookies:</strong> These keep the site working — for example,
-                        remembering basic settings as you move from page to page. Without them, parts of the site may
-                        not work properly.
+                        <strong>Strictly necessary cookies:</strong> These keep the site working as you move from
+                        page to page. This site does not use cookies to remember personal settings or to keep you
+                        signed in, because there is no account or sign-in here.
                     </li>
                     <li>
-                        <strong>Analytics cookies:</strong> This site uses Google Analytics, which sets cookies to
-                        measure how visitors use the site — which pages are viewed, for how long, and from which
-                        device or region. This helps us improve the rates and guides. The data is used in totals, not
-                        to identify individual visitors.
+                        <strong>Analytics cookies:</strong> This site uses Google Analytics, which sets cookies (such
+                        as _ga) to measure how visitors use the site — which pages are viewed, for how long, and from
+                        which device or region. This helps us improve the rates and guides. The data is used in
+                        totals, not to identify individual visitors.
                     </li>
                     <li>
                         <strong>Advertising cookies:</strong> If ads are shown on this site, Google and its partners
@@ -50,11 +51,8 @@ const CookiePolicy: React.FC = () => {
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">How to control cookies</h2>
-                <p className="mt-3 text-slate-600">
-                    You can control cookies in your browser settings. You can block cookies, delete cookies already
-                    stored, or ask your browser to warn you before a cookie is set. Blocking some cookies may change
-                    how the site works, but the rates and guides stay readable.
-                </p>
+                <p className="mt-3 text-slate-600">You can control cookies in your browser settings. You can block cookies, delete cookies already stored, or ask your browser to warn you before a cookie is set.</p>
+                <p className="mt-3 text-slate-600">Blocking some cookies may change how the site works, but the rates and guides stay readable. This site has no cookie-settings panel of its own, so your browser settings are the way to control cookies here.</p>
                 <p className="mt-3 text-slate-600">
                     To opt out of personalised advertising through the DoubleClick cookie, visit Google Ads Settings.
                     To opt out of personalised advertising from many third-party vendors at once, visit

@@ -3,7 +3,6 @@ import { NavLink } from 'react-router-dom'
 import Navbar from '../components/layout/Navbar'
 import Footer from '../components/layout/Footer'
 import RateCheckedStamp from '../components/RateCheckedStamp'
-import LastUpdated from '../components/LastUpdated'
 
 const Pricing: React.FC = () => {
     return (
@@ -29,18 +28,18 @@ const Pricing: React.FC = () => {
                     usually valued differently, and often lower, than separated material.
                 </p>
                 <p className="mt-3 text-slate-600">
-                    Buyers who deal in larger amounts sometimes talk in maunds instead of kilos. A maund is 40 kg, so
-                    the per-maund figure is the per-kg rate times 40. Iron at Rs. 110/kg is Rs. 4,400 per maund.
+                    Buyers who deal in larger amounts sometimes talk in maunds instead of kilos. One maund is 40 kg, so
+                    multiply the per-kg rate by 40 to get the per-maund figure. Iron at Rs. 110/kg is Rs. 4,400 per maund.
                     Copper at Rs. 1800/kg is Rs. 72,000 per maund. Newspaper at Rs. 80/kg is Rs. 3,200 per maund.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">How to work out a total</h2>
                 <p className="mt-3 text-slate-600">
                     Multiply the weight of each material by its per-kg rate, and add the materials together. For
-                    example, 10 kg of newspaper at Rs. 80/kg is Rs. 800, and 5 kg of plastic at Rs. 40/kg is Rs. 200.
+                    example, 20 kg of newspaper at Rs. 80/kg is Rs. 1,600, and 10 kg of iron at Rs. 110/kg is Rs. 1,100.
                 </p>
                 <p className="mt-3 text-slate-600">
-                    That is Rs. 1,000 for the two together, before any adjustment the buyer makes for condition or
+                    That is Rs. 2,700 for the two together, before any adjustment the buyer makes for condition or
                     quantity. This is an example only. Actual offers vary.
                 </p>
 
@@ -68,13 +67,8 @@ const Pricing: React.FC = () => {
                     all use it. And it is rarely found in large amounts in household scrap. A few kilograms of copper
                     can be worth more than a large pile of cardboard.
                 </p>
-                <p className="mt-3 text-slate-600">
-                    That is why it pays to keep copper separate and to confirm its weight carefully. One kilo of copper
-                    mixed into iron is priced as iron. Kept apart, it is priced as copper. The same logic applies in
-                    reverse: cardboard is bulky and light, and it is easy to collect in large amounts, so its per-kg
-                    value is low. The rate for each material reflects what it is used for after recycling, and how much
-                    of it is around.
-                </p>
+                <p className="mt-3 text-slate-600">That is why it pays to keep copper separate and to confirm its weight carefully. One kilo of copper mixed into iron is priced as iron. Kept apart, it is priced as copper.</p>
+                <p className="mt-3 text-slate-600">The same logic applies in reverse: cardboard is bulky and light, and it is easy to collect in large amounts, so its per-kg value is low. The rate for each material reflects what it is used for after recycling, and how much of it is around.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Why the same material can get different offers</h2>
                 <p className="mt-3 text-slate-600">
@@ -82,12 +76,8 @@ const Pricing: React.FC = () => {
                     normal. Condition matters most: dry, clean, separated material is easier to value than wet or mixed
                     material.
                 </p>
-                <p className="mt-3 text-slate-600">
-                    Quantity matters too. A larger, well-sorted load is simpler for a buyer to handle. The buyer matters
-                    as well. Different buyers have different costs and different needs. And the market moves: when
-                    demand for recycled material rises or falls, the rates follow. None of this means the rate on this
-                    site is wrong. It is a guide, and the actual offer depends on the material in front of the buyer.
-                </p>
+                <p className="mt-3 text-slate-600">Quantity matters too. A larger, well-sorted load is simpler for a buyer to handle. The buyer matters as well. Different buyers have different costs and different needs.</p>
+                <p className="mt-3 text-slate-600">And the market moves: when demand for recycled material rises or falls, the rates follow. None of this means the rate on this site is wrong. It is a guide, and the actual offer depends on the material in front of the buyer.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">More worked examples</h2>
                 <p className="mt-3 text-slate-600">
@@ -98,7 +88,8 @@ const Pricing: React.FC = () => {
                 <p className="mt-3 text-slate-600">
                     And 20 kg of cardboard at Rs. 30/kg comes to Rs. 600, which shows why cardboard needs a large
                     quantity to add up. Twenty kilos of cardboard is a big pile for Rs. 600, while 4 kg of electronics
-                    is a small box for Rs. 800. In every case, weigh each material on its own first, then multiply by
+                    is a small box for Rs. 800.</p>
+                <p className="mt-3 text-slate-600">In every case, weigh each material on its own first, then multiply by
                     its rate. These are examples only; actual offers vary with condition, quantity, and the market on
                     the day. To work out your own load instead of reading examples, use the{' '}
                     <NavLink to="/calculator" className="font-semibold text-brand-dark hover:text-brand-green">
@@ -124,7 +115,7 @@ const Pricing: React.FC = () => {
                     for a rate that may not come.
                 </p>
 
-                <LastUpdated />
+                <p className="mt-10 text-sm text-slate-500">Last updated: 26 Nov 2026</p>
 
                 <div className="mt-10 flex flex-wrap gap-4">
                     <NavLink

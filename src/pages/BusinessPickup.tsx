@@ -66,19 +66,13 @@ const BusinessPickup: React.FC = () => {
                     Jahan raddi roz ya hafte mein nikalti ho, wahan halka sa hisab rakhna faida mand hai. Ek notebook
                     mein tareekh, material ka naam, wazan, rate aur kul raqam likhte jayein.
                 </p>
-                <p className="mt-3 text-slate-600">
-                    Har material ka wazan alag alag karwayein. Kagaz, cardboard, plastic, loha aur electronics ka hisab
-                    alag ho to rate saaf rehta hai. Mahine ke akhir mein yeh hisab dekh kar pata chalta hai ke kaun sa
-                    material zyada nikla aur kis ki qeemat kya mili. Yeh hisab buyers se baat karte waqt bhi kaam aata
-                    hai, kyunki aap ko apne material ki miqdar aur qeemat pehle se maloom hoti hai.
-                </p>
+                <p className="mt-3 text-slate-600">Har material ka wazan alag alag karwayein. Kagaz, cardboard, plastic, loha aur electronics ka hisab alag ho to rate saaf rehta hai.</p>
+                <p className="mt-3 text-slate-600">Mahine ke akhir mein yeh hisab dekh kar pata chalta hai ke kaun sa material zyada nikla aur kis ki qeemat kya mili. Yeh hisab buyers se baat karte waqt bhi kaam aata hai, kyunki aap ko apne material ki miqdar aur qeemat pehle se maloom hoti hai.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Bulk bechne mein aam ghaltiyan</h2>
                 <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-600">
                     <li><strong>Materials ko mila dena:</strong> mixed material ki qeemat alag alag material ki qeemat se kam hoti hai, is liye har cheez alag rakhein.</li>
                     <li><strong>Geela ya ganda cardboard dena:</strong> geela cardboard dobara istemal ke qabil nahi rehta, is liye usay sookha rakhein.</li>
-                    <li><strong>Payment ki shartein pehle tay na karna:</strong> kab, kis tareeqe se aur kis hisab se payment hogi, yeh bechne se pehle saaf hona chahiye.</li>
-                    <li><strong>Pehli offer par foran maan lena:</strong> do ya teen buyers se rate poochne mein thoda waqt lagta hai, lekin aksar behtar offer mil jati hai.</li>
                 </ul>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Storage aur safai</h2>
@@ -110,14 +104,13 @@ const BusinessPickup: React.FC = () => {
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Kaam ki jagah par safety</h2>
                 <p className="mt-3 text-slate-600">
-                    Dukan ya office mein raddi sambhalte waqt safety ka khayal rakhein. Bhari loha uthate waqt dastane
-                    pehnein aur madad lein. Akela bhari cheez uthana khatarnak ho sakta hai. Tooti screen ya tez dhaar
-                    wali cheezon ko khaali haath se na chhuein.
-                </p>
-                <p className="mt-3 text-slate-600">
-                    Battery ko aam waste se alag rakhein aur kabhi kholne ki koshish na karein. Raddi ki jagah saaf aur
-                    hawa-daar rakhein, aur chalne ki jagah par koi cheez na padi ho. Agar koi cheez khatarnak lage to
-                    usay alag rakh dein aur pehle maloomat lein.
+                    Dukan ya office mein raddi sambhalte waqt safety ka khayal rakhein — bhari loha uthate waqt madad
+                    lein, tooti screen ya tez dhaar wali cheezon ko khaali haath se na chhuein, aur battery ko aam
+                    waste se alag rakhein. Mukammal rehnumai ke liye{' '}
+                    <NavLink to="/safety" className="font-semibold text-brand-dark hover:text-brand-green">
+                        safety page
+                    </NavLink>{' '}
+                    dekhein.
                 </p>
 
                 <div className="mt-10 flex flex-wrap gap-4">

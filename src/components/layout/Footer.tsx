@@ -30,6 +30,7 @@ const footerColumns = [
             { label: 'Materials explained', to: '/materials-recycling-explained' },
             { label: 'Rate history', to: '/rate-history' },
             { label: 'Updates', to: '/updates' },
+            { label: 'Raddi wala near me', to: '/raddi-wala-near-me' },
         ],
     },
     {
@@ -66,6 +67,8 @@ const Footer: React.FC = () => {
                         <a href="mailto:hello@raddigo.pk" className="mt-4 inline-block text-sm text-slate-500 hover:text-brand-green">
                             hello@raddigo.pk
                         </a>
+
+                        <p className="mt-2 text-sm text-slate-500">Run by Muhammad Nauman, Lahore.</p>
 
                     </div>
 
@@ -122,7 +125,7 @@ const Footer: React.FC = () => {
                 </div>
 
                 <div className="flex flex-col items-center gap-3 border-t border-slate-100 pt-6 text-sm text-slate-500 sm:flex-row sm:justify-between">
-                    <p>&copy; {year} RaddiGo Team. Pakistan mein banaya gaya.</p>
+                    <p>&copy; {year} RaddiGo. Pakistan mein banaya gaya.</p>
                     <div className="flex items-center gap-4">
                         <NavLink to="/terms" className="hover:text-brand-green">Terms</NavLink>
                         <NavLink to="/privacy" className="hover:text-brand-green">Privacy</NavLink>

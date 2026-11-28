@@ -3,7 +3,6 @@ import { NavLink } from 'react-router-dom'
 import Navbar from '../components/layout/Navbar'
 import Footer from '../components/layout/Footer'
 import ArticleJsonLd from '../components/ArticleJsonLd'
-import LastUpdated from '../components/LastUpdated'
 
 const SortScrapAtHome: React.FC = () => {
     return (
@@ -16,13 +15,8 @@ const SortScrapAtHome: React.FC = () => {
                     url="https://www.raddigo.tech/sort-scrap-at-home"
                 />
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">How to sort scrap at home for better rates</h1>
-                <p className="mt-4 text-lg text-slate-600">
-                    Sorting scrap at home takes about ten minutes a week, and it is the most reliable way to get a
-                    better offer when you sell. Buyers pay for material they can weigh, grade, and pass on quickly.
-                    A mixed pile forces the buyer to do the sorting, and the buyer will charge for that work by
-                    offering less. This guide is built around one habit: sort things the moment they become scrap,
-                    not later. Later almost never comes.
-                </p>
+                <p className="mt-4 text-lg text-slate-600">Sorting scrap at home takes about ten minutes a week, and it is the most reliable way to get a better offer when you sell. Buyers pay for material they can weigh, grade, and pass on quickly.</p>
+                <p className="mt-3 text-lg text-slate-600">A mixed pile forces the buyer to do the sorting, and the buyer will charge for that work by offering less. This guide is built around one habit: sort things the moment they become scrap, not later. Later almost never comes.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">The ten-minute weekly habit</h2>
                 <p className="mt-3 text-slate-600">
@@ -44,12 +38,8 @@ const SortScrapAtHome: React.FC = () => {
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Paper first: it is the easiest to ruin</h2>
-                <p className="mt-3 text-slate-600">
-                    Newspapers, old books, notebooks, and office paper go together, but keep them dry and reasonably
-                    clean. Food-stained paper, tissue, and greasy pizza boxes are not good recycling material. Keep
-                    them out. Cardboard boxes should be flattened. Flat boxes stack neatly, take less space, and are
-                    easier to weigh. Tie newspapers into bundles with string or tape so they do not scatter.
-                </p>
+                <p className="mt-3 text-slate-600">Newspapers, old books, notebooks, and office paper go together, but keep them dry and reasonably clean. Food-stained paper, tissue, and greasy pizza boxes are not good recycling material.</p>
+                <p className="mt-3 text-slate-600">Keep them out. Cardboard boxes should be flattened. Flat boxes stack neatly, take less space, and are easier to weigh. Tie newspapers into bundles with string or tape so they do not scatter.</p>
                 <p className="mt-3 text-slate-600">
                     On this site, newspaper is listed at Rs. 80/kg and cardboard at Rs. 30/kg. Two different
                     materials, two different rates. Keep them in separate bundles even though they share a container,
@@ -71,13 +61,8 @@ const SortScrapAtHome: React.FC = () => {
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Metal: the one rule that pays for itself</h2>
-                <p className="mt-3 text-slate-600">
-                    Separate copper from iron. Always. This is the single most valuable sorting habit in this whole
-                    guide. Iron is listed at Rs. 110/kg and copper at Rs. 1800/kg on this site. A gap that large
-                    means mixing even a small amount of copper into an iron pile throws real money away. Old wiring,
-                    copper pipes, and brass fittings go in their own bag, away from iron nails, steel stands, and
-                    tin cans.
-                </p>
+                <p className="mt-3 text-slate-600">Separate copper from iron. Always. This is the single most valuable sorting habit in this whole guide. Iron is listed at Rs. 110/kg and copper at Rs. 1800/kg on this site.</p>
+                <p className="mt-3 text-slate-600">A gap that large means mixing even a small amount of copper into an iron pile throws real money away. Old wiring, copper pipes, and brass fittings go in their own bag, away from iron nails, steel stands, and tin cans.</p>
                 <p className="mt-3 text-slate-600">
                     Remove plastic handles, rubber seals, and other non-metal parts where you can. Wear gloves. Scrap
                     metal has sharp edges, and rusted pieces can cut. Keep heavy metal low in the container so
@@ -85,12 +70,8 @@ const SortScrapAtHome: React.FC = () => {
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Electronics and batteries: a bag of their own</h2>
-                <p className="mt-3 text-slate-600">
-                    Old chargers, cables, phones, and small appliances go in the electronics container. Never in the
-                    general scrap pile, and never with batteries mixed in loosely. Batteries deserve their own small
-                    bag or box. Do not puncture, crush, or burn them. Do not open devices to remove a battery
-                    yourself if you are unsure how. Keep damaged or swollen batteries away from heat and children.
-                </p>
+                <p className="mt-3 text-slate-600">Old chargers, cables, phones, and small appliances go in the electronics container. Never in the general scrap pile, and never with batteries mixed in loosely. Batteries deserve their own small bag or box.</p>
+                <p className="mt-3 text-slate-600">Do not puncture, crush, or burn them. Do not open devices to remove a battery yourself if you are unsure how. Keep damaged or swollen batteries away from heat and children.</p>
                 <p className="mt-3 text-slate-600">
                     Electronics are listed at Rs. 200/kg on this site as a general guide, but their real value
                     depends on the metals inside. That is another reason to keep them separate rather than letting
@@ -122,7 +103,7 @@ const SortScrapAtHome: React.FC = () => {
                         <a href="https://en.wikipedia.org/wiki/Recycling" target="_blank" rel="noopener noreferrer" className="font-semibold text-brand-dark hover:text-brand-green">
                             Recycling — Wikipedia
                         </a>
-                        {' '}— how recycling works in general, and why sorting matters.
+                        {' '}— an overview of recycling, from sorting to reprocessing.
                     </li>
                     <li>
                         <a href="https://en.wikipedia.org/wiki/Paper_recycling" target="_blank" rel="noopener noreferrer" className="font-semibold text-brand-dark hover:text-brand-green">
@@ -131,20 +112,14 @@ const SortScrapAtHome: React.FC = () => {
                         {' '}— why dry, clean paper recycles better than wet or stained paper.
                     </li>
                     <li>
-                        <a href="https://en.wikipedia.org/wiki/Plastic_recycling" target="_blank" rel="noopener noreferrer" className="font-semibold text-brand-dark hover:text-brand-green">
-                            Plastic recycling — Wikipedia
-                        </a>
-                        {' '}— how different plastic types are sorted and reprocessed.
-                    </li>
-                    <li>
                         <a href="https://www.lwmc.com.pk/" target="_blank" rel="noopener noreferrer" className="font-semibold text-brand-dark hover:text-brand-green">
                             Lahore Waste Management Company (LWMC)
                         </a>
-                        {' '}— Lahore&apos;s official waste management company.
+                        {' '}— the company that manages Lahore&apos;s waste collection and disposal.
                     </li>
                 </ul>
 
-                <LastUpdated />
+                <p className="mt-10 text-sm text-slate-500">Last updated: 26 Nov 2026</p>
 
                 <div className="mt-10 flex flex-wrap gap-4">
                     <NavLink

@@ -9,6 +9,7 @@ const Privacy: React.FC = () => {
             <Navbar />
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Privacy Policy</h1>
+                <p className="mt-2 text-sm text-slate-500">Last updated: 26 Nov 2026</p>
                 <p className="mt-4 text-slate-600">
                     This policy explains what data this website collects, why it is collected, and what choices you
                     have. There is no account, booking, or pickup service on this site, so we do not collect pickup
@@ -28,8 +29,10 @@ const Privacy: React.FC = () => {
                         we do not add it to any marketing list.
                     </li>
                     <li>
-                        <strong>Cookies:</strong> This site uses cookies — its own cookies, analytics cookies, and
-                        advertising cookies. See our Cookie Policy for detail.
+                        <strong>Cookies:</strong> This site uses cookies — analytics cookies set by Google Analytics,
+                        and advertising cookies set by Google and its partners if ads are shown. This site has no
+                        account or sign-in, so it sets no cookies to remember who you are. See our Cookie Policy for
+                        detail.
                     </li>
                 </ul>
                 <p className="mt-3 text-slate-600">
@@ -86,7 +89,8 @@ const Privacy: React.FC = () => {
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">8. Rabta</h2>
                 <p className="mt-3 text-slate-600">
-                    Privacy ke bare mein koi sawal ho to humein email karein:{' '}
+                    RaddiGo is run by Muhammad Nauman, based in Lahore. Privacy ke bare mein koi sawal ho to humein
+                    email karein:{' '}
                     <a href="mailto:hello@raddigo.pk" className="font-semibold text-brand-dark hover:text-brand-green">
                         hello@raddigo.pk
                     </a>

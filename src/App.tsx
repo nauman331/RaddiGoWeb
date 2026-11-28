@@ -33,6 +33,7 @@ const PlasticRate = lazy(() => import('./pages/PlasticRate'))
 const CardboardRate = lazy(() => import('./pages/CardboardRate'))
 const ElectronicsRate = lazy(() => import('./pages/ElectronicsRate'))
 const RaddiWalaNearMe = lazy(() => import('./pages/RaddiWalaNearMe'))
+const NotFound = lazy(() => import('./pages/NotFound'))
 
 const App: React.FC = () => {
   return (
@@ -69,6 +70,7 @@ const App: React.FC = () => {
         <Route path='/cardboard-rate-lahore' element={<CardboardRate />} />
         <Route path='/electronics-rate-lahore' element={<ElectronicsRate />} />
         <Route path='/raddi-wala-near-me' element={<RaddiWalaNearMe />} />
+        <Route path='*' element={<NotFound />} />
       </Routes>
     </Suspense>
   )

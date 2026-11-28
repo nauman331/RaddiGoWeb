@@ -10,14 +10,8 @@ const PlasticRate: React.FC = () => {
             <Navbar />
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Plastic scrap rate in Lahore today</h1>
-                <p className="mt-4 text-lg text-slate-600">
-                    Mixed household plastic is the scrap every home produces fastest. Bottles, containers, cups
-                    and packaging. The household rate is <strong>Rs 40 per kg</strong> for mixed plastic. One
-                    maund (40 kg) comes to Rs 1,600. But not all plastic is the same. PET bottles, HDPE containers
-                    and PP cups are different materials with different values. This page explains the types, why
-                    sorting matters, and how to prepare plastic so you are offered a fair price. Rates are
-                    indicative: always confirm the rate and the weight with your buyer before selling.
-                </p>
+                <p className="mt-4 text-lg text-slate-600">Mixed household plastic is the scrap every home produces fastest. Bottles, containers, cups and packaging. The household rate is <strong>Rs 40 per kg</strong> for mixed plastic. One maund (40 kg) comes to Rs 1,600. But not all plastic is the same.</p>
+                <p className="mt-3 text-lg text-slate-600">PET bottles, HDPE containers and PP cups are different materials with different values. This page explains the types, why sorting matters, and how to prepare plastic so you are offered a fair price. The rate is only a guide — confirm it, and the weight, with your buyer before you sell.</p>
                 <RateCheckedStamp />
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Plastic rate in Lahore</h2>
@@ -44,15 +38,8 @@ const PlasticRate: React.FC = () => {
                         </tbody>
                     </table>
                 </div>
-                <p className="mt-3 text-slate-600">
-                    The gap between the household rate and the top plastic grades is wide, and it is worth
-                    understanding. Clean PET bottles, the clear bottles used for water and cold drinks, trade in
-                    the mandi at roughly Rs 142–160 per kg when they are clean and sorted in bulk. Household mixed
-                    plastic is Rs 40 per kg because it is mixed. A sack of bottles, cups, containers and packaging
-                    needs sorting, washing and drying before it can be sold on, and the buyer pays for that work.
-                    The more of the sorting you do yourself, the closer your load gets to the better grades. Ask
-                    your buyer whether separated PET bottles earn a better rate than mixed plastic.
-                </p>
+                <p className="mt-3 text-slate-600">The gap between the household rate and the top plastic grades is wide, and it is worth understanding. Clean PET bottles, the clear bottles used for water and cold drinks, fetch the best price of any household plastic when they are clean and sorted in bulk. Household mixed plastic is Rs 40 per kg because it is mixed.</p>
+                <p className="mt-3 text-slate-600">A sack of bottles, cups, containers and packaging needs sorting, washing and drying before it can be sold on, and the buyer pays for that work. The more of the sorting you do yourself, the closer your load gets to the better grades. Ask your buyer whether separated PET bottles earn a better rate than mixed plastic.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Read the triangle: PET, HDPE and PP</h2>
                 <p className="mt-3 text-slate-600">
@@ -68,12 +55,8 @@ const PlasticRate: React.FC = () => {
                     and crates. PP, usually marked 5, is the plastic of yogurt cups, bottle caps and food
                     containers.
                 </p>
-                <p className="mt-3 text-slate-600">
-                    Other plastics, thin shopping bags, mixed food packaging and foam, are usually valued lower,
-                    and some buyers do not buy them at all. Thin bags in particular are rarely bought, because they
-                    are light, hard to sort and hard to recycle. Ask your buyer which types they accept before you
-                    carry a sack to them, and keep the types you can identify in separate bags.
-                </p>
+                <p className="mt-3 text-slate-600">Other plastics, thin shopping bags, mixed food packaging and foam, are usually valued lower, and some buyers do not buy them at all.</p>
+                <p className="mt-3 text-slate-600">Thin bags in particular are rarely bought, because they are light, hard to sort and hard to recycle. Ask your buyer which types they accept before you carry a sack to them, and keep the types you can identify in separate bags.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Rinse it, dry it, flatten it</h2>
                 <p className="mt-3 text-slate-600">
@@ -85,22 +68,12 @@ const PlasticRate: React.FC = () => {
                     are often a different plastic (PP) from the bottle (PET). Remove labels only if they come off
                     easily. That is not usually necessary.
                 </p>
-                <p className="mt-3 text-slate-600">
-                    Keep plastic out of the paper and cardboard piles, and keep anything sharp or dirty out of the
-                    sack entirely. Squeeze the air out of bottles and flatten them if you can. A sack of flat
-                    bottles holds far more weight than a sack of full ones, and weight is what you are paid for.
-                    Store plastic in a dry place. A sack left in the rain gains water weight that no buyer will
-                    pay for.
-                </p>
+                <p className="mt-3 text-slate-600">Keep plastic out of the paper and cardboard piles, and keep anything sharp or dirty out of the sack entirely. Squeeze the air out of bottles and flatten them if you can.</p>
+                <p className="mt-3 text-slate-600">A sack of flat bottles holds far more weight than a sack of full ones, and weight is what you are paid for. Store plastic in a dry place. A sack left in the rain gains water weight that no buyer will pay for.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">A sack of bottles, worked out</h2>
-                <p className="mt-3 text-slate-600">
-                    Twenty kilograms of mixed household plastic at Rs 40 per kg comes to Rs 800. Five kilograms,
-                    a sack of bottles and containers, comes to Rs 200. One maund (40 kg) comes to Rs 1,600. These
-                    are examples worked out from the published rate. A buyer may adjust the offer for the condition
-                    of the plastic or the size of the load, and may offer a better rate for clean, separated PET
-                    bottles. Work out your own total first and compare it with the offer you are given.
-                </p>
+                <p className="mt-3 text-slate-600">Twenty kilograms of mixed household plastic at Rs 40 per kg comes to Rs 800. Five kilograms, a sack of bottles and containers, comes to Rs 200. These are examples worked out from the published rate.</p>
+                <p className="mt-3 text-slate-600">A buyer may adjust the offer for the condition of the plastic or the size of the load, and may offer a better rate for clean, separated PET bottles. Work out your own total first, then compare it with what the buyer offers.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Frequently asked questions</h2>
                 <p className="mt-3 text-slate-600">

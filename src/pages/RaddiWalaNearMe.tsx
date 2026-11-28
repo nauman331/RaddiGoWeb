@@ -10,31 +10,15 @@ const RaddiWalaNearMe: React.FC = () => {
             <Navbar />
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Raddi wala near me in Lahore – find a kabari</h1>
-                <p className="mt-4 text-lg text-slate-600">
-                    The short answer: your nearest kabari is usually the one your neighbours already use. Ask around
-                    your street first. A mohalla kabari who passes through the area, or one a neighbour recommends, is
-                    the fastest way to sell a household pile of scrap in Lahore. This guide shows how to find one, what
-                    to ask before you sell, how the weighing should work, and when a second offer is worth your time.
-                    This is an informational guide only: RaddiGo does not book pickups, does not list phone numbers,
-                    and does not recommend specific buyers.
-                </p>
+                <p className="mt-4 text-lg text-slate-600">The short answer: your nearest kabari is usually the one your neighbours already use. Ask around your street first. A mohalla kabari who passes through the area, or one a neighbour recommends, is the fastest way to sell a household pile of scrap in Lahore.</p>
+                <p className="mt-3 text-lg text-slate-600">This guide shows how to find one, what to ask before you sell, how the weighing should work, and when a second offer is worth your time. This is an informational guide only: RaddiGo does not book pickups, does not list phone numbers, and does not recommend specific buyers.</p>
                 <RateCheckedStamp />
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Start with your own street</h2>
-                <p className="mt-3 text-slate-600">
-                    Before you search anywhere else, ask the people closest to you. Your neighbours, your
-                    building&apos;s caretaker, or the shopkeeper at the corner shop will usually know the kabari who
-                    works your area. Many kabaris pass through the same streets on a regular round, calling out as they
-                    go. One recommendation from a neighbour who has sold to the same person more than once is worth
-                    more than any listing. It tells you the buyer shows up, pays on the spot, and does not argue about
-                    the scale.
-                </p>
-                <p className="mt-3 text-slate-600">
-                    If no one nearby can point you to a buyer, look for the signs of a working trade instead. A small
-                    shop with sorted piles outside, a cart loaded with newspaper bundles, a yard with stacked iron.
-                    These are buyers who trade every day. Walk in during the daytime, with your scrap already sorted,
-                    and ask for the rate per kilogram before anything is weighed.
-                </p>
+                <p className="mt-3 text-slate-600">Before you search anywhere else, ask the people closest to you. Your neighbours, your building&apos;s caretaker, or the shopkeeper at the corner shop will usually know the kabari who works your area. Many kabaris pass through the same streets on a regular round, calling out as they go.</p>
+                <p className="mt-3 text-slate-600">One recommendation from a neighbour who has sold to the same person more than once is worth more than any listing. It tells you the buyer shows up, pays on the spot, and does not argue about the scale.</p>
+                <p className="mt-3 text-slate-600">If no one nearby can point you to a buyer, look for the signs of a working trade instead. A small shop with sorted piles outside, a cart loaded with newspaper bundles, a yard with stacked iron.</p>
+                <p className="mt-3 text-slate-600">These are buyers who trade every day. Walk in during the daytime, with your scrap already sorted, and ask for the rate per kilogram before anything is weighed.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">One trip, three offers: the mandi option</h2>
                 <p className="mt-3 text-slate-600">
@@ -43,19 +27,15 @@ const RaddiWalaNearMe: React.FC = () => {
                     matters because it lets you compare two or three offers in a single trip, without chasing buyers
                     around the city.
                 </p>
-                <p className="mt-3 text-slate-600">
-                    Go in the daytime. Take your scrap sorted by material, in separate bags. Check the current rates
-                    on this site before you leave, and write them on a piece of paper to carry with you. A mandi
-                    buyer may prefer larger, sorted loads, so this trip suits a bigger pile better than a single bag
-                    of newspaper. For a small load, the mohalla kabari is usually the simpler choice.
-                </p>
+                <p className="mt-3 text-slate-600">Go in the daytime. Take your scrap sorted by material, in separate bags. Check the current rates on this site before you leave, and write them on a piece of paper to carry with you.</p>
+                <p className="mt-3 text-slate-600">A mandi buyer may prefer larger, sorted loads, so this trip suits a bigger pile better than a single bag of newspaper. For a small load, the mohalla kabari is usually the simpler choice.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Five questions to ask before anything is weighed</h2>
                 <p className="mt-3 text-slate-600">
                     Ask these before the scale comes out, not after. A fair buyer answers all five without hesitation.
                 </p>
                 <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-600">
-                    <li><strong>What is the rate per kilogram for each material?</strong> Newspaper is Rs 80 per kg, plastic Rs 40, iron Rs 110, copper Rs 1800, cardboard Rs 30 and electronics Rs 200. If a buyer quotes one rate for everything, ask for a breakdown by material. A single blended rate almost always favours the buyer.</li>
+                    <li><strong>What is the rate per kilogram for each material?</strong> Newspaper is Rs 80 per kg, plastic Rs 40 per kg, iron Rs 110 per kg, copper Rs 1800 per kg, cardboard Rs 30 per kg and electronics Rs 200 per kg. If a buyer quotes one rate for everything, ask for a breakdown by material. A single blended rate almost always favours the buyer.</li>
                     <li><strong>Will the scrap be weighed in front of me?</strong> The answer should be yes, on a scale you can see. If the weighing happens out of sight, walk away.</li>
                     <li><strong>Is there a katt, a deduction?</strong> Some buyers deduct for wet or mixed material, or for the weight of a sack. That must be stated before you agree, not after the weighing.</li>
                     <li><strong>Is this rate for separated material or a mixed pile?</strong> Separated material always pays better. A mixed pile is valued at the lowest rate in it, so sort first and ask the question second.</li>
@@ -63,19 +43,10 @@ const RaddiWalaNearMe: React.FC = () => {
                 </ul>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Watch the scale, do the maths yourself</h2>
-                <p className="mt-3 text-slate-600">
-                    Weigh your scrap at home first if you can. A bathroom scale works for small loads. Counting
-                    newspaper bundles works for paper. Knowing your own number before the buyer weighs means you can
-                    spot a scale that reads low. Then watch the scale while the buyer weighs, and ask for each
-                    material&apos;s weight separately. Copper on its own. Iron on its own. Paper on its own.
-                </p>
-                <p className="mt-3 text-slate-600">
-                    Work out the total yourself before you agree: weight times rate, material by material.
-                    Twenty-five kilograms of newspaper at Rs 80 per kg is Rs 2,000. Three kilograms of copper at
-                    Rs 1800 per kg is Rs 5,400. If the buyer&apos;s total does not match yours, ask them to show
-                    the working. A fair buyer will not mind. A buyer who will not show the working is telling you
-                    something.
-                </p>
+                <p className="mt-3 text-slate-600">Weigh your scrap at home first if you can. A bathroom scale works for small loads. Counting newspaper bundles works for paper. Knowing your own number before the buyer weighs means you can spot a scale that reads low.</p>
+                <p className="mt-3 text-slate-600">Then watch the scale while the buyer weighs, and ask for each material&apos;s weight separately. Copper on its own. Iron on its own. Paper on its own.</p>
+                <p className="mt-3 text-slate-600">Work out the total yourself before you agree: weight times rate, material by material. Fifteen kilograms of newspaper at Rs 80 per kg is Rs 1,200. Two kilograms of copper at Rs 1800 per kg is Rs 3,600.</p>
+                <p className="mt-3 text-slate-600">If the buyer&apos;s total does not match yours, ask them to show the working. A fair buyer will not mind. A buyer who will not show the working is telling you something.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">When a second offer is worth it</h2>
                 <p className="mt-3 text-slate-600">
@@ -91,22 +62,12 @@ const RaddiWalaNearMe: React.FC = () => {
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Sort before you call anyone</h2>
-                <p className="mt-3 text-slate-600">
-                    Copper, iron, paper, plastic, cardboard and electronics each have their own rate, so keep each in
-                    its own pile. Batteries and broken screens stay apart from general scrap. Batteries are
-                    hazardous and screens are sharp. Wet material stays apart from dry. Wet paper and cardboard are
-                    valued lower, and a wet pile mixed into a dry one drags the whole pile down. Sorting takes a few
-                    minutes and is the easiest money in scrap selling. The same pile, sorted, is worth more than the
-                    same pile, mixed.
-                </p>
+                <p className="mt-3 text-slate-600">Copper, iron, paper, plastic, cardboard and electronics each have their own rate, so keep each in its own pile. Batteries and broken screens stay apart from general scrap. Batteries are hazardous and screens are sharp. Wet material stays apart from dry.</p>
+                <p className="mt-3 text-slate-600">Wet paper and cardboard are valued lower, and a wet pile mixed into a dry one drags the whole pile down. Sorting takes a few minutes and is the easiest money in scrap selling. The same pile, sorted, is worth more than the same pile, mixed.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Check the rates before you sell</h2>
-                <p className="mt-3 text-slate-600">
-                    Rates move with the market, so check the current rates before every sale. The same pile can be
-                    worth a different amount from one month to the next. The rates on this site were last checked on
-                    24 Nov 2026, and the full history is kept on the rate history page. If a buyer quotes a rate far
-                    below the published one for clean, separated material, that is your signal to get a second offer.
-                </p>
+                <p className="mt-3 text-slate-600">Rates move with the market, so check the current rates before every sale. The same pile can be worth a different amount from one month to the next.</p>
+                <p className="mt-3 text-slate-600">The rates on this site were last checked on 24 Nov 2026, and the full history is kept on the rate history page. If a buyer quotes a rate far below the published one for clean, separated material, that is your signal to get a second offer.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Frequently asked questions</h2>
                 <p className="mt-3 text-slate-600">
@@ -119,8 +80,8 @@ const RaddiWalaNearMe: React.FC = () => {
                     a mohalla kabari, while a mandi buyer may prefer larger, sorted loads.
                 </p>
                 <p className="mt-3 text-slate-600">
-                    <strong>Can I use the Lahore rates in another city?</strong> Only as a rough guide. Prices vary
-                    by place as well as by material, so confirm the rate with a buyer in your own city before you sell.
+                    <strong>Can I use the Lahore rates in another city?</strong> Only as a rough guide. A buyer in your
+                    own city may pay a different rate, so confirm it locally before you sell.
                 </p>
                 <p className="mt-3 text-slate-600">
                     <strong>Does RaddiGo send a kabari to my home?</strong> No. RaddiGo is an informational site. It

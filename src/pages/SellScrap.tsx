@@ -3,10 +3,9 @@ import { NavLink } from 'react-router-dom'
 import Navbar from '../components/layout/Navbar'
 import Footer from '../components/layout/Footer'
 import RateCheckedStamp from '../components/RateCheckedStamp'
-import LastUpdated from '../components/LastUpdated'
 
 const materials = [
-    { name: 'Kagaz aur akhbar', rate: 'Rs. 80/kg', tip: 'Sookha rakhein, bandh kar dein, aur geele kagaz ko hamesha alag rakhein. Geela kagaz aadhi qeemat bhi nahi deta.' },
+    { name: 'Kagaz aur akhbar', rate: 'Rs. 80/kg', tip: 'Sookha rakhein, bandh kar dein, aur geele kagaz ko hamesha alag rakhein. Geela kagaz ki qeemat sookhe kagaz se kam hoti hai.' },
     { name: 'Cardboard', rate: 'Rs. 30/kg', tip: 'Dabbe chapte karke dein. Geela cardboard ki qeemat kam hoti hai, is liye usay sookha rakhein.' },
     { name: 'Plastic', rate: 'Rs. 40/kg', tip: 'Botalen alag, patli thelian alag. Saaf plastic ki qeemat mili-juli gandi plastic se behtar milti hai.' },
     { name: 'Loha', rate: 'Rs. 110/kg', tip: 'Tamba se alag rakhein. Lohe mein mila hua tamba aap ka nuqsan hai, buyer ka faida.' },
@@ -20,13 +19,8 @@ const SellScrap: React.FC = () => {
             <Navbar />
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Ghar se raddi bechne ki rehnumai</h1>
-                <p className="mt-4 text-lg text-slate-600">
-                    Ghar ki raddi bechne ka asal usool aik hi hai: rate pehle maloom karein, phir sort karein, phir
-                    apna hisab khud karein, aur phir buyer se baat karein. Jo seller apna hisab pehle se jaanta hai,
-                    usay kam rate par bechna mushkil hota hai. Is page par materials, rates aur aik poora playbook
-                    hai, taake aap pehli dafa bhi bech rahe hon to aap ko pata ho ke kya karna hai. Yeh website
-                    booking ya pickup nahi karti; yeh maloomat sirf aap ki madad ke liye hai.
-                </p>
+                <p className="mt-4 text-lg text-slate-600">Ghar ki raddi bechne ka asal usool aik hi hai: rate pehle maloom karein, phir sort karein, phir apna hisab khud karein, aur phir buyer se baat karein. Jo seller apna hisab pehle se jaanta hai, usay kam rate par bechna mushkil hota hai.</p>
+                <p className="mt-3 text-lg text-slate-600">Is page par materials, rates aur aik poora playbook hai, taake aap pehli dafa bhi bech rahe hon to aap ko pata ho ke kya karna hai. Yeh website booking ya pickup nahi karti; yeh maloomat sirf aap ki madad ke liye hai.</p>
                 <RateCheckedStamp />
 
                 <div className="mt-10 grid gap-6 sm:grid-cols-2">
@@ -47,13 +41,8 @@ const SellScrap: React.FC = () => {
                 </ol>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Seller ka playbook: offer kaise parakhein</h2>
-                <p className="mt-3 text-slate-600">
-                    Achi offer ki pehchan teen cheezon se hoti hai. Pehli, har material ka alag rate bataya gaya ho,
-                    aik mila-jula rate nahi. Dusri, har material ka wazan alag alag tola gaya ho, aur wazan aap ne
-                    khud dekha ho. Teesri, kul raqam ka hisab saaf ho, jo aap ke apne hisab se milta ho. Agar in
-                    teeno mein se koi aik cheez missing ho to ruk jayein aur pooch lein. Jaldi mein faisla karna
-                    aksar nuqsan deta hai.
-                </p>
+                <p className="mt-3 text-slate-600">Achi offer ki pehchan teen cheezon se hoti hai. Pehli, har material ka alag rate bataya gaya ho, aik mila-jula rate nahi. Dusri, har material ka wazan alag alag tola gaya ho, aur wazan aap ne khud dekha ho.</p>
+                <p className="mt-3 text-slate-600">Teesri, kul raqam ka hisab saaf ho, jo aap ke apne hisab se milta ho. Agar in teeno mein se koi aik cheez missing ho to ruk jayein aur pooch lein. Jaldi mein faisla karna aksar nuqsan deta hai.</p>
                 <p className="mt-3 text-slate-600">
                     Aur aik baat yaad rakhein: buyer ka pehla rate aakhri rate nahi hota. Agar aap ke paas sorted,
                     sookha aur saaf material hai to aap ki position mazboot hai. Dusre buyer ka rate poochna aap ka
@@ -61,24 +50,12 @@ const SellScrap: React.FC = () => {
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Ghar mein raddi jama karne ki aadat</h2>
-                <p className="mt-3 text-slate-600">
-                    Raddi bechna asaan ho jata hai agar ghar mein usay jama karne ki halki si aadat ban jaye. Har
-                    material ke liye alag jagah ya bori rakhein — ek kagaz aur akhbar ke liye, ek plastic ke liye,
-                    aur ek cardboard ke liye. Hafte mein ek dafa in ko sort kar lein aur geeli ya gandi cheezon ko
-                    alag kar dein. Loha aur electronics ko aam waste se door rakhein. Jab dher theek miqdar mein ho
-                    jaye to rate dekh kar bech dein. Is tarah ghar saaf rehta hai aur har material ki qeemat bhi
-                    saaf samajh aati hai.
-                </p>
+                <p className="mt-3 text-slate-600">Raddi bechna asaan ho jata hai agar ghar mein usay jama karne ki halki si aadat ban jaye. Har material ke liye alag jagah ya bori rakhein — ek kagaz aur akhbar ke liye, ek plastic ke liye, aur ek cardboard ke liye.</p>
+                <p className="mt-3 text-slate-600">Hafte mein ek dafa in ko sort kar lein aur geeli ya gandi cheezon ko alag kar dein. Loha aur electronics ko aam waste se door rakhein. Jab dher theek miqdar mein ho jaye to rate dekh kar bech dein. Is tarah ghar saaf rehta hai aur har material ki qeemat bhi saaf samajh aati hai.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Wazan aur hisab kaise karein</h2>
-                <p className="mt-3 text-slate-600">
-                    Kul raqam ka hisab simple hai: har material ka wazan us ke per-kg rate se zarb dein, phir sab ko
-                    jama karein. Masalan, 12 kg akhbar Rs. 80/kg ke hisab se Rs. 960 bante hain, aur 6 kg plastic
-                    Rs. 40/kg ke hisab se Rs. 240 — dono mila kar Rs. 1,200. Yeh sirf misaal hai; asal offer material
-                    ki condition aur miqdar par depend karti hai. Har material ka wazan alag alag karwayein, taake
-                    hisab saaf ho. Rate aur wazan dono confirm karein, phir buyer ki offer se apna hisab mila kar
-                    dekhein — agar farq zyada ho to wajah poochein.
-                </p>
+                <p className="mt-3 text-slate-600">Kul raqam ka hisab simple hai: har material ka wazan us ke per-kg rate se zarb dein, phir sab ko jama karein. Masalan, 12 kg akhbar Rs. 80/kg ke hisab se Rs. 960 bante hain, aur 6 kg plastic Rs. 40/kg ke hisab se Rs. 240 — dono mila kar Rs. 1,200.</p>
+                <p className="mt-3 text-slate-600">Yeh sirf misaal hai; asal offer material ki condition aur miqdar par depend karti hai. Har material ka wazan alag alag karwayein, taake hisab saaf ho. Rate aur wazan dono confirm karein, phir buyer ki offer se apna hisab mila kar dekhein — agar farq zyada ho to wajah poochein.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Buyer se kya poochein — checklist</h2>
                 <p className="mt-3 text-slate-600">
@@ -124,15 +101,10 @@ const SellScrap: React.FC = () => {
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Ghar mein safety ka khayal rakhein</h2>
-                <p className="mt-3 text-slate-600">
-                    Ghar mein raddi sort karte waqt safety ka khayal rakhein. Bache sirf saaf kagaz aur cardboard
-                    sort karne mein madad karein — tez dhaar wala loha, toota sheesha, battery aur purane electronics
-                    se unhein door rakhein. Dastane pehnein jab loha ya tooti cheezein uthayein, aur kaam ke baad
-                    haath dho lein. Raddi ko sookhi aur hawa-daar jagah par rakhein, aur bhari cheezein neeche rakhein
-                    taake girne ka khatra na ho. Battery ko kabhi kholne ya jalane ki koshish na karein.
-                </p>
+                <p className="mt-3 text-slate-600">Ghar mein raddi sort karte waqt safety ka khayal rakhein. Bache sirf saaf kagaz aur cardboard sort karne mein madad karein — tez dhaar wala loha, toota sheesha, battery aur purane electronics se unhein door rakhein.</p>
+                <p className="mt-3 text-slate-600">Dastane pehnein jab loha ya tooti cheezein uthayein, aur kaam ke baad haath dho lein. Raddi ko sookhi aur hawa-daar jagah par rakhein, aur bhari cheezein neeche rakhein taake girne ka khatra na ho. Battery ko kabhi kholne ya jalane ki koshish na karein.</p>
 
-                <LastUpdated />
+                <p className="mt-10 text-sm text-slate-500">Last updated: 26 Nov 2026</p>
 
                 <div className="mt-10 flex flex-wrap gap-4">
                     <NavLink

@@ -13,9 +13,10 @@ const CopperRate: React.FC = () => {
                 <p className="mt-4 text-lg text-slate-600">
                     Copper is the most valuable scrap in a Lahore home. The household rate is{' '}
                     <strong>Rs 1800 per kg</strong>. That is Rs 72,000 for one maund (40 kg). Clean wire pays
-                    best. Mixed, dirty copper pays less. This page shows how buyers grade copper, where it hides
-                    at home, and how to strip and sort it before you sell. Rates are indicative: always confirm
-                    the rate and the weight with your buyer before selling.
+                    best. Mixed, dirty copper pays less.</p>
+                <p className="mt-3 text-lg text-slate-600">This page shows how buyers grade copper, where it hides
+                    at home, and how to strip and sort it before you sell. The rate is a guide for clean, separated
+                    copper — check it with your buyer, and the weight too, before you agree to sell.
                 </p>
                 <RateCheckedStamp />
 
@@ -47,22 +48,15 @@ const CopperRate: React.FC = () => {
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">The grade ladder: Millberry down to mixed</h2>
                 <p className="mt-3 text-slate-600">
                     Buyers do not pay one price for all copper. They grade it. Clean, bare, bright wire is the
-                    top grade. Dealers call it Millberry. In the wholesale mandi trade it changes hands at roughly
-                    Rs 2600–2800 per kg.
+                    top grade. Dealers call it Millberry. In the wholesale mandi trade, clean bare wire fetches the
+                    highest price of any copper grade.
                 </p>
                 <p className="mt-3 text-slate-600">
                     Mixed copper trades lower. That means wire with insulation still on, copper mixed with solder,
-                    and pipe offcuts. In the mandi it trades at roughly Rs 2350–2530 per kg.
+                    and pipe offcuts. It needs stripping and sorting first, so it is valued below clean bare wire.
                 </p>
-                <p className="mt-3 text-slate-600">
-                    The household rate of Rs 1800 per kg is what a home seller is usually offered for separated
-                    copper in small amounts. The gap is not a mistake. A buyer who collects small loads pays for
-                    transport, sorting, stripping and storage, then sells onward in bulk. Your number is the
-                    household rate. The mandi ranges are shown so you can see where your copper sits in the chain.
-                    A clean, stripped load is worth more than a tangled, mixed one. And a buyer who offers far
-                    below Rs 1800 for clean copper is worth questioning. A second offer costs nothing but a little
-                    time.
-                </p>
+                <p className="mt-3 text-slate-600">The household rate of Rs 1800 per kg is what a home seller is usually offered for separated copper in small amounts. The gap is not a mistake. A buyer who collects small loads pays for transport, sorting, stripping and storage, then sells onward in bulk. Your number is the household rate.</p>
+                <p className="mt-3 text-slate-600">The mandi ranges are shown so you can see where your copper sits in the chain. A clean, stripped load is worth more than a tangled, mixed one. And a buyer who offers far below Rs 1800 for clean copper is worth questioning. A second offer costs nothing but a little time.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Where copper hides in your home</h2>
                 <p className="mt-3 text-slate-600">
@@ -91,22 +85,12 @@ const CopperRate: React.FC = () => {
                     Never burn the plastic (PVC) insulation off. The smoke is toxic. Burnt copper also loses
                     purity, so a buyer will pay less for it, not more.
                 </p>
-                <p className="mt-3 text-slate-600">
-                    Separate copper from iron, steel and brass before weighing. Mixed piles are valued at the
-                    lowest rate in the pile. Keep copper dry. It does not rust like iron, but damp, dirty copper
-                    is harder to grade. Weigh your copper on your own scale first if you can, so you know the
-                    number before the buyer weighs it. Keep the pieces together in one bag or box. Small, clean,
-                    separated loads are the easiest for a buyer to value fairly.
-                </p>
+                <p className="mt-3 text-slate-600">Separate copper from iron, steel and brass before weighing. Mixed piles are valued at the lowest rate in the pile. Keep copper dry. It does not rust like iron, but damp, dirty copper is harder to grade.</p>
+                <p className="mt-3 text-slate-600">Weigh your copper on your own scale first if you can, so you know the number before the buyer weighs it. Keep the pieces together in one bag or box. Small, clean, separated loads are the easiest for a buyer to value fairly.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">What a small bag is worth</h2>
-                <p className="mt-3 text-slate-600">
-                    Three kilograms of household copper at Rs 1800 per kg comes to Rs 5,400. Half a kilogram, the
-                    wire from a couple of old extension leads and a broken charger, comes to Rs 900. One maund
-                    (40 kg) comes to Rs 72,000. These are examples worked out from the published rate. A buyer may
-                    adjust the offer for the condition of the copper or the size of the load. Work out your own
-                    total first and compare it with the offer you are given.
-                </p>
+                <p className="mt-3 text-slate-600">Three kilograms of household copper at Rs 1800 per kg comes to Rs 5,400. Half a kilogram, the wire from a couple of old extension leads and a broken charger, comes to Rs 900.</p>
+                <p className="mt-3 text-slate-600">These are examples worked out from the published rate. A buyer may adjust the offer for the condition of the copper or the size of the load. Do the maths yourself first, then see how the buyer&apos;s offer compares.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Frequently asked questions</h2>
                 <p className="mt-3 text-slate-600">

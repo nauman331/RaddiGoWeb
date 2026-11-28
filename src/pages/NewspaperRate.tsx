@@ -10,15 +10,8 @@ const NewspaperRate: React.FC = () => {
             <Navbar />
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Newspaper (akhbar) raddi rate in Lahore today</h1>
-                <p className="mt-4 text-lg text-slate-600">
-                    Old newspaper is the scrap almost every Lahore home produces. A daily paper, a few magazines,
-                    old notebooks. The household rate is <strong>Rs 80 per kg</strong> for clean, dry, bundled
-                    newspaper. One maund (40 kg) comes to Rs 3,200. People search for this rate more than almost
-                    any other: &ldquo;paper raddi rate today&rdquo; and &ldquo;old newspaper rate per kg near
-                    me&rdquo;. This page explains what counts as newspaper, why dry paper pays more, and how to
-                    bundle it. Rates are indicative: always confirm the rate and the weight with your buyer before
-                    selling.
-                </p>
+                <p className="mt-4 text-lg text-slate-600">Old newspaper is the scrap almost every Lahore home produces. A daily paper, a few magazines, old notebooks. The household rate is <strong>Rs 80 per kg</strong> for clean, dry, bundled newspaper. One maund (40 kg) comes to Rs 3,200.</p>
+                <p className="mt-3 text-lg text-slate-600">People search for this rate more than almost any other: &ldquo;paper raddi rate today&rdquo; and &ldquo;old newspaper rate per kg near me&rdquo;. This page explains what counts as newspaper, why dry paper pays more, and how to bundle it. The rate is a guide for clean, dry newspaper — confirm it with your buyer, and the weight too, before selling.</p>
                 <RateCheckedStamp />
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Newspaper rate in Lahore</h2>
@@ -46,11 +39,10 @@ const NewspaperRate: React.FC = () => {
                     </table>
                 </div>
                 <p className="mt-3 text-slate-600">
-                    Clean, sorted old newspaper, the grade dealers call ONP, trades in the mandi at roughly
-                    Rs 70–90 per kg. The household rate of Rs 80 sits inside that range. That is a good sign. A
-                    home seller who keeps newspaper clean, dry and bundled is already close to the market rate.
-                    Wet, mixed or dirty paper trades lower. Condition matters more for paper than for almost any
-                    other scrap.
+                    Clean, sorted old newspaper is the grade dealers call ONP, and it is the grade the published
+                    household rate of Rs 80 per kg is for. A home seller who keeps newspaper clean, dry and bundled
+                    is already offering the market grade. Wet, mixed or dirty paper trades lower. Condition matters
+                    more for paper than for almost any other scrap.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Dry paper pays. Wet paper does not.</h2>
@@ -100,9 +92,9 @@ const NewspaperRate: React.FC = () => {
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">A month of papers, worked out</h2>
                 <p className="mt-3 text-slate-600">
                     Twenty-five kilograms of old newspaper at Rs 80 per kg comes to Rs 2,000. Ten kilograms comes
-                    to Rs 800. One maund (40 kg) comes to Rs 3,200. These are examples worked out from the
-                    published rate. A buyer may adjust the offer for the condition of the paper or the size of the
-                    load. Work out your own total first and compare it with the offer you are given.
+                    to Rs 800. These are examples worked out from the published rate. A buyer may adjust the offer for
+                    the condition of the paper or the size of the load. Work out the total yourself first and check the
+                    offer against it.
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Frequently asked questions</h2>
@@ -113,8 +105,7 @@ const NewspaperRate: React.FC = () => {
                 </p>
                 <p className="mt-3 text-slate-600">
                     <strong>How often do newspaper rates change?</strong> Rates move with the market, so they can
-                    change over time. Check this page again before you sell, and confirm the rate with your buyer on
-                    the day.
+                    change over time. Look at the current rate on this page before you sell, and ask your buyer to confirm it on the day.
                 </p>
                 <p className="mt-3 text-slate-600">
                     <strong>Do old books count as newspaper?</strong> Usually they are valued with paper, but ask
@@ -122,8 +113,8 @@ const NewspaperRate: React.FC = () => {
                     paper.
                 </p>
                 <p className="mt-3 text-slate-600">
-                    <strong>Can I use the Lahore rate in another city?</strong> Only as a rough guide. Prices vary by
-                    place as well as by material, so confirm the rate with a buyer in your own city before you sell.
+                    <strong>Can I use the Lahore rate in another city?</strong> Only as a rough guide. Rates differ from
+                    city to city, so ask a buyer in your own city what they pay before you sell.
                 </p>
 
                 <div className="mt-10 flex flex-wrap gap-4">

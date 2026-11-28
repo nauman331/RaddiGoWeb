@@ -38,42 +38,20 @@ const Coverage: React.FC = () => {
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">How to use Lahore rates outside Lahore</h2>
-                <p className="mt-3 text-slate-600">
-                    Outside Lahore, the rates here are still useful — as a rough guide, nothing more. Scrap prices
-                    change from city to city. Transport costs differ. Local demand for recycled material differs. The
-                    number of buyers differs. A rate that holds in Lahore may be higher or lower somewhere else. The
-                    safe way is to use the Lahore rate to get a rough idea of what your material is worth, then ask
-                    two or three buyers in your own city and compare. The sorting advice on this site works the same
-                    everywhere: keep paper dry, separate the materials, weigh each one on its own.
-                </p>
+                <p className="mt-3 text-slate-600">Outside Lahore, the rates here are still useful — as a rough guide, nothing more. Scrap prices change from city to city. Transport costs differ. Local demand for recycled material differs. The number of buyers differs. A rate that holds in Lahore may be higher or lower somewhere else.</p>
+                <p className="mt-3 text-slate-600">The safe way is to use the Lahore rate to get a rough idea of what your material is worth, then ask two or three buyers in your own city and compare. The sorting advice on this site works the same everywhere: keep paper dry, separate the materials, weigh each one on its own.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">What coverage means on this site</h2>
-                <p className="mt-3 text-slate-600">
-                    RaddiGo runs no pickup service anywhere, so coverage is not a service area. It is the list of
-                    cities the rates and guides are written for. Lahore is the focus, because that is where the
-                    published rates come from. Other cities are listed without a rate, so that nobody mistakes a
-                    Lahore rate for a local price. If your city is not listed at all, the same rule applies. Use the
-                    Lahore rates only as a rough guide.
-                </p>
+                <p className="mt-3 text-slate-600">RaddiGo runs no pickup service anywhere, so coverage is not a service area. It is the list of cities the rates and guides are written for. Lahore is the focus, because that is where the published rates come from.</p>
+                <p className="mt-3 text-slate-600">Other cities are listed without a rate, so that nobody mistakes a Lahore rate for a local price. If your city is not listed at all, the same rule applies. Use the Lahore rates only as a rough guide.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Why rates differ from city to city</h2>
-                <p className="mt-3 text-slate-600">
-                    Three things usually move a local price. First, transport. Scrap has to travel to where it is
-                    reused, and longer trips cost more. Second, local demand. A city with more recycling activity may
-                    pay more for the same material. Third, quantity. Where a material is collected in larger amounts,
-                    handling it is simpler, and the price can show that. None of these stay fixed. That is why the
-                    same kilo of newspaper or iron can be worth a different amount in different cities — and why
-                    asking a local buyer matters more than any published guide.
-                </p>
+                <p className="mt-3 text-slate-600">Three things usually move a local price. First, transport. Scrap has to travel to where it is reused, and longer trips cost more. Second, local demand. A city with more recycling activity may pay more for the same material. Third, quantity.</p>
+                <p className="mt-3 text-slate-600">Where a material is collected in larger amounts, handling it is simpler, and the price can show that. None of these stay fixed. That is why the same kilo of newspaper or iron can be worth a different amount in different cities — and why asking a local buyer matters more than any published guide.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">If your city is not listed</h2>
-                <p className="mt-3 text-slate-600">
-                    Start with the Lahore rate for your material, and treat it as a starting point, not a promise. Ask
-                    more than one local buyer for their per-kg rate, and ask for each material separately. Weigh each
-                    material on its own. Keep paper and cardboard dry. Work out your total yourself before you agree
-                    to anything. If the local offer is very different from the Lahore guide, ask why. The condition of
-                    the material, the quantity, or the local market may explain it.
-                </p>
+                <p className="mt-3 text-slate-600">Start with the Lahore rate for your material, and treat it as a starting point, not a promise. Ask more than one local buyer for their per-kg rate, and ask for each material separately. Weigh each material on its own.</p>
+                <p className="mt-3 text-slate-600">Keep paper and cardboard dry. Work out your total yourself before you agree to anything. If the local offer is very different from the Lahore guide, ask why. The condition of the material, the quantity, or the local market may explain it.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Frequently asked questions</h2>
                 <p className="mt-3 text-slate-600">

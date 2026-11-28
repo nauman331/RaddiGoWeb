@@ -3,7 +3,6 @@ import { NavLink } from 'react-router-dom'
 import Navbar from '../components/layout/Navbar'
 import Footer from '../components/layout/Footer'
 import CalculatorWidget from '../components/CalculatorWidget'
-import LastUpdated from '../components/LastUpdated'
 
 const Calculator: React.FC = () => {
     return (
@@ -39,6 +38,10 @@ const Calculator: React.FC = () => {
                     Rs. 200. Together that is Rs. 1,000. Try the same two numbers in the calculator above and you
                     will get the same answer.
                 </p>
+                <p className="mt-3 text-slate-600">
+                    One maund is 40 kg. If your buyer quotes per maund, switch the calculator to maunds: 1 maund
+                    of iron is Rs. 4,400 and 1 maund of copper is Rs. 72,000.
+                </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">How to use the total</h2>
                 <p className="mt-3 text-slate-600">
@@ -64,7 +67,7 @@ const Calculator: React.FC = () => {
                     agree to sell, and stand by the scale while the weighing happens.
                 </p>
 
-                <LastUpdated />
+                <p className="mt-10 text-sm text-slate-500">Last updated: 26 Nov 2026</p>
 
                 <div className="mt-10 flex flex-wrap gap-4">
                     <NavLink

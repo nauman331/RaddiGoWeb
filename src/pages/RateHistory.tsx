@@ -77,12 +77,8 @@ const RateHistory: React.FC = () => {
                 </div>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">How a check works</h2>
-                <p className="mt-3 text-slate-600">
-                    At a check, each of the six rates is confirmed one by one. If a rate has moved, the new rate is
-                    published on the live rates page, the old rate stays in this log next to the new one, and the
-                    change is noted on the updates page. If nothing has moved, the log records “checked, no change”
-                    with the date. The date on an entry is always the date the check actually happened.
-                </p>
+                <p className="mt-3 text-slate-600">At a check, each of the six rates is confirmed one by one. If a rate has moved, the new rate is published on the live rates page, the old rate stays in this log next to the new one, and the change is noted on the updates page.</p>
+                <p className="mt-3 text-slate-600">If nothing has moved, the log records “checked, no change” with the date. The date on an entry is always the date the check actually happened.</p>
 
                 <div className="mt-10 flex flex-wrap gap-4">
                     <NavLink

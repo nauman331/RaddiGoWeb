@@ -10,16 +10,9 @@ const ElectronicsRate: React.FC = () => {
             <Navbar />
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Electronics &amp; e-waste scrap rate in Lahore</h1>
-                <p className="mt-4 text-lg text-slate-600">
-                    Old phones, laptops, chargers and broken appliances are e-waste. They are worth more than
-                    most people expect, because they contain copper wiring, circuit boards and other metals. The
-                    published household rate is <strong>Rs 200 per kg</strong> for electronics scrap. One maund
-                    (40 kg) comes to Rs 8,000. But two things matter more than the price. Wipe your data before
-                    you sell. And keep batteries separate. This page explains what is worth more inside a device,
-                    how to separate batteries and screens safely, and the one step you must take before selling
-                    any device that held your data. Rates are indicative: always confirm the rate and the weight
-                    with your buyer before selling.
-                </p>
+                <p className="mt-4 text-lg text-slate-600">Old phones, laptops, chargers and broken appliances are e-waste. They are worth more than most people expect, because they contain copper wiring, circuit boards and other metals. The published household rate is <strong>Rs 200 per kg</strong> for electronics scrap. One maund (40 kg) comes to Rs 8,000. But two things matter more than the price.</p>
+                <p className="mt-3 text-lg text-slate-600">Wipe your data before you sell. And keep batteries separate. This page explains what is worth more inside a device, how to separate batteries and screens safely, and the one step you must take before selling any device that held your data.</p>
+                <p className="mt-3 text-slate-600">The rate is a guide for mixed electronics — confirm it with your buyer, and the weight too, before you agree to sell.</p>
                 <RateCheckedStamp />
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Electronics rate in Lahore</h2>
@@ -112,13 +105,8 @@ const ElectronicsRate: React.FC = () => {
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Five kilos of old devices, worked out</h2>
-                <p className="mt-3 text-slate-600">
-                    Five kilograms of electronics scrap at Rs 200 per kg comes to Rs 1,000. Ten kilograms comes to
-                    Rs 2,000. One maund (40 kg) comes to Rs 8,000. These are examples worked out from the published
-                    rate. A buyer may adjust the offer for the type and condition of the items, and working or
-                    repairable devices may be worth more than the scrap rate. Work out your own total first and
-                    compare it with the offer you are given.
-                </p>
+                <p className="mt-3 text-slate-600">Five kilograms of electronics scrap at Rs 200 per kg comes to Rs 1,000. Ten kilograms comes to Rs 2,000. These are examples worked out from the published rate.</p>
+                <p className="mt-3 text-slate-600">A buyer may adjust the offer for the type and condition of the items, and working or repairable devices may be worth more than the scrap rate. Work out your own total first, then see whether the offer matches it.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Frequently asked questions</h2>
                 <p className="mt-3 text-slate-600">

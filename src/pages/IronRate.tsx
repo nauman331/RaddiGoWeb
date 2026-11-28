@@ -10,13 +10,8 @@ const IronRate: React.FC = () => {
             <Navbar />
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Iron (loha) scrap rate in Lahore today</h1>
-                <p className="mt-4 text-lg text-slate-600">
-                    Iron is heavy, and that is good news. A gate, a grill and a bed frame add up fast. The
-                    published household rate is <strong>Rs 110 per kg</strong>. One maund (40 kg) comes to
-                    Rs 4,400. This page covers where iron hides at home, how buyers grade it, what rust and mixing
-                    do to the offer, and how to prepare it before weighing. Rates are indicative: always confirm
-                    the rate and the weight with your buyer before selling.
-                </p>
+                <p className="mt-4 text-lg text-slate-600">Iron is heavy, and that is good news. A gate, a grill and a bed frame add up fast. The published household rate is <strong>Rs 110 per kg</strong>. One maund (40 kg) comes to Rs 4,400.</p>
+                <p className="mt-3 text-lg text-slate-600">This page covers where iron hides at home, how buyers grade it, what rust and mixing do to the offer, and how to prepare it before weighing. Treat the rate as a guide: ask your buyer to confirm both the rate and the weight before you sell.</p>
                 <RateCheckedStamp />
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Iron rate in Lahore</h2>
@@ -61,33 +56,21 @@ const IronRate: React.FC = () => {
                 <p className="mt-3 text-slate-600">
                     Buyers grade iron by type and condition. The main bulk grade is HMS, heavy melting steel. It
                     is the thick, solid iron that goes back into furnaces. In the wholesale mandi trade around
-                    Misri Shah and Badami Bagh, HMS grades change hands at roughly Rs 172–192 per kg.
+                    Misri Shah and Badami Bagh, HMS is the bulk grade that mills buy by the truckload.
                 </p>
                 <p className="mt-3 text-slate-600">
                     The household rate of Rs 110 per kg is what a home seller is usually offered for separated
-                    iron in small quantities. The buyer pays for collection, transport and sorting, then sells
-                    onward in bulk.
+                    iron in small quantities. The buyer covers collection, transport and sorting, then sells the iron on in bulk.
                 </p>
-                <p className="mt-3 text-slate-600">
-                    Rebar (saria), the steel bars left over from construction, is usually graded with structural
-                    iron. Clean, straight offcuts are easier to value than bent, concrete-covered pieces.
-                    Structural iron covers angles, channels, girders and frames. Cast iron, from old machinery
-                    parts and heavy fittings, is denser and heavier, and a buyer may grade it on its own.
-                    Stainless steel is a different metal again. It does not rust like ordinary iron, and it is
-                    valued separately. Keep it apart and ask your buyer which rate applies.
-                </p>
+                <p className="mt-3 text-slate-600">Rebar (saria), the steel bars left over from construction, is usually graded with structural iron. Clean, straight offcuts are easier to value than bent, concrete-covered pieces. Structural iron covers angles, channels, girders and frames.</p>
+                <p className="mt-3 text-slate-600">Cast iron, from old machinery parts and heavy fittings, is denser and heavier, and a buyer may grade it on its own. Stainless steel is a different metal again. It does not rust like ordinary iron, and it is valued separately. Keep it apart and ask your buyer which rate applies.</p>
                 <p className="mt-3 text-slate-600">
                     Light surface rust is normal on old iron and is usually accepted without much argument. Heavy
                     corrosion, flaking, pitting and metal eaten away, reduces the value, because less usable metal
                     is left. Iron left out in the rain keeps rusting, so storing it under cover protects its value.
                 </p>
-                <p className="mt-3 text-slate-600">
-                    Mixing is the bigger problem. A pile of iron mixed with wood, plastic, concrete or copper is
-                    valued at the lowest rate in the pile. Or the buyer deducts for the non-metal weight. This
-                    deduction is called katt. Remove wood and plastic attachments where you easily can. Keep
-                    copper, brass and aluminium out of the iron pile entirely. Those metals are worth far more on
-                    their own, and mixing them into iron gives the value away.
-                </p>
+                <p className="mt-3 text-slate-600">Mixing is the bigger problem. A pile of iron mixed with wood, plastic, concrete or copper is valued at the lowest rate in the pile. Or the buyer deducts for the non-metal weight. This deduction is called katt.</p>
+                <p className="mt-3 text-slate-600">Remove wood and plastic attachments where you easily can. Keep copper, brass and aluminium out of the iron pile entirely. Those metals are worth far more on their own, and mixing them into iron gives the value away.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Before the weighing</h2>
                 <p className="mt-3 text-slate-600">
@@ -105,13 +88,8 @@ const IronRate: React.FC = () => {
                 </p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">What an old gate is worth</h2>
-                <p className="mt-3 text-slate-600">
-                    Fifty kilograms of household iron at Rs 110 per kg comes to Rs 5,500. One maund (40 kg) comes
-                    to Rs 4,400. A larger load, an old gate and grills weighing 200 kg, comes to Rs 22,000. These
-                    are examples worked out from the published rate. A buyer may adjust the offer for the condition
-                    of the iron or the size of the load. Work out your own total first and compare it with the
-                    offer you are given.
-                </p>
+                <p className="mt-3 text-slate-600">Fifty kilograms of household iron at Rs 110 per kg comes to Rs 5,500. A larger load, an old gate and grills weighing 200 kg, comes to Rs 22,000. These are examples worked out from the published rate.</p>
+                <p className="mt-3 text-slate-600">A buyer may adjust the offer for the condition of the iron or the size of the load. Work out the total yourself first, so you can judge the offer against your own figure.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Frequently asked questions</h2>
                 <p className="mt-3 text-slate-600">

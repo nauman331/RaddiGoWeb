@@ -43,13 +43,14 @@ const desktopMenus = [
             { label: 'Materials explained', to: '/materials-recycling-explained', description: 'Paper, plastic and metal recycling' },
             { label: 'Rate history', to: '/rate-history', description: 'A public log of every rate check' },
             { label: 'Updates', to: '/updates', description: 'What changed on this site, and when' },
+            { label: 'Raddi wala near me', to: '/raddi-wala-near-me', description: 'Find a kabari near you in Lahore' },
         ],
     },
     {
         id: 'company',
         label: 'Company',
         items: [
-            { label: 'Contact', to: '/contact', description: 'Reach our team' },
+            { label: 'Contact', to: '/contact', description: 'Contact RaddiGo' },
             { label: 'Terms', to: '/terms', description: 'Terms for this informational site' },
             { label: 'Privacy', to: '/privacy', description: 'Data and privacy policy' },
             { label: 'Cookie Policy', to: '/cookie-policy', description: 'How this site uses cookies' },
@@ -57,27 +58,12 @@ const desktopMenus = [
     },
 ]
 
-const copy = {
-    en: {
-        sell: 'Sell scrap',
-        partner: 'Get started',
-        langToggle: 'اردو',
-    },
-    ur: {
-        sell: 'ردی بیچیں',
-        partner: 'شروع کریں',
-        langToggle: 'English',
-    },
-}
-
 const Navbar: React.FC = () => {
     const [scrolled, setScrolled] = useState(false)
     const [drawerOpen, setDrawerOpen] = useState(false)
     const [activeMenu, setActiveMenu] = useState<string | null>(null)
     const [openSections, setOpenSections] = useState<Record<string, boolean>>({})
-    const [lang, setLang] = useState<'en' | 'ur'>('en')
     const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
-    const t = copy[lang]
 
     useEffect(() => {
         const onScroll = () => setScrolled(window.scrollY > 8)
@@ -139,6 +125,8 @@ const Navbar: React.FC = () => {
                                         activeMenu === menu.id ? 'text-brand-green' : 'text-slate-600 hover:text-brand-dark'
                                     }`}
                                     aria-expanded={activeMenu === menu.id}
+                                    aria-haspopup="true"
+                                    onClick={() => (activeMenu === menu.id ? setActiveMenu(null) : openMenu(menu.id))}
                                 >
                                     {menu.label}
                                     <svg
@@ -183,24 +171,17 @@ const Navbar: React.FC = () => {
 
                     {/* Right cluster */}
                     <div className="flex items-center gap-2">
-                        <button
-                            onClick={() => setLang(lang === 'en' ? 'ur' : 'en')}
-                            className="hidden rounded-full px-3 py-2 text-sm font-semibold text-slate-500 transition hover:bg-slate-100 hover:text-brand-dark sm:inline-block"
-                        >
-                            {t.langToggle}
-                        </button>
-
                         <NavLink
                             to="/sell-scrap"
                             className="hidden rounded-full bg-brand-green px-4 py-2 text-sm font-semibold text-white transition hover:brightness-95 md:inline-block"
                         >
-                            {t.sell}
+                            Sell scrap
                         </NavLink>
                         <NavLink
                             to="/get-started"
                             className="hidden rounded-full border border-brand-dark px-4 py-2 text-sm font-semibold text-brand-dark transition hover:bg-brand-dark hover:text-white lg:inline-block"
                         >
-                            {t.partner}
+                            Get started
                         </NavLink>
 
                         <button
@@ -252,14 +233,14 @@ const Navbar: React.FC = () => {
                             onClick={() => setDrawerOpen(false)}
                             className="flex-1 rounded-full bg-brand-green px-4 py-2.5 text-center text-sm font-semibold text-white"
                         >
-                            {t.sell}
+                            Sell scrap
                         </NavLink>
                         <NavLink
                             to="/get-started"
                             onClick={() => setDrawerOpen(false)}
                             className="flex-1 rounded-full border border-brand-dark px-4 py-2.5 text-center text-sm font-semibold text-brand-dark"
                         >
-                            {t.partner}
+                            Get started
                         </NavLink>
                     </div>
 
@@ -307,12 +288,6 @@ const Navbar: React.FC = () => {
                             )
                         })}
 
-                        <button
-                            onClick={() => setLang(lang === 'en' ? 'ur' : 'en')}
-                            className="mt-2 rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-600"
-                        >
-                            {t.langToggle}
-                        </button>
                     </div>
 
                     <div className="border-t border-slate-100 px-5 py-4 text-center text-sm text-slate-500">

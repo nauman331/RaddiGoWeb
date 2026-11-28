@@ -110,13 +110,8 @@ const LiveRates: React.FC = () => {
                     newspaper at Rs. 80/kg comes to Rs. 2,000, and 8 kg of plastic at Rs. 40/kg comes to Rs. 320 —
                     Rs. 2,320 for the two together.
                 </p>
-                <p className="mt-3 text-slate-600">
-                    A smaller, higher-value load works the same way: 3 kg of copper at Rs. 1800/kg comes to
-                    Rs. 5,400, and 12 kg of iron at Rs. 110/kg comes to Rs. 1,320. These are examples only, worked
-                    out from the rates on this page. A buyer may adjust the offer for the condition of the material
-                    or the size of the load, so always work out your own total first and compare it with the offer
-                    you are given.
-                </p>
+                <p className="mt-3 text-slate-600">A smaller, higher-value load works the same way: 3 kg of copper at Rs. 1800/kg comes to Rs. 5,400, and 12 kg of iron at Rs. 110/kg comes to Rs. 1,320. These are examples only, worked out from the rates on this page.</p>
+                <p className="mt-3 text-slate-600">A buyer may adjust the offer for the condition of the material or the size of the load, so always work out your own total first and compare it with the offer you are given.</p>
 
                 <h2 className="mt-10 text-2xl font-bold text-brand-dark">Common mistakes when checking rates</h2>
                 <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-600">
