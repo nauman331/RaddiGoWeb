@@ -64,6 +64,29 @@ const Navbar: React.FC = () => {
     const [activeMenu, setActiveMenu] = useState<string | null>(null)
     const [openSections, setOpenSections] = useState<Record<string, boolean>>({})
     const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
+    const navRef = useRef<HTMLElement>(null)
+    // How the open menu was opened. A plain click-toggle is broken for mouse
+    // users: mouseenter fires before click, so hover opens the menu and the
+    // click would immediately close it again. A click must only close a menu
+    // that a click opened.
+    const openedBy = useRef<'hover' | 'click' | null>(null)
+
+    // Escape closes an open menu; a click outside the navbar closes it too.
+    useEffect(() => {
+        if (activeMenu === null) return
+        const onKey = (e: KeyboardEvent) => {
+            if (e.key === 'Escape') setActiveMenu(null)
+        }
+        const onDown = (e: MouseEvent) => {
+            if (navRef.current && !navRef.current.contains(e.target as Node)) setActiveMenu(null)
+        }
+        document.addEventListener('keydown', onKey)
+        document.addEventListener('mousedown', onDown)
+        return () => {
+            document.removeEventListener('keydown', onKey)
+            document.removeEventListener('mousedown', onDown)
+        }
+    }, [activeMenu])
 
     useEffect(() => {
         const onScroll = () => setScrolled(window.scrollY > 8)
@@ -81,12 +104,25 @@ const Navbar: React.FC = () => {
 
     // Small delay before closing a dropdown so moving the mouse from the
     // trigger into the panel doesn't feel twitchy.
-    const openMenu = (id: string) => {
+    const openMenu = (id: string, by: 'hover' | 'click' = 'hover') => {
         if (closeTimer.current) clearTimeout(closeTimer.current)
+        openedBy.current = by
         setActiveMenu(id)
     }
     const scheduleClose = () => {
+        // A click-opened menu stays open until clicked again, Escape, or an
+        // outside click — only hover-opened menus auto-close on mouse leave.
+        if (openedBy.current !== 'hover') return
         closeTimer.current = setTimeout(() => setActiveMenu(null), 120)
+    }
+    const toggleMenu = (id: string) => {
+        if (activeMenu === id && openedBy.current === 'click') {
+            if (closeTimer.current) clearTimeout(closeTimer.current)
+            openedBy.current = null
+            setActiveMenu(null)
+        } else {
+            openMenu(id, 'click')
+        }
     }
 
     const toggleSection = (id: string) => {
@@ -96,6 +132,7 @@ const Navbar: React.FC = () => {
     return (
         <>
             <nav
+                ref={navRef}
                 className={`sticky top-0 z-50 border-b bg-white/90 backdrop-blur-md transition-all duration-300 ${
                     scrolled ? 'border-slate-200 shadow-[0_4px_24px_rgba(11,61,46,0.08)]' : 'border-transparent'
                 }`}
@@ -126,7 +163,7 @@ const Navbar: React.FC = () => {
                                     }`}
                                     aria-expanded={activeMenu === menu.id}
                                     aria-haspopup="true"
-                                    onClick={() => (activeMenu === menu.id ? setActiveMenu(null) : openMenu(menu.id))}
+                                    onClick={() => toggleMenu(menu.id)}
                                 >
                                     {menu.label}
                                     <svg
