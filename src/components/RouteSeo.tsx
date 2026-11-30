@@ -117,6 +117,16 @@ export const ROUTE_SEO: Record<string, { title: string; description: string }> =
         description:
             'Paper, plastic and metal recycling explained: what each material is, how it is recycled, and how to sort it at home for a fair offer from your buyer.',
     },
+    '/scrap-weighing-tips': {
+        title: 'Scrap Weighing Tips: Fair Weight in Lahore | RaddiGo',
+        description:
+            'Make sure your scrap weight is fair: check the scale, understand katt deductions, weigh in front of you, and keep your own record before you sell.',
+    },
+    '/fair-scrap-price': {
+        title: 'How to Get a Fair Price for Scrap in Lahore | RaddiGo',
+        description:
+            'Get a fair price for scrap in Lahore: know the rate first, sort before you sell, compare two offers, and agree rate and weight before weighing.',
+    },
     '/calculator': {
         title: 'Scrap Value Calculator — Lahore Rates | RaddiGo',
         description:
@@ -161,6 +171,21 @@ export const ROUTE_SEO: Record<string, { title: string; description: string }> =
         title: 'Electronics & E-Waste Scrap Rate in Lahore | RaddiGo',
         description:
             'Electronics scrap rate in Lahore: Rs 200/kg. What affects the value of old phones, laptops and circuit boards, plus safe battery handling.',
+    },
+    '/brass-rate-lahore': {
+        title: 'Brass (Peetal) Scrap Rate in Lahore | RaddiGo',
+        description:
+            'Brass (peetal) scrap in Lahore: why there is no single fixed rate, yellow vs red brass, where it hides at home, and how to get today’s rate.',
+    },
+    '/aluminium-rate-lahore': {
+        title: 'Aluminium Scrap Rate in Lahore | RaddiGo',
+        description:
+            'Aluminium scrap in Lahore: extrusions, cast, sheet and cans explained, what changes the offer, and how to get today’s rate from a verified dealer.',
+    },
+    '/battery-rate-lahore': {
+        title: 'Battery Scrap Rate in Lahore | RaddiGo',
+        description:
+            'Old car, truck and UPS batteries as scrap in Lahore: what buyers pay for, lead-acid safety, and how to get today’s rate. Never open a battery.',
     },
     '/raddi-wala-near-me': {
         title: 'Raddi Wala Near Me in Lahore – Find a Kabari | RaddiGo',

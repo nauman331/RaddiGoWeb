@@ -23,6 +23,8 @@ const CookiePolicy = lazy(() => import('./pages/CookiePolicy'))
 const HowScrapRatesWork = lazy(() => import('./pages/HowScrapRatesWork'))
 const SortScrapAtHome = lazy(() => import('./pages/SortScrapAtHome'))
 const MaterialsRecyclingExplained = lazy(() => import('./pages/MaterialsRecyclingExplained'))
+const WeighingTips = lazy(() => import('./pages/WeighingTips'))
+const FairScrapPrice = lazy(() => import('./pages/FairScrapPrice'))
 const Calculator = lazy(() => import('./pages/Calculator'))
 const Updates = lazy(() => import('./pages/Updates'))
 const RateHistory = lazy(() => import('./pages/RateHistory'))
@@ -32,6 +34,9 @@ const NewspaperRate = lazy(() => import('./pages/NewspaperRate'))
 const PlasticRate = lazy(() => import('./pages/PlasticRate'))
 const CardboardRate = lazy(() => import('./pages/CardboardRate'))
 const ElectronicsRate = lazy(() => import('./pages/ElectronicsRate'))
+const BrassRate = lazy(() => import('./pages/BrassRate'))
+const AluminiumRate = lazy(() => import('./pages/AluminiumRate'))
+const BatteryRate = lazy(() => import('./pages/BatteryRate'))
 const RaddiWalaNearMe = lazy(() => import('./pages/RaddiWalaNearMe'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 
@@ -60,6 +65,8 @@ const App: React.FC = () => {
         <Route path='/how-scrap-rates-work' element={<HowScrapRatesWork />} />
         <Route path='/sort-scrap-at-home' element={<SortScrapAtHome />} />
         <Route path='/materials-recycling-explained' element={<MaterialsRecyclingExplained />} />
+        <Route path='/scrap-weighing-tips' element={<WeighingTips />} />
+        <Route path='/fair-scrap-price' element={<FairScrapPrice />} />
         <Route path='/calculator' element={<Calculator />} />
         <Route path='/updates' element={<Updates />} />
         <Route path='/rate-history' element={<RateHistory />} />
@@ -69,6 +76,9 @@ const App: React.FC = () => {
         <Route path='/plastic-rate-lahore' element={<PlasticRate />} />
         <Route path='/cardboard-rate-lahore' element={<CardboardRate />} />
         <Route path='/electronics-rate-lahore' element={<ElectronicsRate />} />
+        <Route path='/brass-rate-lahore' element={<BrassRate />} />
+        <Route path='/aluminium-rate-lahore' element={<AluminiumRate />} />
+        <Route path='/battery-rate-lahore' element={<BatteryRate />} />
         <Route path='/raddi-wala-near-me' element={<RaddiWalaNearMe />} />
         <Route path='*' element={<NotFound />} />
       </Routes>
