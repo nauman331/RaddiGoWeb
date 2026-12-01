@@ -22,6 +22,11 @@ import { RATES } from '../data/rates'
 // The check log: one entry per real rate check, newest first.
 const checks = [
     {
+        date: '1 Dec 2026',
+        result: 'Checked — no change',
+        detail: 'All six published rates were re-checked against current market listings and none of them moved, so the published rates are unchanged: Newspaper Rs 80/kg, Plastic Rs 40/kg, Iron Rs 110/kg, Electronics Rs 200/kg, Copper Rs 1800/kg, Cardboard Rs 30/kg.',
+    },
+    {
         date: '24 Nov 2026',
         result: 'Checked — no change',
         detail: 'All six published rates were re-checked against current market listings and none of them moved, so the published rates are unchanged: Newspaper Rs 80/kg, Plastic Rs 40/kg, Iron Rs 110/kg, Electronics Rs 200/kg, Copper Rs 1800/kg, Cardboard Rs 30/kg.',

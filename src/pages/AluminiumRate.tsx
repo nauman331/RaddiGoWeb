@@ -18,7 +18,7 @@ const AluminiumRate: React.FC = () => {
             <main className="mx-auto max-w-4xl px-6 py-16">
                 <h1 className="text-3xl font-heading font-bold text-brand-dark">Aluminium scrap rate in Lahore</h1>
                 <p className="mt-4 text-lg text-slate-600">Aluminium has no single rate in Lahore, because the form decides the value. A window frame, a cooking pot, a roofing sheet and a drinks can are all aluminium, and a buyer pays differently for each. RaddiGo does not publish a verified aluminium rate yet. For today&apos;s rate, ask a verified dealer on WhatsApp below and compare it with one more offer before you sell.</p>
-                <p className="mt-3 text-lg text-slate-600">RaddiGo&apos;s last full rate check was 24 Nov 2026 and covered six materials: newspaper, plastic, iron, electronics, copper and cardboard. Aluminium is not in that list yet. The next check can add it, and this page will be updated the same day a verified aluminium rate exists.</p>
+                <p className="mt-3 text-lg text-slate-600">RaddiGo&apos;s last full rate check was 1 Dec 2026 and covered six materials: newspaper, plastic, iron, electronics, copper and cardboard. Aluminium is not in that list yet. The next check can add it, and this page will be updated the same day a verified aluminium rate exists.</p>
                 <p className="mt-4 text-sm text-slate-500">
                     Rate checks: <NavLink to="/rate-history" className="font-semibold underline">see the full rate history →</NavLink>
                 </p>
@@ -134,7 +134,7 @@ const AluminiumRate: React.FC = () => {
                     {' '}and <NavLink to="/iron-rate-lahore" className="font-semibold text-brand-green underline">Iron (loha) rate in Lahore →</NavLink>
                 </p>
 
-                <p className="mt-10 text-sm text-slate-500">Last updated: 30 Nov 2026</p>
+                <p className="mt-10 text-sm text-slate-500">Last updated: 1 Dec 2026</p>
             </main>
             <Footer />
         </div>

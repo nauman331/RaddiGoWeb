@@ -13,6 +13,11 @@ import Footer from '../components/layout/Footer'
 
 const posts = [
     {
+        date: '1 Dec 2026',
+        title: 'Weekly rate check: no change',
+        body: 'The second weekly rate check is done. All six published rates were re-checked against current market listings on 1 Dec 2026 — newspaper, plastic, iron, electronics, copper and cardboard — and none of them moved, so the published rates are unchanged.\n\nThe check is logged with its date on the rate history page, and the next check is on Tuesday 8 Dec 2026.',
+    },
+    {
         date: '26 Nov 2026',
         title: '7 new rate pages are live',
         body: "Seven new pages went live on 26 Nov 2026: a rate guide for each material — copper (tamba), iron (loha), newspaper (akhbar), plastic, cardboard and electronics — plus a 'raddi wala near me' guide for finding a kabari in Lahore and comparing offers.\n\nEach material page explains its grade, its per-maund value and how to sort and weigh it, using only the six published rates, last checked 24 Nov 2026: newspaper Rs. 80/kg, plastic Rs. 40/kg, iron Rs. 110/kg, electronics Rs. 200/kg, copper Rs. 1800/kg, cardboard Rs. 30/kg. All seven pages have been submitted to Google for indexing. No rates changed.",

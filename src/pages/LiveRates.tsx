@@ -80,7 +80,7 @@ const LiveRates: React.FC = () => {
                 <div className="mt-10">
                     <h2 className="text-xl font-bold text-brand-dark">How we check these rates</h2>
                     <p className="mt-3 text-slate-600">
-                        The rates on this page were last checked on 24 Nov 2026. A check means going back over all
+                        The rates on this page were last checked on 1 Dec 2026. A check means going back over all
                         six materials and confirming the per-kg figure still holds. When a rate changes, the change
                         is logged on the rate history page, with the date. The stamp above the table shows the date
                         of the most recent check.
@@ -154,7 +154,7 @@ const LiveRates: React.FC = () => {
                     </NavLink>
                 </div>
 
-                <p className="mt-10 text-sm text-slate-500">Last updated: 26 Nov 2026</p>
+                <p className="mt-10 text-sm text-slate-500">Last updated: 1 Dec 2026</p>
             </main>
             <Footer />
         </div>
